@@ -9180,8 +9180,11 @@
     </rating>
   </programme>
   <programme start="20261205183000 -0300" stop="20261205190000 -0300" channel="ARTE 1">
-    <title lang="pt">Insight</title>
-    <category lang="pt">Séries/Cultural</category>
+    <title lang="pt">Insight: Sig Bergamin</title>
+    <desc lang="pt">Conhecido pelo seu maximalismo, Sig Bergamin compõe ambientes ousados, que juntam diversidade, humor e versatilidade.</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
   </programme>
   <programme start="20261205190000 -0300" stop="20261205193000 -0300" channel="ARTE 1">
     <title lang="pt">Arte 1 em Movimento</title>
@@ -17561,22 +17564,32 @@
     <title lang="pt">Al-Khaleej x Al-Ittihad</title>
     <desc lang="pt">O BandSports vai transmitir a temporada 2026/2027 da Liga Saudita. O campeonato contará com 36 rodadas. O principal torneio da Arábia Saudita contará com estrelas como Cristiano Ronaldo, Karim Benzema, Sadio Mané, entre outros.</desc>
   </programme>
-  <programme start="20261205153000 -0300" stop="20261205160000 -0300" channel="BAND SPORTS">
+  <programme start="20261205153000 -0300" stop="20261205154500 -0300" channel="BAND SPORTS">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+  </programme>
+  <programme start="20261205154500 -0300" stop="20261205155000 -0300" channel="BAND SPORTS">
+    <title lang="pt">Vila Bandsports</title>
+    <desc lang="pt">Em Vila BandSports, Álvaro José receberá convidados para fazer entrevistas e trazer bastidores, além de várias curiosidades envolvendo a busca por medalhas e os desafios que os atletas enfrentam.</desc>
+  </programme>
+  <programme start="20261205155000 -0300" stop="20261205180000 -0300" channel="BAND SPORTS">
+    <title lang="pt">Paulista de Basquete Feminino: Campinas x Santo André - ao vivo</title>
+    <desc lang="pt">O Campeonato Paulista de Basquete Feminino de 2026 está na grande final entre Unimed Campinas e A.D. Santo André, com a equipe de Campinas liderando a série melhor de cinco por 2 a 0.</desc>
+  </programme>
+  <programme start="20261205180000 -0300" stop="20261205183000 -0300" channel="BAND SPORTS">
     <title lang="pt">The Golf Brasil</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
     <desc lang="pt">No The Golf Brasil você encontra o melhor dos torneios e dicas do golfe.</desc>
   </programme>
-  <programme start="20261205160000 -0300" stop="20261205173000 -0300" channel="BAND SPORTS">
-    <title lang="pt">VT - Atlético Piauiense x Chapecoense</title>
-    <category lang="pt">Esporte/Futebol de Salão</category>
+  <programme start="20261205183000 -0300" stop="20261205184500 -0300" channel="BAND SPORTS">
+    <title lang="pt">Africa Eco Racing</title>
+    <desc lang="pt">Prepare-se para a Africa Eco Race, o lendário rali que se mantém fiel ao espírito original do Dakar. Um desafio de 6.000 km pelos desertos e dunas de Marrocos, Mauritânia e Senegal, com chegada ao mítico Lac Rose, em Dakar.</desc>
   </programme>
-  <programme start="20261205173000 -0300" stop="20261205190000 -0300" channel="BAND SPORTS">
-    <title lang="pt">VT - Taboão x Stein Cascavel</title>
-    <category lang="pt">Esporte/Futebol de Salão</category>
+  <programme start="20261205184500 -0300" stop="20261205185000 -0300" channel="BAND SPORTS">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
   </programme>
-  <programme start="20261205190000 -0300" stop="20261205203000 -0300" channel="BAND SPORTS">
-    <title lang="pt">Stein Cascavel x Taboão - Ao Vivo</title>
-    <category lang="pt">Esporte/Futebol de Salão</category>
+  <programme start="20261205185000 -0300" stop="20261205203000 -0300" channel="BAND SPORTS">
+    <title lang="pt">Stein Cascavel x Taboão - ao vivo</title>
     <desc lang="pt">As meninas do Stein Cascavel entrentam o Taboão pela partida de volta da grande final da Liga Feminina de Futsal.</desc>
   </programme>
   <programme start="20261205203000 -0300" stop="20261205204500 -0300" channel="BAND SPORTS">
@@ -23567,110 +23580,6 @@
   <programme start="20261209200000 -0300" stop="20261210000000 -0300" channel="BM&amp;C">
     <title lang="pt">Programação BM&amp;C News</title>
     <desc lang="pt">Programação BM&amp;C News.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205131000 -0300" stop="20261205135000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Especial - Música Legionária</title>
-    <category lang="pt">Variedades/Musical</category>
-    <desc lang="pt">Uma seleção de composições que traduzem o acolhimento para a Alma. O &quot;Especial - Música Legionária&quot; traz para o seu fim de semana composições do repertório Legionário da Boa Vontade para ...</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205135000 -0300" stop="20261205140000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Congresso do Roteiro Missionário &quot;Irmão Paiva, Eterna Gratidão!&quot;</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">Momento de profunda comunhão e elevação espiritual, em permanente continuidade ao imenso legado do Irmão Paiva Netto, Líder Espiritual da Religião de Deus, do Cristo e do Espírito Santo.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205140000 -0300" stop="20261205140500 -0300" channel="BOA VONTADE">
-    <title lang="pt">Momento Ecumênico de Oração</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">De hora em hora, na Boa Vontade TV, Momento Ecumênico de Oração para fortalecer a Alma na busca de soluções para os embates diários.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205140500 -0300" stop="20261205150000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Congresso do Roteiro Missionário &quot;Irmão Paiva, Eterna Gratidão!&quot;</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">Momento de profunda comunhão e elevação espiritual, em permanente continuidade ao imenso legado do Irmão Paiva Netto, Líder Espiritual da Religião de Deus, do Cristo e do Espírito Santo.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205150000 -0300" stop="20261205150500 -0300" channel="BOA VONTADE">
-    <title lang="pt">Momento Ecumênico de Oração</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">De hora em hora, na Boa Vontade TV, Momento Ecumênico de Oração para fortalecer a Alma na busca de soluções para os embates diários.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205150500 -0300" stop="20261205160000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Congresso do Roteiro Missionário &quot;Irmão Paiva, Eterna Gratidão!&quot;</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">Momento de profunda comunhão e elevação espiritual, em permanente continuidade ao imenso legado do Irmão Paiva Netto, Líder Espiritual da Religião de Deus, do Cristo e do Espírito Santo.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205160000 -0300" stop="20261205160500 -0300" channel="BOA VONTADE">
-    <title lang="pt">Momento Ecumênico de Oração</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">De hora em hora, na Boa Vontade TV, Momento Ecumênico de Oração para fortalecer a Alma na busca de soluções para os embates diários.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205160500 -0300" stop="20261205170000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Congresso do Roteiro Missionário &quot;Irmão Paiva, Eterna Gratidão!&quot;</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">Momento de profunda comunhão e elevação espiritual, em permanente continuidade ao imenso legado do Irmão Paiva Netto, Líder Espiritual da Religião de Deus, do Cristo e do Espírito Santo.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205170000 -0300" stop="20261205170500 -0300" channel="BOA VONTADE">
-    <title lang="pt">Momento Ecumênico de Oração</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">De hora em hora, na Boa Vontade TV, Momento Ecumênico de Oração para fortalecer a Alma na busca de soluções para os embates diários.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205170500 -0300" stop="20261205175000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Congresso do Roteiro Missionário &quot;Irmão Paiva, Eterna Gratidão!&quot;</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">Momento de profunda comunhão e elevação espiritual, em permanente continuidade ao imenso legado do Irmão Paiva Netto, Líder Espiritual da Religião de Deus, do Cristo e do Espírito Santo.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205175000 -0300" stop="20261205181000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Mensagem da Ave, Maria!</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">Momento tradicional de preces e súplicas a Maria, Mãe de Jesus, com mensagens na voz do saudoso Fundador da LBV, Alziro Zarur. Traz fé e esperança aos corações, promovendo a Fraternidade Ecumênica.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205181000 -0300" stop="20261205190000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Congresso do Roteiro Missionário &quot;Irmão Paiva, Eterna Gratidão!&quot;</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">Momento de profunda comunhão e elevação espiritual, em permanente continuidade ao imenso legado do Irmão Paiva Netto, Líder Espiritual da Religião de Deus, do Cristo e do Espírito Santo.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205190000 -0300" stop="20261205191000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Momento Ecumênico de Oração</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">De hora em hora, na Boa Vontade TV, Momento Ecumênico de Oração para fortalecer a Alma na busca de soluções para os embates diários.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -40266,194 +40175,6 @@
     <rating system="Brazil">
       <value>L</value>
     </rating>
-  </programme>
-  <programme start="20261205133200 -0300" stop="20261205134400 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Irmão do Jorel</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Irmão do Jorel é o filho caçula de uma excêntrica família de acumuladores presa nos anos 80. Com a ajuda da família e desua melhor amiga, Irmão do Jorel enfrenta os primeiros obstáculos da vida num ritmo alu...</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205134400 -0300" stop="20261205135600 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Irmão do Jorel</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Irmão do Jorel é o filho caçula de uma excêntrica família de acumuladores presa nos anos 80. Com a ajuda da família e desua melhor amiga, Irmão do Jorel enfrenta os primeiros obstáculos da vida num ritmo alu...</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205135600 -0300" stop="20261205140700 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Irmão do Jorel</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Irmão do Jorel é o filho caçula de uma excêntrica família de acumuladores presa nos anos 80. Ele enfrenta os obstáculos da vida num ritmo alucinante.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205140700 -0300" stop="20261205141900 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Os Jovens Titãs em Ação</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Quando o mundo deles começa a desaparecer, os Titãs deverão enfrentar seus criadores.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205141900 -0300" stop="20261205143100 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Os Jovens Titãs em Ação</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Quando o mundo deles começa a desaparecer, os Titãs deverão enfrentar seus criadores.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205143100 -0300" stop="20261205144100 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Os Jovens Titãs em Ação</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Quando o mundo deles começa a desaparecer, os Titãs deverão enfrentar seus criadores.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205144100 -0300" stop="20261205145400 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Hora de Aventura</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Finn e Jake devem arriscar tudo para ver seus sonhos se tornarem realidade no centro de um labirinto mágico.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205145400 -0300" stop="20261205150600 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Hora de Aventura</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Finn e Jake devem arriscar tudo para ver seus sonhos se tornarem realidade no centro de um labirinto mágico.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205150600 -0300" stop="20261205151800 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Ursos Sem Curso</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Para ajudar a arrecadar dinheiro e salvar a loja de Darrell, os ursos usam seu empilhamento como táxi num aplicativo para celular.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205151800 -0300" stop="20261205152900 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Ursos Sem Curso</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Para ajudar a arrecadar dinheiro e salvar a loja de Darrell, os ursos usam seu empilhamento como táxi num aplicativo para celular.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205152900 -0300" stop="20261205154100 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Apenas Um Show</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">A galera do parque quer se vingar de Musculoso por conta dos seus péssimos presentes.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205154100 -0300" stop="20261205155300 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Apenas Um Show</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">A galera do parque quer se vingar de Musculoso por conta dos seus péssimos presentes.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205155300 -0300" stop="20261205160400 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Apenas Um Show</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">A galera do parque quer se vingar de Musculoso por conta dos seus péssimos presentes.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205160400 -0300" stop="20261205161500 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Clarêncio, o Otimista</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Quando Clarêncio e Sumo provocam uma queda de energia na casa de Sumo, os dois são enviados ao deserto - ao lado do irmão mais velho de Sumo -, para buscar uma peça de gerador.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205161500 -0300" stop="20261205162700 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Clarêncio, o Otimista</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Quando Clarêncio e Sumo provocam uma queda de energia na casa de Sumo, os dois são enviados ao deserto - ao lado do irmão mais velho de Sumo -, para buscar uma peça de gerador.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205162700 -0300" stop="20261205164000 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Clarêncio, o Otimista</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Quando Clarêncio e Sumo provocam uma queda de energia na casa de Sumo, os dois são enviados ao deserto - ao lado do irmão mais velho de Sumo -, para buscar uma peça de gerador.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205164000 -0300" stop="20261205165100 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Clarêncio, o Otimista</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Quando Clarêncio e Sumo provocam uma queda de energia na casa de Sumo, os dois são enviados ao deserto - ao lado do irmão mais velho de Sumo -, para buscar uma peça de gerador.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205165100 -0300" stop="20261205170200 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Clarêncio, o Otimista</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Clarêncio vai ajudar sua mãe no salão de cabeleireiro. Mas, quando uma cliente mal-educada é arrogante com Mary e o resto da equipe, Clarêncio a presenteia com um corte de cabelo inesquecível.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205170200 -0300" stop="20261205171400 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">O Mundo Maravilhosamente Estranho de Gumball</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">A barriga de Richard ganha vida e Anais deve escolher entre ela e seu pai.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205171400 -0300" stop="20261205172600 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">O Mundo Maravilhosamente Estranho de Gumball</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">A barriga de Richard ganha vida e Anais deve escolher entre ela e seu pai.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205172600 -0300" stop="20261205173800 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">O Mundo Maravilhosamente Estranho de Gumball</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">A barriga de Richard ganha vida e Anais deve escolher entre ela e seu pai.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205173800 -0300" stop="20261205175000 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">O Mundo Maravilhosamente Estranho de Gumball</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Gumball enfrenta o passado para finalmente escalar a parede da escola.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205175000 -0300" stop="20261205180100 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">O Mundo Maravilhosamente Estranho de Gumball</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Em uma onda de calor, Richard arrasta os filhos para invadir a piscina dos Robinson.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205180100 -0300" stop="20261205194800 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Uma Aventura Lego 2</title>
-    <category lang="pt">Filme/Animação</category>
   </programme>
   <programme start="20261205194800 -0300" stop="20261205200100 -0300" channel="CARTOON NETWORK">
     <title lang="pt">Ursinhos Em Curso</title>
@@ -63639,52 +63360,6 @@
       <value>L</value>
     </rating>
   </programme>
-  <programme start="20261205133000 -0300" stop="20261205140000 -0300" channel="CNN INTERNACIONAL">
-    <title lang="pt">Living Golf</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-    <desc lang="pt">Living Golf é um programa dedicado a todos os ângulos do golfe. Apresentado por Don Riddell, o programa cobre os aspectos de estilo de vida, negócios, viagem, moda e tecnologia do esporte.</desc>
-  </programme>
-  <programme start="20261205140000 -0300" stop="20261205150000 -0300" channel="CNN INTERNACIONAL">
-    <title lang="pt">CNN Newsroom Saturday</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Atualizações das últimas notícias de todo o mundo.</desc>
-  </programme>
-  <programme start="20261205150000 -0300" stop="20261205160000 -0300" channel="CNN INTERNACIONAL">
-    <title lang="pt">CNN Newsroom Saturday</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Atualizações das últimas notícias de todo o mundo.</desc>
-  </programme>
-  <programme start="20261205160000 -0300" stop="20261205170000 -0300" channel="CNN INTERNACIONAL">
-    <title lang="pt">CNN Newsroom Saturday</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Atualizações das últimas notícias de todo o mundo.</desc>
-  </programme>
-  <programme start="20261205170000 -0300" stop="20261205173000 -0300" channel="CNN INTERNACIONAL">
-    <title lang="pt">Tech for Good</title>
-    <category lang="pt">Variedades/Ciência</category>
-    <desc lang="pt">Estudantes e professores de todo o mundo estão adaptando suas pesquisas para criar robótica que salva vidas e que aproveita o poder da natureza.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205173000 -0300" stop="20261205180000 -0300" channel="CNN INTERNACIONAL">
-    <title lang="pt">Quest&#x27;s World of Wonder</title>
-    <category lang="pt">Documentário/Viagem</category>
-    <desc lang="pt">Richard Quest viaja para diferentes cidades ao redor do mundo para descobrir lugares que os turistas não conseguem chegar.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205180000 -0300" stop="20261205183000 -0300" channel="CNN INTERNACIONAL">
-    <title lang="pt">World Sport</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-    <desc lang="pt">Uma análise abrangente das notícias esportivas de todo o mundo, incluindo todos os principais destaques, perfis e entrevistas com os redatores e as estrelas do esporte.</desc>
-  </programme>
-  <programme start="20261205183000 -0300" stop="20261205190000 -0300" channel="CNN INTERNACIONAL">
-    <title lang="pt">Inside Africa</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Programa de meia hora sobre atualidades da semana que proporciona uma visão mais detalhada sobre assuntos africanos nos âmbitos político, econômico, social e cultural.</desc>
-  </programme>
   <programme start="20261205190000 -0300" stop="20261205200000 -0300" channel="CNN INTERNACIONAL">
     <title lang="pt">CNN Newsroom Saturday</title>
     <category lang="pt">Jornalismo/Informativo</category>
@@ -67484,15 +67159,21 @@
     <title lang="pt">Oktagon 98</title>
     <desc lang="pt">O Oktagon MMA transforma arenas em verdadeiros coliseus modernos, reunindo os maiores nomes das artes marciais em shows de tirar o fôlego.</desc>
   </programme>
-  <programme start="20261205134000 -0300" stop="20261205163500 -0300" channel="COMBATE">
-    <title lang="pt">Jungle Fight 157 - Mma World League - Santa Catarina</title>
-    <category lang="pt">Esporte/Luta</category>
-    <desc lang="pt">Fique por dentro do melhor do MMA da América Latina no Jungle Fight.</desc>
+  <programme start="20261205134000 -0300" stop="20261205174000 -0300" channel="COMBATE">
+    <title lang="pt">Oktagon 99 - ao vivo</title>
+    <desc lang="pt">O Oktagon MMA transforma arenas em verdadeiros coliseus modernos, reunindo os maiores nomes das artes marciais em shows de tirar o fôlego.</desc>
   </programme>
-  <programme start="20261205163500 -0300" stop="20261205185500 -0300" channel="COMBATE">
-    <title lang="pt">Boxing Pro Combat 3</title>
-    <category lang="pt">Esporte/Luta</category>
-    <desc lang="pt">Um evento de boxe que reúne atletas de destaque nacional e internacional. Essa edição traz disputas de títulos importantes.</desc>
+  <programme start="20261205134000 -0300" stop="20261205174000 -0300" channel="COMBATE">
+    <title lang="pt">Oktagon 99 - ao vivo</title>
+    <desc lang="pt">O Oktagon MMA transforma arenas em verdadeiros coliseus modernos, reunindo os maiores nomes das artes marciais em shows de tirar o fôlego.</desc>
+  </programme>
+  <programme start="20261205174000 -0300" stop="20261205190000 -0300" channel="COMBATE">
+    <title lang="pt">Oktagon 99 - ao vivo</title>
+    <desc lang="pt">O Oktagon MMA transforma arenas em verdadeiros coliseus modernos, reunindo os maiores nomes das artes marciais em shows de tirar o fôlego.</desc>
+  </programme>
+  <programme start="20261205174000 -0300" stop="20261205190000 -0300" channel="COMBATE">
+    <title lang="pt">Oktagon 99 - ao vivo</title>
+    <desc lang="pt">O Oktagon MMA transforma arenas em verdadeiros coliseus modernos, reunindo os maiores nomes das artes marciais em shows de tirar o fôlego.</desc>
   </programme>
   <programme start="20261205190000 -0300" stop="20261205230000 -0300" channel="COMBATE">
     <title lang="pt">FMS 9 - ao vivo</title>
@@ -69306,62 +68987,6 @@
     <desc lang="pt">O Método desvenda, interpreta e revela as ferramentas e conhecimentos utilizados por experientes documentaristas na arte e no ofício de representar a realidade.</desc>
     <rating system="Brazil">
       <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205132200 -0300" stop="20261205141400 -0300" channel="DISCOVERY CHANNEL">
-    <title lang="pt">Gladiadores da Natureza</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Jovens gladiadores enfrentam os desafios das florestas tropicais americanas, onde rãs-dardo liberam veneno mortal.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205141400 -0300" stop="20261205150500 -0300" channel="DISCOVERY CHANNEL">
-    <title lang="pt">Menu Selvagem</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Este ecossistema complexo abriga muitos animais exóticos: macacos, aves tropicais, cervos, texugos e porcos-espinho, além de cobras venenosas e crocodilos-de-água-salgada.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261205150500 -0300" stop="20261205155600 -0300" channel="DISCOVERY CHANNEL">
-    <title lang="pt">Desafio em Dose Dupla Brasil: Leo e Leite</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Tigre e Rene são abandonados na costa da Península de Alta Guajira, uma das regiões mais áridas do mundo.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205155600 -0300" stop="20261205164600 -0300" channel="DISCOVERY CHANNEL">
-    <title lang="pt">Largados e Pelados Brasil: A Tribo</title>
-    <category lang="pt">Séries/Reality Show</category>
-    <desc lang="pt">Na savana africana, veteranos de Largados e Pelados Brasil são divididos em tribos. A noite se aproxima e eles precisam de fogo, água e abrigo. A tensão cresce. Será que todos aguentam até o dia 30?</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205164600 -0300" stop="20261205173600 -0300" channel="DISCOVERY CHANNEL">
-    <title lang="pt">Largados e Pelados Brasil: A Tribo</title>
-    <category lang="pt">Séries/Reality Show</category>
-    <desc lang="pt">Na savana africana, veteranos de Largados e Pelados Brasil são divididos em tribos. A noite se aproxima e eles precisam de fogo, água e abrigo. A tensão cresce. Será que todos aguentam até o dia 30?</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205173600 -0300" stop="20261205182600 -0300" channel="DISCOVERY CHANNEL">
-    <title lang="pt">Largados e Pelados Brasil: A Tribo</title>
-    <category lang="pt">Séries/Reality Show</category>
-    <desc lang="pt">Uma das tribos sofre um acidente quase fatal, outra perde seu item de caça, enquanto uma terceira recebe um golpe de sorte que vira o jogo a seu favor.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205182600 -0300" stop="20261205191500 -0300" channel="DISCOVERY CHANNEL">
-    <title lang="pt">Largados e Pelados Brasil: A Tribo</title>
-    <category lang="pt">Séries/Reality Show</category>
-    <desc lang="pt">Explodem os conflitos pelas diferenças de personalidade ou estilo de sobrevivência. Tomada de decisões, tarefas e carga de trabalho desequilibrada inflamam os ânimos nas tribos.</desc>
-    <rating system="Brazil">
-      <value>14</value>
     </rating>
   </programme>
   <programme start="20261205191500 -0300" stop="20261205200400 -0300" channel="DISCOVERY CHANNEL">
@@ -112405,26 +112030,6 @@
     <category lang="pt">Jornalismo/Esportivo</category>
     <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
   </programme>
-  <programme start="20261205115000 -0300" stop="20261205140000 -0300" channel="ESPN 1">
-    <title lang="pt">Bournemouth x Hull City - Ao Vivo</title>
-    <category lang="pt">Esporte/Futebol</category>
-    <desc lang="pt">Bournemouth e Hull City jogam pela 14ª rodada do Primeiro Turno da Campeonato Premier League, no Vitality Stadium, em Bournemouth, Reino Unido.</desc>
-  </programme>
-  <programme start="20261205140000 -0300" stop="20261205142000 -0300" channel="ESPN 1">
-    <title lang="pt">Sportscenter Abre o Jogo - Ao Vivo</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-    <desc lang="pt">Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir.</desc>
-  </programme>
-  <programme start="20261205142000 -0300" stop="20261205163000 -0300" channel="ESPN 1">
-    <title lang="pt">Nottingham Forest x Brighton &amp; Hove Albion - Ao Vivo</title>
-    <category lang="pt">Esporte/Futebol</category>
-    <desc lang="pt">Nottingham Forest e Brighton &amp; Hove Albion jogam pela 14ª rodada do Primeiro Turno da Campeonato Premier League, no City Ground, em Nottingham, Inglaterra.</desc>
-  </programme>
-  <programme start="20261205163000 -0300" stop="20261205184500 -0300" channel="ESPN 1">
-    <title lang="pt">Napoli x Lecce - Ao Vivo</title>
-    <category lang="pt">Esporte/Futebol</category>
-    <desc lang="pt">Napoli e Lecce jogam pela 14ª rodada do Primeiro Turno do Campeonato Italiano, no Diego Armando Maradona, em Buenos Aires, Argentina.</desc>
-  </programme>
   <programme start="20261205184500 -0300" stop="20261205203000 -0300" channel="ESPN 1">
     <title lang="pt">Equipe F - Ao Vivo</title>
     <category lang="pt">Jornalismo/Esportivo</category>
@@ -122874,8 +122479,11 @@
     </rating>
   </programme>
   <programme start="20261205183000 -0300" stop="20261205190000 -0300" channel="FUTURA">
-    <title lang="pt">Àgbára Dúdú 2ª Temporada</title>
-    <category lang="pt">Séries/Diversos</category>
+    <title lang="pt">Àgbára Dúdú</title>
+    <desc lang="pt">Na Corda de Ibeji, Mãe Valnízia une fé e luta. Cuidar das crianças é cuidar do mundo. Terreiro como voz ativa contra as injustiças.</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
   </programme>
   <programme start="20261205190000 -0300" stop="20261205193000 -0300" channel="FUTURA">
     <title lang="pt">Conexão</title>
@@ -126040,39 +125648,6 @@
     <title lang="pt">Tropa GE TV - ao vivo</title>
     <desc lang="pt">O Tropa Ge TV faz o esquenta ao vivo para a rodada do Campeonato Brasileiro com análises, quadros, informação e diversão, trazendo uma abordagem leve e bem-humorada para os jogos da competição.</desc>
   </programme>
-  <programme start="20261205132500 -0300" stop="20261205141000 -0300" channel="GLOBO">
-    <title lang="pt">Jornal Hoje</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Os destaques do dia no Brasil e no mundo, com apresentação de Roberto Kovalick.</desc>
-  </programme>
-  <programme start="20261205141000 -0300" stop="20261205153500 -0300" channel="GLOBO">
-    <title lang="pt">Taça das Favelas - Final Feminina</title>
-    <category lang="pt">Esporte/Futebol Feminino</category>
-  </programme>
-  <programme start="20261205153500 -0300" stop="20261205170000 -0300" channel="GLOBO">
-    <title lang="pt">Taça das Favelas - Final Masculina</title>
-    <category lang="pt">Esporte/Futebol</category>
-  </programme>
-  <programme start="20261205170000 -0300" stop="20261205182500 -0300" channel="GLOBO">
-    <title lang="pt">Caldeirão com Mion</title>
-    <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">Apresentado por Marcos Mion, a nova versão do &#x27;Caldeirão&#x27; traz alguns quadros já conhecidos do público e atrações inéditas.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205182500 -0300" stop="20261205191000 -0300" channel="GLOBO">
-    <title lang="pt">Lá na Minha Terra</title>
-    <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Cesário inventa para Ismália que foi traído por Rosenda no passado, e por isso deixou sua terra. Almerindo vela o sono de Rosenda. Raimundo afirma a Lina que deseja esperar o casamento para dormir com a amada.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261205191000 -0300" stop="20261205193500 -0300" channel="GLOBO">
-    <title lang="pt">RJ2</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-  </programme>
   <programme start="20261205193500 -0300" stop="20261205203000 -0300" channel="GLOBO">
     <title lang="pt">Por Você</title>
     <category lang="pt">Variedades/Novela</category>
@@ -128961,8 +128536,8 @@
     </rating>
   </programme>
   <programme start="20261205191000 -0300" stop="20261205193500 -0300" channel="GLOBO SP">
-    <title lang="pt">RJ2</title>
-    <category lang="pt">Jornalismo/Informativo</category>
+    <title lang="pt">SP2</title>
+    <desc lang="pt">Telejornal que traz as notícias locais, mostrando o que acontece na sua região, com prestação de serviço, boletins de trânsito e a previsão do tempo.</desc>
   </programme>
   <programme start="20261205193500 -0300" stop="20261205203000 -0300" channel="GLOBO SP">
     <title lang="pt">Por Você</title>
@@ -158115,70 +157690,6 @@
       <value>L</value>
     </rating>
   </programme>
-  <programme start="20261205130500 -0300" stop="20261205135500 -0300" channel="HISTORY CHANNEL">
-    <title lang="pt">Grandes Roubos da História</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Pierce Brosnan nos mostra como uma dupla de ladrões especializados em roubar hotéis conseguiu atingir o maior objetivo de suas trajetórias: o Pierre Hotel, em Nova Iorque.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205135500 -0300" stop="20261205144500 -0300" channel="HISTORY CHANNEL">
-    <title lang="pt">Grandes Fugas</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Durante a Segunda Guerra Mundial, um grupo de prisioneiros aliados utilizou todo tipo de falsificações e táticas de engenharia para escapar de um campo de prisioneiros de guerra alemão.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205144500 -0300" stop="20261205153500 -0300" channel="HISTORY CHANNEL">
-    <title lang="pt">Inexplicável</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Todos os anos, milhares de pessoas relatam a presença de OVNIs. A grande maioria desses incidentes costuma acontecer exatamente nos mesmos lugares do planeta.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205153500 -0300" stop="20261205162500 -0300" channel="HISTORY CHANNEL">
-    <title lang="pt">Inexplicável</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Durante séculos, arqueólogos e exploradores ficaram obcecados com cidades antigas perdidas no tempo. Algumas delas estão registradas em textos históricos, enquanto outras fazem parte do folclore.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205162500 -0300" stop="20261205171500 -0300" channel="HISTORY CHANNEL">
-    <title lang="pt">Inexplicável</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Ao longo da história, muitos têm afirmado serem capazes de prever o futuro. Esses místicos, profetas e clarividentes receberam visões de acontecimentos que mudaram o curso da história.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205171500 -0300" stop="20261205180000 -0300" channel="HISTORY CHANNEL">
-    <title lang="pt">Grandes Mistérios da História Com Laurence Fishburne</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">O incidente de Roswell, onde destroços de uma nave espacial pousaram no deserto em 1947, continua intrigando a todos nos Estados Unidos. Era realmente uma nave alienígena? Ou só foi um experimento secreto do governo?</desc>
-    <rating system="Brazil">
-      <value>6</value>
-    </rating>
-  </programme>
-  <programme start="20261205180000 -0300" stop="20261205184500 -0300" channel="HISTORY CHANNEL">
-    <title lang="pt">Grandes Mistérios da História Com Laurence Fishburne</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">O incidente de Roswell, onde destroços de uma nave espacial pousaram no deserto em 1947, continua intrigando a todos nos Estados Unidos. Era realmente uma nave alienígena? Ou só foi um experimento secreto do governo?</desc>
-    <rating system="Brazil">
-      <value>6</value>
-    </rating>
-  </programme>
-  <programme start="20261205184500 -0300" stop="20261205193500 -0300" channel="HISTORY CHANNEL">
-    <title lang="pt">Mistérios Revelados</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Uma foto de 1890 mostra o primeiro Pé-Grande? E uma gravação de áudio da Pensilvânia captura seu verdadeiro uivo? Teorias sobre OVNIs e sua presença em acontecimentos históricos também surgem.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
   <programme start="20261205193500 -0300" stop="20261205202500 -0300" channel="HISTORY CHANNEL">
     <title lang="pt">Mistérios Revelados</title>
     <category lang="pt">Séries/Documentário</category>
@@ -164359,8 +163870,11 @@
     </rating>
   </programme>
   <programme start="20261205152500 -0300" stop="20261205170500 -0300" channel="LIFETIME">
-    <title lang="pt">Uma Volta Para A Vitória</title>
-    <category lang="pt">Filme/Drama</category>
+    <title lang="pt">Uma Para A Vitória</title>
+    <desc lang="pt">Jogo de Volta - Blake vive com sua mãe, Roxy, dona de um estúdio de dança, mas ele pensa em se tornar um lutador. Tudo muda quando Roxy morre em um acidente, deixando Blake completamente desolado. Seu pai, Ruben, também é dono de um est...</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
   </programme>
   <programme start="20261205170500 -0300" stop="20261205184000 -0300" channel="LIFETIME">
     <title lang="pt">Papai Noel Vigarista</title>
@@ -177362,8 +176876,11 @@
     </rating>
   </programme>
   <programme start="20261205171600 -0300" stop="20261205174500 -0300" channel="OFF">
-    <title lang="pt">De Volta Ao Paraíso</title>
-    <category lang="pt">Variedades/Novela</category>
+    <title lang="pt">De Ao Paraíso</title>
+    <desc lang="pt">Jogo de Volta - Paula Saldanha retorna ao paraíso do arquipélago fluvial de Anavilhanas, onde esteve pela primeira vez em 1977, no início de sua trajetória como jornalista e ambientalista.</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
   </programme>
   <programme start="20261205174500 -0300" stop="20261205181200 -0300" channel="OFF">
     <title lang="pt">Visão De Rua</title>
@@ -196738,30 +196255,6 @@
       <value>L</value>
     </rating>
   </programme>
-  <programme start="20261205130000 -0300" stop="20261205150000 -0300" channel="REDETV!">
-    <title lang="pt">A Hora Do Zap</title>
-    <category lang="pt">Variedades/Humor</category>
-    <desc lang="pt">Sequência de vídeos descontraídos com comentários divertidos.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261205150000 -0300" stop="20261205173000 -0300" channel="REDETV!">
-    <title lang="pt">Show da Saúde</title>
-    <category lang="pt">Variedades/Televendas</category>
-    <desc lang="pt">Espaço publicitário destinado à divulgação de produtos e serviços.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205173000 -0300" stop="20261205193000 -0300" channel="REDETV!">
-    <title lang="pt">A Hora Do Zap</title>
-    <category lang="pt">Variedades/Humor</category>
-    <desc lang="pt">Sequência de vídeos descontraídos com comentários divertidos.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261205193000 -0300" stop="20261205203000 -0300" channel="REDETV!">
     <title lang="pt">RedeTV! News</title>
     <category lang="pt">Jornalismo/Informativo</category>
@@ -200431,40 +199924,6 @@
     <rating system="Brazil">
       <value>L</value>
     </rating>
-  </programme>
-  <programme start="20261205120000 -0300" stop="20261205140000 -0300" channel="SBT">
-    <title lang="pt">SBT Notícias</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">SBT Notícias é um telejornal noturno brasileiro, conta com a apresentação de Cassius Zeilmann e João Fernandes.</desc>
-  </programme>
-  <programme start="20261205140000 -0300" stop="20261205150000 -0300" channel="SBT">
-    <title lang="pt">Eita Lucas!</title>
-    <category lang="pt">Variedades/Game Show</category>
-    <desc lang="pt">No Lucas Por Aí, ele vai rodar o Brasil atrás de pessoas que fazem a diferença na comunidade.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261205150000 -0300" stop="20261205174500 -0300" channel="SBT">
-    <title lang="pt">Sessão +SBT Show</title>
-    <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261205174500 -0300" stop="20261205192000 -0300" channel="SBT">
-    <title lang="pt">Sabadão de Todos</title>
-    <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">A atração será comandada pelo apresentador aos sábados e terá como proposta reunir entretenimento, informação, histórias de vida, entrevistas e momentos de descontração para toda a família.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205192000 -0300" stop="20261205194500 -0300" channel="SBT">
-    <title lang="pt">SBT Cidades</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Rodrigo Bocardi e Erica Reis apresentam o SBT Cidades, com prestação de serviço e cobertura dos fatos que fazem diferença na vida da população.</desc>
   </programme>
   <programme start="20261205194500 -0300" stop="20261205204500 -0300" channel="SBT">
     <title lang="pt">SBT Brasil</title>
@@ -209332,9 +208791,13 @@
     <title lang="pt">Futebol de Areia: Vasco x Bullers</title>
     <desc lang="pt">As maiores estrelas do Futebol de Areia se encontram aqui no sportv.</desc>
   </programme>
-  <programme start="20261205130000 -0300" stop="20261205151500 -0300" channel="SPORTV 2">
-    <title lang="pt">VT - Mackenzie x Brasília</title>
-    <category lang="pt">Esporte/Vôlei Feminino</category>
+  <programme start="20261205130000 -0300" stop="20261205143000 -0300" channel="SPORTV 2">
+    <title lang="pt">Futebol de Areia: SP. Luqueño x Juvenus</title>
+    <desc lang="pt">As maiores estrelas do Futebol de Areia se encontram aqui no sportv.</desc>
+  </programme>
+  <programme start="20261205143000 -0300" stop="20261205151500 -0300" channel="SPORTV 2">
+    <title lang="pt">Fome De Medalha: Vôlei De Praia</title>
+    <desc lang="pt">Episódio 1 - Vôlei De Praia.</desc>
   </programme>
   <programme start="20261205151500 -0300" stop="20261205160500 -0300" channel="SPORTV 2">
     <title lang="pt">Vôlei de Praia: Itapema-SC - ao vivo</title>
@@ -209345,8 +208808,8 @@
     <desc lang="pt">Confira todos os momentos do tradicional circuito de vôlei de praia brasileiro.</desc>
   </programme>
   <programme start="20261205170000 -0300" stop="20261205173000 -0300" channel="SPORTV 2">
-    <title lang="pt">Baú do Esporte: Vozes</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
+    <title lang="pt">Baú do Esporte: Vozes: Galvão Bueno - Ouros Olímpicos</title>
+    <desc lang="pt">Neste episódio do Vozes, do Baú do Esporte, Galvão Bueno se recorda de cada uma das 7 medalhas de ouro olímpicas brasileiras que narrou em sua carreira.</desc>
   </programme>
   <programme start="20261205173000 -0300" stop="20261205181000 -0300" channel="SPORTV 2">
     <title lang="pt">Clássicas: Vôlei de Praia Masculino Rio 2016</title>
@@ -210334,14 +209797,21 @@
     <title lang="pt">Fórmula 1: Classificação - GP de Abu Dhabi</title>
     <desc lang="pt">&quot;Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!&quot;</desc>
   </programme>
-  <programme start="20261205155000 -0300" stop="20261205173000 -0300" channel="SPORTV 3">
-    <title lang="pt">Futebol de Areia - Ao Vivo</title>
-    <category lang="pt">Esporte/Diversos</category>
-    <desc lang="pt">Seleções da América do Sul disputam o título continental em jogos emocionantes Tá na Copa América de Futebol de Areia, tá no sportv</desc>
+  <programme start="20261205150500 -0300" stop="20261205161000 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1: Melhores Momentos - GP de Singapura</title>
+    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!</desc>
+  </programme>
+  <programme start="20261205161000 -0300" stop="20261205163000 -0300" channel="SPORTV 3">
+    <title lang="pt">Vitórias Para Sempre Senna Donington Park 1993 (GP Da Europa): Rubinho</title>
+    <desc lang="pt">A maior primeira volta de um piloto de F1 teve Ayrton Senna como protagonista e abriu uma vitória incontestável em Donington Park, na Inglaterra.</desc>
+  </programme>
+  <programme start="20261205163000 -0300" stop="20261205173000 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1: Melhores Momentos - GP do Azerbaijão</title>
+    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!</desc>
   </programme>
   <programme start="20261205173000 -0300" stop="20261205180500 -0300" channel="SPORTV 3">
-    <title lang="pt">Baú do Esporte: Lendas</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
+    <title lang="pt">Baú do Esporte: Lendas: Zagallo</title>
+    <desc lang="pt">Uma vida dedicada ao futebol, dos clubes à Seleção Brasileira. Talentoso, inteligente, vencedor e sempre muito sincero nas opiniões. Mário Jorge Lobo Zagallo, o único quatro vezes campeão do mundo de futebol.</desc>
   </programme>
   <programme start="20261205180500 -0300" stop="20261205200000 -0300" channel="SPORTV 3">
     <title lang="pt">Surfe - Melhores Momentos - Etapa de Portugal</title>
@@ -213595,62 +213065,6 @@
     <title lang="pt">Mistletoe Murders</title>
     <category lang="pt">Variedades/Diversos</category>
   </programme>
-  <programme start="20261205131100 -0300" stop="20261205135900 -0300" channel="TBS">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">Ali deixa sua cidade natal com memórias dolorosas. Um acidente no aeroporto o impede de chegar a tempo para a reunião mais importante de sua vida.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205135900 -0300" stop="20261205144800 -0300" channel="TBS">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">A trama acompanha a médica Asya, que tem sua vida perfeita virada de cabeça para baixo após descobrir a traição do marido, Volkan.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205144800 -0300" stop="20261205153700 -0300" channel="TBS">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">A trama acompanha a médica Asya, que tem sua vida perfeita virada de cabeça para baixo após descobrir a traição do marido, Volkan.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205153700 -0300" stop="20261205162600 -0300" channel="TBS">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">A trama acompanha a médica Asya, que tem sua vida perfeita virada de cabeça para baixo após descobrir a traição do marido, Volkan.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205162600 -0300" stop="20261205171500 -0300" channel="TBS">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">A trama acompanha a médica Asya, que tem sua vida perfeita virada de cabeça para baixo após descobrir a traição do marido, Volkan.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205171500 -0300" stop="20261205180400 -0300" channel="TBS">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">A trama acompanha a médica Asya, que tem sua vida perfeita virada de cabeça para baixo após descobrir a traição do marido, Volkan.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205180400 -0300" stop="20261205185300 -0300" channel="TBS">
-    <title lang="pt">O Doutrinador</title>
-    <category lang="pt">Séries/Policial</category>
-  </programme>
-  <programme start="20261205185300 -0300" stop="20261205194700 -0300" channel="TBS">
-    <title lang="pt">Os Irmãos Freitas</title>
-    <category lang="pt">Séries/Drama</category>
-  </programme>
   <programme start="20261205194700 -0300" stop="20261205202100 -0300" channel="TBS">
     <title lang="pt">Um Dia Qualquer</title>
     <category lang="pt">Séries/Drama</category>
@@ -216249,30 +215663,6 @@
     <desc lang="pt">Eda, que quer ir para longe com suas amigas para descansar a cabeça, tenta deixar Serkan sóbrio. Selin, entretanto, deixa escapar algo na frente dela.</desc>
     <rating system="Brazil">
       <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205133700 -0300" stop="20261205151000 -0300" channel="TCM">
-    <title lang="pt">The Racer</title>
-    <category lang="pt">Filme/Documentário</category>
-    <desc lang="pt">Um ciclista profissional enfrenta um grande drama, que pode indicar o fim de sua jornada. Com 38 anos de idade, o belga Dom Chabol construiu uma carreira no esporte e para isso teve de fazer diversos sacrifícios.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261205151000 -0300" stop="20261205165400 -0300" channel="TCM">
-    <title lang="pt">Legião Invencível</title>
-    <category lang="pt">Filme/Western</category>
-    <desc lang="pt">Um posto avançado da cavalaria americana tenta desesperadamente expulsar índios invasores. Um faroeste de alta qualidade.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205165400 -0300" stop="20261205181100 -0300" channel="TCM">
-    <title lang="pt">A Cidade dos Amaldiçoados</title>
-    <category lang="pt">Filme/Terror</category>
-    <desc lang="pt">Numa pequena cidade da Califórnia, mulheres ficam grávidas de uma só vez. O medo se espalha quando nascem bebês capazes de barbaridades telepáticas. Um médico defende o vilarejo e se propõe a evitar a propaga...</desc>
-    <rating system="Brazil">
-      <value>14</value>
     </rating>
   </programme>
   <programme start="20261205181100 -0300" stop="20261205201000 -0300" channel="TCM">
@@ -231466,106 +230856,6 @@
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261205131700 -0300" stop="20261205133900 -0300" channel="TOONCAST">
-    <title lang="pt">Scooby-Doo! Mistério S/A</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261205133900 -0300" stop="20261205140100 -0300" channel="TOONCAST">
-    <title lang="pt">Scooby-Doo! Mistério S/A</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261205140100 -0300" stop="20261205142800 -0300" channel="TOONCAST">
-    <title lang="pt">Manda Chuva</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261205142800 -0300" stop="20261205145500 -0300" channel="TOONCAST">
-    <title lang="pt">Manda Chuva</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261205145500 -0300" stop="20261205152100 -0300" channel="TOONCAST">
-    <title lang="pt">Os Flintstones</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261205152100 -0300" stop="20261205154800 -0300" channel="TOONCAST">
-    <title lang="pt">Os Flintstones</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261205154800 -0300" stop="20261205155800 -0300" channel="TOONCAST">
-    <title lang="pt">Corrida Maluca</title>
-    <category lang="pt">Infantil/Animação</category>
-  </programme>
-  <programme start="20261205155800 -0300" stop="20261205160700 -0300" channel="TOONCAST">
-    <title lang="pt">Corrida Maluca</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261205160700 -0300" stop="20261205161900 -0300" channel="TOONCAST">
-    <title lang="pt">Corrida Maluca</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261205161900 -0300" stop="20261205162900 -0300" channel="TOONCAST">
-    <title lang="pt">Corrida Maluca</title>
-    <category lang="pt">Infantil/Animação</category>
-  </programme>
-  <programme start="20261205162900 -0300" stop="20261205164100 -0300" channel="TOONCAST">
-    <title lang="pt">Corrida Maluca</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261205164100 -0300" stop="20261205170600 -0300" channel="TOONCAST">
-    <title lang="pt">Thundercats</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261205170600 -0300" stop="20261205173000 -0300" channel="TOONCAST">
-    <title lang="pt">Thundercats</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261205173000 -0300" stop="20261205174100 -0300" channel="TOONCAST">
-    <title lang="pt">Irmão do Jorel</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Chegou a vez da Vovó Juju levar Irmão do Jorel pra escola, mas eles se perdem no caminho. Na hora de saltar do ônibus, ela se distrai com Seu Venceslau e os dois andam pela cidade atravessando avenidas movimentadas.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205174100 -0300" stop="20261205175300 -0300" channel="TOONCAST">
-    <title lang="pt">Irmão do Jorel</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Chegou a vez da Vovó Juju levar Irmão do Jorel pra escola, mas eles se perdem no caminho. Na hora de saltar do ônibus, ela se distrai com Seu Venceslau e os dois andam pela cidade atravessando avenidas movimentadas.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205175300 -0300" stop="20261205180700 -0300" channel="TOONCAST">
-    <title lang="pt">Irmão do Jorel</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Chegou a vez da Vovó Juju levar Irmão do Jorel pra escola, mas eles se perdem no caminho. Na hora de saltar do ônibus, ela se distrai com Seu Venceslau e os dois andam pela cidade atravessando avenidas movimentadas.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205180700 -0300" stop="20261205183200 -0300" channel="TOONCAST">
-    <title lang="pt">A Mansão Foster Para Amigos Imaginários</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261205183200 -0300" stop="20261205185700 -0300" channel="TOONCAST">
-    <title lang="pt">A Mansão Foster Para Amigos Imaginários</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261205185700 -0300" stop="20261205190800 -0300" channel="TOONCAST">
-    <title lang="pt">O Acampamento de Lazlo</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261205190800 -0300" stop="20261205191900 -0300" channel="TOONCAST">
-    <title lang="pt">O Acampamento de Lazlo</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261205191900 -0300" stop="20261205193000 -0300" channel="TOONCAST">
-    <title lang="pt">O Acampamento de Lazlo</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261205193000 -0300" stop="20261205194300 -0300" channel="TOONCAST">
-    <title lang="pt">O Acampamento de Lazlo</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
   <programme start="20261205194300 -0300" stop="20261205195400 -0300" channel="TOONCAST">
     <title lang="pt">O Acampamento de Lazlo</title>
     <category lang="pt">Infantil/Desenho</category>
@@ -245440,53 +244730,6 @@
       <value>L</value>
     </rating>
   </programme>
-  <programme start="20261205133000 -0300" stop="20261205140000 -0300" channel="TV BRASIL 2">
-    <title lang="pt">Duelo de Guitarras</title>
-    <category lang="pt">Séries/Reality Show</category>
-    <desc lang="pt">O primeiro reality show de guitarristas.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205140000 -0300" stop="20261205144500 -0300" channel="TV BRASIL 2">
-    <title lang="pt">Brasil Esportes</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-    <desc lang="pt">O Brasil Esportes traz as últimas notícias sobre os mais variados esportes e os melhores lances do futebol, sempre com a participação do torcedor em tempo real.</desc>
-  </programme>
-  <programme start="20261205144500 -0300" stop="20261205170000 -0300" channel="TV BRASIL 2">
-    <title lang="pt">Internacioal x Vasco - Ao Vivo</title>
-    <category lang="pt">Esporte/Futebol Feminino</category>
-    <desc lang="pt">Competição de futebol feminino de base organizada pela Federação Paulista de Futebol, em parceria com a Prefeitura de São Paulo e patrocínio da Petrobras.</desc>
-  </programme>
-  <programme start="20261205170000 -0300" stop="20261205180000 -0300" channel="TV BRASIL 2">
-    <title lang="pt">Docs Brasil - Pantanal, Planície das Águas</title>
-    <category lang="pt">Filme/Documentário</category>
-    <desc lang="pt">Luciano Candisani explora o Pantanal, destacando seu equilíbrio ambiental, a importância da água, desafios climáticos e a urgência de preservar este ecossistema único por meio de imagens e histórias de conserva...</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205180000 -0300" stop="20261205183000 -0300" channel="TV BRASIL 2">
-    <title lang="pt">Brasil Sobre Duas Rodas</title>
-    <category lang="pt">Variedades/Turismo</category>
-    <desc lang="pt">Vamos passar por dentro do Parque Nacional da Tijuca, que protege a maior floresta urbana do mundo, a Floresta da Tijuca. Um passeio belíssimo que parte do Alto da Boa Vista e vai até o Mirante Dona Marta.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205183000 -0300" stop="20261205190000 -0300" channel="TV BRASIL 2">
-    <title lang="pt">Estações</title>
-    <category lang="pt">Variedades/Cultural</category>
-    <desc lang="pt">Um resgate da memória ferroviária mineira. Aspectos históricos, patrimoniais, culturais e memórias de personagens que trabalharam ou viveram no entorno das estações ferroviárias e a importância desses locais.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205190000 -0300" stop="20261205193000 -0300" channel="TV BRASIL 2">
-    <title lang="pt">Repórter Brasil</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Telejornal apresentado do Rio de Janeiro com o apoio de emissoras públicas de todo o país. Noticiário isento que mostra o que foi notícia no Brasil e no mundo. O destaque são reportagens com foco no cidadão.</desc>
-  </programme>
   <programme start="20261205193000 -0300" stop="20261205200000 -0300" channel="TV BRASIL 2">
     <title lang="pt">Afiadas</title>
     <category lang="pt">Séries/Comédia</category>
@@ -250997,166 +250240,6 @@
     <desc lang="pt">Compondo um mosaico sonoro para ver, ouvir e sentir, o programa está aberto à produção das diversas gerações, grupos e estilos. Então aumenta o som, porque o show já vai começar!</desc>
     <rating system="Brazil">
       <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205133000 -0300" stop="20261205134000 -0300" channel="TV CULTURA">
-    <title lang="pt">Portão Mágico</title>
-    <category lang="pt">Séries/Infantil</category>
-    <desc lang="pt">Uma turma de amigos, de diferentes regiões do Brasil, descobre um portão mágico que, ao ser ultrapassado, transporta todos para um mundo de fantasias, onde todas as suas questões podem ser resolvidas.</desc>
-    <rating system="Brazil">
-      <value>6</value>
-    </rating>
-  </programme>
-  <programme start="20261205134000 -0300" stop="20261205135000 -0300" channel="TV CULTURA">
-    <title lang="pt">Bino e Fino</title>
-    <category lang="pt">Infantil/Animação</category>
-    <desc lang="pt">Bino e Fino é sobre um irmão e uma irmã gêmeos que vivem na África subsaariana. Em cada episódio, Bino e Fino, com a ajuda de sua amiga Zeena, a Borboleta Mágica, e sua família, descobrem aspectos diferentes...</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205135000 -0300" stop="20261205140000 -0300" channel="TV CULTURA">
-    <title lang="pt">Milo</title>
-    <category lang="pt">Variedades/Infantil</category>
-    <desc lang="pt">Milo é um gato aventureiro de cinco anos que adora usar a dramatização para explorar o incrível mundo das vocações com seus melhores amigos, Lofty e Lark.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205140000 -0300" stop="20261205141500 -0300" channel="TV CULTURA">
-    <title lang="pt">Meu Amigãozão</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">O desenho busca, de forma lúdica, auxiliar no crescimento emocional das crianças, ensinando-as a valorizar as qualidades individuais e a solucionar problemas por meio da compreensão.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205141500 -0300" stop="20261205143000 -0300" channel="TV CULTURA">
-    <title lang="pt">Masha e o Urso</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Masha, uma pequena menina travessa que vive em meio a uma floresta, constantemente visita seu amigo urso, que mora numa casa do bosque.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205143000 -0300" stop="20261205144500 -0300" channel="TV CULTURA">
-    <title lang="pt">Ninhos em Movimento</title>
-    <category lang="pt">Documentário/Cultural</category>
-    <desc lang="pt">Histórias de crianças migrantes que vivem em diferentes regiões do Brasil. Por meio de brincadeiras, elas mostram sua cultura, suas comidas favoritas e revelam o que é mais legal em ser criança.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205144500 -0300" stop="20261205150000 -0300" channel="TV CULTURA">
-    <title lang="pt">Quintal TV</title>
-    <category lang="pt">Séries/Infantil</category>
-    <desc lang="pt">Com uma linguagem lúdica e leve, Quintal TV trata de um diferente tema contemporâneo por episódio, pelo olhar diverso de crianças, especialistas e cuidadores.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205150000 -0300" stop="20261205151500 -0300" channel="TV CULTURA">
-    <title lang="pt">Gildo</title>
-    <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">Desenho baseado em uma das obras mais populares da literatura infantil brasileira, a série acompanha as aventuras diárias do curioso Gildo, um menino elefante.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205151500 -0300" stop="20261205153000 -0300" channel="TV CULTURA">
-    <title lang="pt">Bluey</title>
-    <category lang="pt">Séries/Infantil</category>
-    <desc lang="pt">Bluey é uma adorável e incansável menina de seis anos que vive com seu pai, mãe e irmã de quatro anos, chamada Bingo. Bluey adora brincar com sua família e todos os vizinhos dentro do seu mundo de brincadeiras e jogos.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205153000 -0300" stop="20261205154500 -0300" channel="TV CULTURA">
-    <title lang="pt">Iuri &amp; Udi</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Iuri é um garoto de 9 anos muito habilidoso na arte da gambiarra, sempre inventando loucuras para se divertir e ajudar o pai na loja de antiguidades da família. Ele é o melhor amigo de Udi, uma tartaruga extraterrestre rabugenta.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205154500 -0300" stop="20261205160000 -0300" channel="TV CULTURA">
-    <title lang="pt">O Show da Luna!</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Luna é uma garotinha curiosa e alegre, que está sempre às voltas com perguntas sobre o mundo. Para ela, o planeta Terra é um laboratório gigante e todos os acontecimentos são fenômenos a serem investigados.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205160000 -0300" stop="20261205162000 -0300" channel="TV CULTURA">
-    <title lang="pt">Weme e a Natureza</title>
-    <category lang="pt">Infantil/Diversos</category>
-    <desc lang="pt">WeMe e a Natureza é uma série que convida as crianças do mundo todo a ver, entender, descobrir e cuidar da natureza.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205162000 -0300" stop="20261205163000 -0300" channel="TV CULTURA">
-    <title lang="pt">Turma da Mônica</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Mônica, Cebolinha, Cascão, Magali e toda a turminha mais famosa dos quadrinhos te esperam aqui, na TV Cultura!</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205163000 -0300" stop="20261205170000 -0300" channel="TV CULTURA">
-    <title lang="pt">Quintal no Interior</title>
-    <category lang="pt">Infantil/Programa</category>
-    <desc lang="pt">Os personagens do quintal da cultura vão viver aventuras em cidades brasileiras.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205170000 -0300" stop="20261205171500 -0300" channel="TV CULTURA">
-    <title lang="pt">A Caverna de Petra</title>
-    <category lang="pt">Séries/Infantil</category>
-    <desc lang="pt">Em sua caverna, Petra explora de dilemas típicos da infância e do amadurecimento.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205171500 -0300" stop="20261205173000 -0300" channel="TV CULTURA">
-    <title lang="pt">Osmar, a Primeira Fatia do Pão de Forma</title>
-    <category lang="pt">Séries/Animação</category>
-    <desc lang="pt">Na cidade de Trigueirópolis, a vida é um café da manhã. Entre seus habitantes, compostos por pães, queijos e doces, está Osmar. Junto ao seu amigo Stevie, ele se envolve em muitas confusões.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205173000 -0300" stop="20261205180000 -0300" channel="TV CULTURA">
-    <title lang="pt">Irmão do Jorel</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Chegou a vez da Vovó Juju levar Irmão do Jorel pra escola, mas eles se perdem no caminho. Na hora de saltar do ônibus, ela se distrai com Seu Venceslau e os dois andam pela cidade atravessando avenidas movimentadas.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205180000 -0300" stop="20261205183000 -0300" channel="TV CULTURA">
-    <title lang="pt">O Mundo de Beakman</title>
-    <category lang="pt">Séries/Educativo</category>
-    <desc lang="pt">O excêntrico cientista Beakman, por meio de experimentos químicos bizarros e divertidos, ilustra conceitos básicos da ciência e da natureza.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205183000 -0300" stop="20261205190000 -0300" channel="TV CULTURA">
-    <title lang="pt">Shaun, o Carneiro</title>
-    <category lang="pt">Séries/Animação</category>
-    <desc lang="pt">O protagonista da premiada animação britânica é o carneiro Shaun, que exibe toda a sua inteligência típica e muita criatividade. A cada episódio, ele tenta resolver um problema com a ajuda de seus amigos da fazenda.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205190000 -0300" stop="20261205193000 -0300" channel="TV CULTURA">
-    <title lang="pt">Antimatéria</title>
-    <category lang="pt">Séries/Cultural</category>
-    <desc lang="pt">Um bate-papo sobre cultura, foco em que os apresentadores abordam as novidades da Marvel e DC nos cinemas, além dicas sobre anime e a cobertura de uma exposição dos 60 anos de moda em São Paulo.</desc>
-    <rating system="Brazil">
-      <value>12</value>
     </rating>
   </programme>
   <programme start="20261205193000 -0300" stop="20261205200000 -0300" channel="TV CULTURA">
@@ -271119,70 +270202,6 @@
       <value>L</value>
     </rating>
   </programme>
-  <programme start="20261205131000 -0300" stop="20261205140000 -0300" channel="UNIVERSAL CHANNEL">
-    <title lang="pt">Chicago Fire</title>
-    <category lang="pt">Séries/Ação</category>
-    <desc lang="pt">Dawson e Casey encontram o pai biológico de Louie. Severide volta a seus antigos hábitos quando tenta ajudar Anna com um procedimento com medula óssea. Brett se abre a respeito de Dawson.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205140000 -0300" stop="20261205145000 -0300" channel="UNIVERSAL CHANNEL">
-    <title lang="pt">Chicago Fire</title>
-    <category lang="pt">Séries/Ação</category>
-    <desc lang="pt">O pai de Louie sabota os planos familiares de Casey e Dawson. Severide concorda com uma doação de medula, mas um acidente de trabalho coloca tudo a perder.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205145000 -0300" stop="20261205154000 -0300" channel="UNIVERSAL CHANNEL">
-    <title lang="pt">Chicago Fire</title>
-    <category lang="pt">Séries/Ação</category>
-    <desc lang="pt">Dawson tenta manter suas emoções sob controle durante um acidente envolvendo uma adolescente grávida.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205154000 -0300" stop="20261205163000 -0300" channel="UNIVERSAL CHANNEL">
-    <title lang="pt">Chicago Fire</title>
-    <category lang="pt">Séries/Ação</category>
-    <desc lang="pt">Um perigoso homem persegue Casey por conta de um incidente ocorrido durante um incêndio.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205163000 -0300" stop="20261205172000 -0300" channel="UNIVERSAL CHANNEL">
-    <title lang="pt">Chicago Fire</title>
-    <category lang="pt">Séries/Ação</category>
-    <desc lang="pt">Um superior persegue Boden por tomar uma decisão de última hora em um acidente fora de sua alçada.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205172000 -0300" stop="20261205181000 -0300" channel="UNIVERSAL CHANNEL">
-    <title lang="pt">Chicago Fire</title>
-    <category lang="pt">Séries/Ação</category>
-    <desc lang="pt">Membros do corpo de bombeiros são separados e realocados para vários diferentes lugares em Chicago, por ordem do chefe Anderson.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205181000 -0300" stop="20261205190000 -0300" channel="UNIVERSAL CHANNEL">
-    <title lang="pt">Chicago Fire</title>
-    <category lang="pt">Séries/Ação</category>
-    <desc lang="pt">O corpo de bombeiros 51 responde a um chamado que põe a vida de muitos em perigo, inclusive a de alguém próximo a um policial de Chicago.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205190000 -0300" stop="20261205195000 -0300" channel="UNIVERSAL CHANNEL">
-    <title lang="pt">Chicago P.D.</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">O Departamento de Inteligência persegue o responsável por um incêndio de enormes proporções, e o caso acaba se tornando pessoal para Halstead.</desc>
-    <rating system="Brazil">
-      <value>16</value>
-    </rating>
-  </programme>
   <programme start="20261205195000 -0300" stop="20261205204000 -0300" channel="UNIVERSAL CHANNEL">
     <title lang="pt">Chicago P.D.</title>
     <category lang="pt">Séries/Drama</category>
@@ -281009,58 +280028,6 @@
     <desc lang="pt">Quando um famoso jogador de basquete é encontrado morto aparentemente por overdose, Danny tenta ligar a morte a uma gangue local. Erin revisita o caso de um condenado injustamente.</desc>
     <rating system="Brazil">
       <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205131000 -0300" stop="20261205141800 -0300" channel="VIVA">
-    <title lang="pt">Belíssima</title>
-    <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Nikos dá um beijo em Júlia. André fica impaciente ao descobrir que Vitória não quer mais vender as ações. Gigi só entrega o texto se Guida disser o nome da mulher do orfanato.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205141800 -0300" stop="20261205150000 -0300" channel="VIVA">
-    <title lang="pt">Final Feliz</title>
-    <category lang="pt">Variedades/Novela</category>
-  </programme>
-  <programme start="20261205150000 -0300" stop="20261205154500 -0300" channel="VIVA">
-    <title lang="pt">O Profeta</title>
-    <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Clóvis mostra a Sônia a matéria sobre Marcos no jornal. Sônia conversa com Luci. Marcos faz consulta inusitada com um novo cliente. Gisele pede ajuda para esconder a gravidez.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261205154500 -0300" stop="20261205163100 -0300" channel="VIVA">
-    <title lang="pt">Rock Story</title>
-    <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Léo Régis se declara para Stefany. Mariane convence Zac a irem a Petropólis. Gilda conversa com advogado sobre separação de Haroldo. A banda 4.4 enfrenta contratempo antes de show.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261205163100 -0300" stop="20261205180600 -0300" channel="VIVA">
-    <title lang="pt">Amor À Vida</title>
-    <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">César sofre um AVC. Aline tem trágico fim. Paloma e Bruno têm um bebê. Félix e Niko protagonizam cena marcante. Félix tem final feliz ao lado do grande amor de sua vida, seu pai.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205180600 -0300" stop="20261205185100 -0300" channel="VIVA">
-    <title lang="pt">Maria Mercedes</title>
-    <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Jorge Luis e Maria Mercedes passam a noite juntos. Malvina se irrita, Magnolia se aproxima dela e Manuel suspeita que ela seja sua ex-esposa.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261205185100 -0300" stop="20261205193500 -0300" channel="VIVA">
-    <title lang="pt">Tropicaliente</title>
-    <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Gaspar pede a Franchico para ele não contar a sua família sobre a sociedade. Isabel continua com ciúmes de Bonfim e pede a Olívia para que ela vigie o pai. Os pescadores retornam do mar.</desc>
-    <rating system="Brazil">
-      <value>L</value>
     </rating>
   </programme>
   <programme start="20261205193500 -0300" stop="20261205201900 -0300" channel="VIVA">
