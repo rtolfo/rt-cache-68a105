@@ -283,7 +283,7 @@ def vivo_datetime(timestamp):
     ).astimezone(ZoneInfo("America/Sao_Paulo")).replace(tzinfo=None)
 
 
-def build_vivo_items(channels, fallback_items, vivo_channels):
+def build_vivo_items(channels, vivo_channels):
     by_call = {str(item.get("callLetter", "")).upper(): item for item in vivo_channels}
     by_title = {}
     for item in vivo_channels:
@@ -293,10 +293,6 @@ def build_vivo_items(channels, fallback_items, vivo_channels):
         if key.startswith("globo") and not any(blocked in key for blocked in ("globonews", "globoplay", "globoportugal")):
             image_count = sum(1 for program in item.get("contents") or [] if (program.get("image") or {}).get("url"))
             print(f'Vivo Globo candidata: {item.get("callLetter", "")} | {vivo_channel_title(item)} | {image_count} imagens')
-
-    fallback_by_channel = {}
-    for item in fallback_items:
-        fallback_by_channel.setdefault(item["channel"], []).append(item)
 
     output = []
     matched = 0
@@ -343,8 +339,6 @@ def build_vivo_items(channels, fallback_items, vivo_channels):
         if converted:
             matched += 1
             output.extend(converted)
-        else:
-            output.extend(fallback_by_channel.get(name, []))
     print(f"Vivo: {matched}/{len(channels)} canais com correspondencia exata")
     return output
 
@@ -505,9 +499,26 @@ def write_xml(channels, items, out_file=OUT_FILE):
     out_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+def update_vivo(channels):
+    items = build_vivo_items(channels, load_vivo_channels())
+    now = dt.datetime.now(ZoneInfo("America/Sao_Paulo")).replace(tzinfo=None)
+    for hours in (0, 12, 24, 36):
+        at = now + dt.timedelta(hours=hours)
+        covered = {item["channel"] for item in items if item["start"] <= at < item["stop"]}
+        print(f"Vivo: {len(covered)} canais com grade em +{hours}h")
+        if len(covered) < 80 or not {"GLOBO SP", "GLOBO NEWS", "PREMIERE CLUBES"}.issubset(covered):
+            raise RuntimeError(f"Cobertura Vivo insuficiente em +{hours}h; mantendo o XML publicado")
+    preserve_vivo_images(items, load_existing_vivo_images())
+    write_xml(channels, items, VIVO_OUT_FILE)
+    print(f"ok Vivo: {len(items)} programas")
+
+
 def main():
     config = json.loads(CHANNELS_FILE.read_text(encoding="utf-8"))
     channels = config["channels"]
+    if sys.argv[1:] == ["--vivo-only"]:
+        update_vivo(channels)
+        return
     claro_programs = load_claro_programs()
     all_items = build_hybrid_items(channels, claro_programs)
     write_xml(channels, all_items)
@@ -521,14 +532,6 @@ def main():
     print(f"ok claro+meuguia: {len(channels)} canais, {len(claro_meuguia_items)} programas, {with_desc} com sinopse")
     print(CLARO_MEUGUIA_OUT_FILE)
 
-    existing_vivo_images = load_existing_vivo_images()
-    vivo_channels = load_vivo_channels()
-    vivo_items = build_vivo_items(channels, all_items, vivo_channels)
-    preserve_vivo_images(vivo_items, existing_vivo_images)
-    write_xml(channels, vivo_items, VIVO_OUT_FILE)
-    with_images = sum(1 for item in vivo_items if item.get("icon"))
-    print(f"ok Vivo: {len(channels)} canais, {len(vivo_items)} programas, {with_images} com imagem")
-    print(VIVO_OUT_FILE)
 
 
 if __name__ == "__main__":

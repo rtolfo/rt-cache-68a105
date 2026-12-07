@@ -3,9 +3,8 @@ name: Update data
 on:
   workflow_dispatch:
   schedule:
-    # GitHub schedules can be delayed or skipped. Three staggered attempts keep
-    # the guide current without overlapping runs.
-    - cron: "7,27,47 * * * *"
+    # The XML covers more than a day, allowing for delayed or skipped runs.
+    - cron: "17,47 * * * *"
 
 concurrency:
   group: update-epg
@@ -30,7 +29,8 @@ jobs:
         run: |
           npm install --no-save playwright
           for attempt in 1 2 3; do
-            if timeout 210 node scripts/fetch_vivo.js /tmp/vivo-source.json; then
+            if timeout 240 node scripts/fetch_vivo.js /tmp/vivo-source.json &&
+               VIVO_SOURCE_FILE=/tmp/vivo-source.json python3 scripts/generate_epg.py --vivo-only; then
               break
             fi
             rm -f /tmp/vivo-source.json
@@ -41,15 +41,20 @@ jobs:
             sleep $((attempt * 15))
           done
 
-          test -s /tmp/vivo-source.json
+      - name: Publish validated Vivo guide
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update Vivo guide"
+          file_pattern: data/payload-vivo.xml
 
       - name: Generate data
-        env:
-          VIVO_SOURCE_FILE: /tmp/vivo-source.json
+        id: generate
+        if: ${{ !cancelled() }}
         run: python3 scripts/generate_epg.py
 
       - name: Commit updated data
         uses: stefanzweifel/git-auto-commit-action@v5
+        if: ${{ !cancelled() && steps.generate.outcome == 'success' }}
         with:
           commit_message: "Update data"
-          file_pattern: data/payload.xml data/payload-claro-meuguia.xml data/payload-vivo.xml
+          file_pattern: data/payload.xml data/payload-claro-meuguia.xml

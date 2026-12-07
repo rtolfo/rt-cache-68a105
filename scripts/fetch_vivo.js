@@ -72,23 +72,14 @@ const output = process.argv[2] || "/tmp/vivo-source.json";
   }
 
   const selected = candidates.sort((a, b) => score(b) - score(a))[0];
-  const globoSchedule = await fetchGloboSchedule();
-  if (globoSchedule.length) {
-    const globoChannel = {
-      pid: "LCH57",
-      callLetter: "HDGLO",
-      channelNumber: 502,
-      title: "Globo SP",
-      contents: globoSchedule,
-    };
-    const index = selected.channels.findIndex((channel) => channel.callLetter === "HDGLO");
-    if (index >= 0) selected.channels[index] = globoChannel;
-    else selected.channels.push(globoChannel);
+  await browser.close();
+  if (!hasChannel([selected], "HDGLO")) {
+    selected.channels.push({ pid: "LCH57", callLetter: "HDGLO", title: "Globo SP", contents: [] });
   }
+  await extendSchedules(selected.channels);
   fs.writeFileSync(output, JSON.stringify(selected));
   const globo = selected.channels.some((channel) => channel.callLetter === "HDGLO");
   console.log(`ok Vivo: ${selected.channels.length} canais; HDGLO: ${globo ? "sim" : "nao"}`);
-  await browser.close();
 })().catch((error) => {
   console.error(error);
   process.exit(1);
@@ -104,14 +95,62 @@ function score(payload) {
   return payload.channels.length + (hasGloboSp ? 10000 : 0);
 }
 
-async function fetchGloboSchedule() {
-  const endpoint = "https://contentapi-br.cdn.telefonica.com/25/default/pt-BR/schedules";
+async function extendSchedules(channels) {
+  const byPid = new Map(channels.filter(c => /^LCH\d+$/i.test(c.pid)).map(c => [
+    c.pid.toUpperCase(),
+    new Map((c.contents || []).map(item => [Number(item.emissionDate?.start), item])),
+  ]));
+  const ids = [...byPid.keys()];
   const now = Math.floor(Date.now() / 1000);
-  const firstWindow = now - (6 * 60 * 60);
-  const programs = new Map();
+  const windowStart = Math.floor(now / 3600) * 3600 - 6 * 3600;
+  const jobs = [];
+  for (let day = 0; day < 3; day++) {
+    for (let i = 0; i < ids.length; i += 12) {
+      jobs.push([ids.slice(i, i + 12), windowStart + day * 86400]);
+    }
+  }
+  let failed = 0;
+  async function worker() {
+    while (jobs.length) {
+      const [batch, start] = jobs.shift();
+      for (let attempt = 0; attempt < 2; attempt++) {
+        try {
+          for await (const item of fetchSchedule(batch, start)) {
+            const programs = byPid.get(item.LiveChannelPid?.toUpperCase());
+            if (!programs || !item.Title || !(Number(item.End) > Number(item.Start))) continue;
+            const existing = programs.get(Number(item.Start));
+            const frames = (item.Images || {}).VideoFrame || [];
+            const banner = (item.Images || {}).Banner || [];
+            programs.set(Number(item.Start), {
+              ...existing,
+              title: item.Title,
+              description: item.Description || existing?.description || "",
+              emissionDate: { start: item.Start, end: item.End },
+              image: existing?.image?.url ? existing.image : { url: (frames[0] || banner[0] || {}).Url || "" },
+              liveChannel: existing?.liveChannel || { pid: item.LiveChannelPid, title: item.ChannelName, callLetter: item.CallLetter },
+              ageRating: existing?.ageRating || { code: "" },
+              genres: existing?.genres || [],
+            });
+          }
+          break;
+        } catch (error) {
+          if (attempt === 1) { failed++; console.warn(`Vivo schedule batch failed: ${error.message}`); }
+          else await new Promise(resolve => setTimeout(resolve, 1000));
+        }
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: 4 }, worker));
+  for (const channel of channels) {
+    const programs = byPid.get(channel.pid?.toUpperCase());
+    if (programs) channel.contents = [...programs.values()].sort((a, b) => a.emissionDate.start - b.emissionDate.start);
+  }
+  console.log(`Vivo expanded schedule: ${ids.length} channels, ${failed} batches failed`);
+}
 
-  for (let day = 0; day < 7; day += 1) {
-    const start = firstWindow + (day * 24 * 60 * 60);
+async function* fetchSchedule(ids, start) {
+  const endpoint = "https://contentapi-br.cdn.telefonica.com/25/default/pt-BR/schedules";
+  for (let offset = 0; offset < 3000; offset += 1000) {
     const params = new URLSearchParams({
       ca_deviceTypes: "null|401",
       ca_channelmaps: "3|null",
@@ -120,35 +159,19 @@ async function fetchGloboSchedule() {
       filteravailability: "false",
       starttime: String(start),
       endtime: String(start + (24 * 60 * 60)),
-      livechannelpids: "lch57",
-      offset: "0",
+      livechannelpids: ids.join(",").toLowerCase(),
+      offset: String(offset),
       limit: "1000",
     });
-    try {
-      const response = await fetch(`${endpoint}?${params}`, {
-        headers: { "User-Agent": "Mozilla/5.0 APSKY-EPG" },
-      });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const data = await response.json();
-      for (const item of data.Content || []) {
-        const frames = (item.Images || {}).VideoFrame || [];
-        programs.set(`${item.Start}:${item.Pid}`, {
-          title: item.Title || "",
-          description: item.Description || "",
-          shortDescription: item.Description || "",
-          emissionDate: { start: item.Start, end: item.End },
-          image: { url: (frames[0] || {}).Url || "" },
-          liveChannel: { pid: "LCH57", title: "Globo SP", callLetter: "HDGLO" },
-          ageRating: { code: "" },
-          genres: [],
-        });
-      }
-    } catch (error) {
-      console.warn(`Vivo HDGLO day ${day + 1} failed: ${error.message}`);
-    }
+    const response = await fetch(`${endpoint}?${params}`, {
+      headers: { "User-Agent": "Mozilla/5.0 APSKY-EPG" },
+      signal: AbortSignal.timeout(12000),
+    });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const data = await response.json();
+    if (!Array.isArray(data.Content)) throw new Error("unexpected Vivo schedule response");
+    yield* data.Content;
+    if (data.Content.length < 1000) return;
   }
-  const result = [...programs.values()].sort(
-    (left, right) => left.emissionDate.start - right.emissionDate.start);
-  console.log(`Vivo HDGLO semanal: ${result.length} programas, ${result.filter((item) => item.image.url).length} imagens`);
-  return result;
+  throw new Error("Vivo schedule pagination limit exceeded");
 }
