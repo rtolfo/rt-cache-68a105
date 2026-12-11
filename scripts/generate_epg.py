@@ -31,6 +31,9 @@ VIVO_CALL_LETTER_ALIASES = {
     "GLOBO SP": "HDGLO",
     "GLOBO": "HDGLO",
     "TELECINE PREMIUM": "HDTPR",
+    "DISCOVERY CHANNEL": "HDDIC",
+    "INVESTIGACAO DISCOVERY": "HDID",
+    "CNN INTERNACIONAL": "CNNID",
     "PREMIERE CLUBES": "HDPR1",
     **{f"PREMIERE {number}": f"HDPR{number}" for number in range(2, 9)},
     "ESPN 1": "ESPN",
@@ -486,6 +489,14 @@ def write_xml(channels, items, out_file=OUT_FILE):
         if out_file == VIVO_OUT_FILE and name == "PREMIERE CLUBES":
             lines.append('    <display-name lang="pt">PREMIERE 1</display-name>')
             lines.append('    <display-name lang="pt">PREMIERE</display-name>')
+        elif out_file == VIVO_OUT_FILE:
+            aliases = {
+                "DISCOVERY CHANNEL": ("DISCOVERY HD",),
+                "INVESTIGACAO DISCOVERY": ("ID", "INVESTIGATION DISCOVERY", "INVESTIGACAO DISCOVERY ID"),
+                "CNN INTERNACIONAL": ("CNN INTERNATIONAL", "CNNI"),
+            }
+            for alias in aliases.get(name, ()):
+                lines.append(f'    <display-name lang="pt">{xml_escape(alias)}</display-name>')
         lines.append("  </channel>")
     for item in sorted(items, key=lambda x: (x["channel"], x["start"])):
         channel = item["channel"].upper()
@@ -509,6 +520,12 @@ def write_xml(channels, items, out_file=OUT_FILE):
 def update_vivo(channels):
     items = build_vivo_items(channels, load_vivo_channels())
     now = dt.datetime.now(ZoneInfo("America/Sao_Paulo")).replace(tzinfo=None)
+    if not any(item["channel"] == "DOG TV" and item["start"] <= now < item["stop"] for item in items):
+        dog = next((channel for channel in channels if channel["name"] == "DOG TV"), None)
+        if dog:
+            fallback = [p for p in clone_claro_channel(dog, load_claro_programs()) if p["stop"] > now]
+            if fallback:
+                items = [p for p in items if p["channel"] != "DOG TV"] + fallback
     for hours in (0, 12, 24, 36):
         at = now + dt.timedelta(hours=hours)
         covered = {item["channel"] for item in items if item["start"] <= at < item["stop"]}

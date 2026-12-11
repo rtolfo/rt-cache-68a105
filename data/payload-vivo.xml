@@ -14,6 +14,8 @@
   </channel>
   <channel id="CNN INTERNACIONAL">
     <display-name lang="pt">CNN INTERNACIONAL</display-name>
+    <display-name lang="pt">CNN INTERNATIONAL</display-name>
+    <display-name lang="pt">CNNI</display-name>
   </channel>
   <channel id="TNT">
     <display-name lang="pt">TNT</display-name>
@@ -137,6 +139,7 @@
   </channel>
   <channel id="DISCOVERY CHANNEL">
     <display-name lang="pt">DISCOVERY CHANNEL</display-name>
+    <display-name lang="pt">DISCOVERY HD</display-name>
   </channel>
   <channel id="DISCOVERY HOME &amp; HEALTH">
     <display-name lang="pt">DISCOVERY HOME &amp; HEALTH</display-name>
@@ -161,6 +164,9 @@
   </channel>
   <channel id="INVESTIGACAO DISCOVERY">
     <display-name lang="pt">INVESTIGACAO DISCOVERY</display-name>
+    <display-name lang="pt">ID</display-name>
+    <display-name lang="pt">INVESTIGATION DISCOVERY</display-name>
+    <display-name lang="pt">INVESTIGACAO DISCOVERY ID</display-name>
   </channel>
   <channel id="GNT">
     <display-name lang="pt">GNT</display-name>
@@ -10668,6 +10674,388 @@
     <desc lang="pt">O jornalista Carlos Sambrana recebe semanalmente grandes líderes do mundo empresarial. O universo dos negócios e das finanças, os desafios da economia e inovação são os principais temas abordados pelo apresentador e seus convidados especiais.</desc>
     <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F20%2F95%2F20956916_F7B0C0C003DF071C.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
   </programme>
+  <programme start="20261211010000 -0300" stop="20261211020000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Laura Coates Live</title>
+    <desc lang="pt">Laura Coates mergulha na história com uma busca implacável pelos fatos.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F17%2F43%2F17436648_3913CFB8A606F016.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211020000 -0300" stop="20261211040000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">The Story Is With Elex Michaelson</title>
+    <desc lang="pt">Elex Michaelson apresenta as últimas notícias e atualizações sobre questões políticas, apresentando entrevistas detalhadas com figuras políticas importantes e análises semanais de eventos atuais.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F22%2F86%2F22862844_2486ff973729e17a452b0523d0f9b43d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211040000 -0300" stop="20261211050000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211050000 -0300" stop="20261211070000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211070000 -0300" stop="20261211080000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Headline Express</title>
+    <desc lang="pt">As principais manchetes e as notícias mais comentadas, com atualizações durante todo o dia.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F23%2F83%2F23835666_ea693add18db49358d0f66d6260219e1.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211080000 -0300" stop="20261211090000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN This Morning</title>
+    <category lang="pt">Reportagem</category>
+    <desc lang="pt">Acompanhe a repercussão dos principais acontecimentos notícia em todo o planeta.</desc>
+    <rating system="Brazil">
+      <value>SC</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F42%2F21420210_6D7176D90733D645.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211090000 -0300" stop="20261211103000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN News Central</title>
+    <category lang="pt">Reportagem</category>
+    <desc lang="pt">Acompanhe as últimas notícias de todo o mundo direto do centro de notícias imersivo da CNN.</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F17%2F19%2F17192975_553C7E222F74DFA3.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211103000 -0300" stop="20261211110000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">World Sport</title>
+    <category lang="pt">Esporte</category>
+    <desc lang="pt">Uma análise abrangente das notícias esportivas de todo o mundo, incluindo todos os principais destaques, perfis e entrevistas com os redatores e as estrelas do esporte.</desc>
+    <rating system="Brazil">
+      <value>SC</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F36%2F28368460_6f3295fc62c52477fb35ffa85e1a5dfc.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211110000 -0300" stop="20261211114500 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Connect the World</title>
+    <category lang="pt">Reportagem</category>
+    <desc lang="pt">O programa leva o telespectador a uma jornada que atravessa continentes e vai além das manchetes, incluindo histórias que estão transformando o mundo.</desc>
+    <rating system="Brazil">
+      <value>SC</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F18%2F19%2F18195886_2D96B968A209F592.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211114500 -0300" stop="20261211120000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">World Sport</title>
+    <category lang="pt">Esporte</category>
+    <desc lang="pt">Uma análise abrangente das notícias esportivas de todo o mundo, incluindo todos os principais destaques, perfis e entrevistas com os redatores e as estrelas do esporte.</desc>
+    <rating system="Brazil">
+      <value>SC</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F36%2F28368460_6f3295fc62c52477fb35ffa85e1a5dfc.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211120000 -0300" stop="20261211130000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Connect the World</title>
+    <category lang="pt">Reportagem</category>
+    <desc lang="pt">O programa leva o telespectador a uma jornada que atravessa continentes e vai além das manchetes, incluindo histórias que estão transformando o mundo.</desc>
+    <rating system="Brazil">
+      <value>SC</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F18%2F19%2F18195886_2D96B968A209F592.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211130000 -0300" stop="20261211140000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">One World</title>
+    <category lang="pt">Reportagem</category>
+    <desc lang="pt">Zain Asher e Bianna Golodryga trazem as principais questões globais e nacionais do dia.</desc>
+    <rating system="Brazil">
+      <value>SC</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F23%2F20%2F23209394_0ba3a48d88e909d2bb612a30e78e310a.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211140000 -0300" stop="20261211150000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">One World</title>
+    <category lang="pt">Reportagem</category>
+    <desc lang="pt">Zain Asher e Bianna Golodryga trazem as principais questões globais e nacionais do dia.</desc>
+    <rating system="Brazil">
+      <value>SC</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F23%2F20%2F23209394_0ba3a48d88e909d2bb612a30e78e310a.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211150000 -0300" stop="20261211160000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Amanpour</title>
+    <desc lang="pt">A premiada repórter Christiane Amanpour aborda tópicos relevantes para a sociedade e traz convidados especiais para entrevistas - de líderes globais a chefes de estado e ícones culturais.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F17%2F35%2F17354875_D83CFEA4C0BB5998.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211160000 -0300" stop="20261211170000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Isa Soares Tonight</title>
+    <desc lang="pt">Isa Soares traz as últimas notícias do dia, selecionando as histórias que importam e explicando exatamente por que elas são importantes para serem discutidas.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F17%2F48%2F17487455_380DE477B2CBE7C0.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211170000 -0300" stop="20261211180000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">What We Know With Max Foster</title>
+    <desc lang="pt">Max Foster apresenta resumo definitivo das principais notícias do dia, oferecendo contexto essencial dos acontecimentos. O programa faz análise aprofundada das questões que provocam debates em todo o mundo.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F22%2F62%2F22625193_805b6a9cd6549ef996934ca9dcb459f0.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211180000 -0300" stop="20261211193000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Quest Means Business</title>
+    <desc lang="pt">Richard Quest e sua equipe de correspondentes apresentam uma cobertura sobre os últimos acontecimentos na área financeira com enfoque no comércio internacional e tendências do mercado.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F17%2F35%2F17354889_D99FB17B195DE546.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211193000 -0300" stop="20261211200000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">World Sport</title>
+    <desc lang="pt">Uma análise abrangente das notícias esportivas de todo o mundo, incluindo todos os principais destaques, perfis e entrevistas com os redatores e as estrelas do esporte.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F36%2F28368460_6f3295fc62c52477fb35ffa85e1a5dfc.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211200000 -0300" stop="20261211210000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">The Brief With Jim Sciutto</title>
+    <desc lang="pt">O melhor da cobertura da CNN com correspondentes de todo o mundo, para guiar o público global através do ciclo de notícias acelerado com insights, análises e entrevistas impactantes.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F22%2F62%2F22625194_3a12e8e0d044f3c9c643c872e03d0254.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211210000 -0300" stop="20261211220000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Erin Burnett OutFront</title>
+    <desc lang="pt">O programa cobre os acontecimentos mais importantes do dia. Imagens gravadas por equipes de correspondentes da CNN são apresentadas com discussões e comentários de especialistas convidados.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F17%2F35%2F17354896_1EEB95BC62965A9D.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211220000 -0300" stop="20261211230000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Anderson Cooper 360</title>
+    <desc lang="pt">O espirituoso e cativante apresentador traz sua perspectiva única e inteligente dos principais acontecimentos da atualidade. Alguns convidados do programa incluem analistas políticos e jurídicos, além de personalidades de destaque de diversas áreas.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F42%2F28425831_7a5ae7bc015961e543df7f49a284d0dd.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211230000 -0300" stop="20261212000000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">The Source With Kaitlan Collins</title>
+    <desc lang="pt">Kaitlan Collins vai direto à fonte para obter as melhores reportagens do dia.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F82%2F21822655_339EB93098F06C6D.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212000000 -0300" stop="20261212010000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN NewsNight With Abby Phillip</title>
+    <desc lang="pt">Abby Phillip adota uma abordagem inteligente e perspicaz para as maiores histórias do dia.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F17%2F33%2F17339005_A0120242C415C1CB.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212010000 -0300" stop="20261212020000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Laura Coates Live</title>
+    <desc lang="pt">Laura Coates mergulha na história com uma busca implacável pelos fatos.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F17%2F43%2F17436648_3913CFB8A606F016.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212020000 -0300" stop="20261212030000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">The Story Is With Elex Michaelson</title>
+    <desc lang="pt">Elex Michaelson apresenta as últimas notícias e atualizações sobre questões políticas, apresentando entrevistas detalhadas com figuras políticas importantes e análises semanais de eventos atuais.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F22%2F86%2F22862844_2486ff973729e17a452b0523d0f9b43d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212030000 -0300" stop="20261212040000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">The Story Is With Elex Michaelson</title>
+    <desc lang="pt">Elex Michaelson apresenta as últimas notícias e atualizações sobre questões políticas, apresentando entrevistas detalhadas com figuras políticas importantes e análises semanais de eventos atuais.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F22%2F86%2F22862844_2486ff973729e17a452b0523d0f9b43d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212040000 -0300" stop="20261212050000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212050000 -0300" stop="20261212060000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212060000 -0300" stop="20261212070000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212070000 -0300" stop="20261212083000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212083000 -0300" stop="20261212090000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Global Perspectives</title>
+    <desc lang="pt">Série de eventos ao vivo que reúne líderes, CEOs e inovadores para uma conversa sobre grandes ideias e liderança ousada.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F60%2F28608803_82579e1bb3f99b53c1e3497d14ea11b6.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212090000 -0300" stop="20261212100000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN This Morning Weekend</title>
+    <desc lang="pt">Acompanhe notícias de todo o mundo e debates descontraídos com Boris Sanchez e Amara Walker.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F39%2F21393739_D914CD52F658DA6F.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212100000 -0300" stop="20261212110000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">First of All With Victor Blackwell</title>
+    <desc lang="pt">Victor Blackwell traz uma nova perspectiva às notícias da semana, concentrando-se nas histórias que afetam as comunidades negras.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F23%2F97%2F23972990_475bf4c4e30ce4922a89797cd4c6bdb1.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212110000 -0300" stop="20261212130000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Smerconish</title>
+    <desc lang="pt">O jornalista Michael Smerconish apresenta as notícias mais importantes da política americana.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F16%2F84%2F16847438_6EB14462FF02ACC8.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212130000 -0300" stop="20261212140000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">The Amanpour Hour</title>
+    <desc lang="pt">Christiane Amanpour, principal âncora internacional da CNN, traz percepções valiosas sobre as notícias globais e nacionais mais importantes da semana.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F17%2F41%2F17414745_DF91EF57E633200F.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212140000 -0300" stop="20261212143000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">World Sport</title>
+    <desc lang="pt">Uma análise abrangente das notícias esportivas de todo o mundo, incluindo todos os principais destaques, perfis e entrevistas com os redatores e as estrelas do esporte.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F36%2F28368460_6f3295fc62c52477fb35ffa85e1a5dfc.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212143000 -0300" stop="20261212150000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Global Perspectives</title>
+    <desc lang="pt">Série de eventos ao vivo que reúne líderes, CEOs e inovadores para uma conversa sobre grandes ideias e liderança ousada.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F60%2F28608803_82579e1bb3f99b53c1e3497d14ea11b6.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212150000 -0300" stop="20261212160000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212160000 -0300" stop="20261212170000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212170000 -0300" stop="20261212180000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212180000 -0300" stop="20261212190000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212190000 -0300" stop="20261212200000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">World Sport</title>
+    <desc lang="pt">Uma análise abrangente das notícias esportivas de todo o mundo, incluindo todos os principais destaques, perfis e entrevistas com os redatores e as estrelas do esporte.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F36%2F28368460_6f3295fc62c52477fb35ffa85e1a5dfc.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212200000 -0300" stop="20261212210000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212210000 -0300" stop="20261212220000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212220000 -0300" stop="20261212230000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Smerconish</title>
+    <desc lang="pt">O jornalista Michael Smerconish apresenta as notícias mais importantes da política americana.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F16%2F84%2F16847438_6EB14462FF02ACC8.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212230000 -0300" stop="20261213010000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">World Sport</title>
+    <desc lang="pt">Uma análise abrangente das notícias esportivas de todo o mundo, incluindo todos os principais destaques, perfis e entrevistas com os redatores e as estrelas do esporte.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F36%2F28368460_6f3295fc62c52477fb35ffa85e1a5dfc.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213010000 -0300" stop="20261213020000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Global Perspectives</title>
+    <desc lang="pt">Série de eventos ao vivo que reúne líderes, CEOs e inovadores para uma conversa sobre grandes ideias e liderança ousada.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F60%2F28608803_82579e1bb3f99b53c1e3497d14ea11b6.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213020000 -0300" stop="20261213023000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213023000 -0300" stop="20261213030000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">World Sport</title>
+    <desc lang="pt">Uma análise abrangente das notícias esportivas de todo o mundo, incluindo todos os principais destaques, perfis e entrevistas com os redatores e as estrelas do esporte.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F36%2F28368460_6f3295fc62c52477fb35ffa85e1a5dfc.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213030000 -0300" stop="20261213040000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213040000 -0300" stop="20261213050000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213050000 -0300" stop="20261213053000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213053000 -0300" stop="20261213060000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Global Perspectives</title>
+    <desc lang="pt">Série de eventos ao vivo que reúne líderes, CEOs e inovadores para uma conversa sobre grandes ideias e liderança ousada.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F60%2F28608803_82579e1bb3f99b53c1e3497d14ea11b6.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213060000 -0300" stop="20261213070000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213070000 -0300" stop="20261213090000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213090000 -0300" stop="20261213100000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN This Morning Weekend</title>
+    <desc lang="pt">Acompanhe notícias de todo o mundo e debates descontraídos com Boris Sanchez e Amara Walker.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F39%2F21393739_D914CD52F658DA6F.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213100000 -0300" stop="20261213110000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Inside Politics With Manu Raju</title>
+    <desc lang="pt">Manu Raju tem uma conversa aprofundada sobre as histórias políticas mais importantes da semana, com um conjunto diversificado de analistas e entrevistas jornalísticas.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F27%2F22%2F27226055_dab24602c81d9378157a11f37971d5ca.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213110000 -0300" stop="20261213120000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">State of the Union With Jake Tapper and Dana Bash</title>
+    <desc lang="pt">Jake Tapper e Dana Bash reúnem grandes jornalistas, analistas e especialistas para lidar com questões domésticas prementes e diplomacia no cenário global.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F19%2F76%2F19762399_3040E480FD8FEA65.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213120000 -0300" stop="20261213130000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Fareed Zakaria GPS</title>
+    <desc lang="pt">O jornalista e autor Fareed Zakaria apresenta um panorama sobre os principais acontecimentos globais da semana com ênfases em novas ideias e soluções inovadoras para as maiores dificuldades mundiais.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F27%2F27%2F27279775_c2ca62db23ab3f45a680b67cac362231.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213130000 -0300" stop="20261213140000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Inside Politics With Manu Raju</title>
+    <desc lang="pt">Manu Raju tem uma conversa aprofundada sobre as histórias políticas mais importantes da semana, com um conjunto diversificado de analistas e entrevistas jornalísticas.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F27%2F22%2F27226055_dab24602c81d9378157a11f37971d5ca.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213140000 -0300" stop="20261213160000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">World Sport</title>
+    <desc lang="pt">Uma análise abrangente das notícias esportivas de todo o mundo, incluindo todos os principais destaques, perfis e entrevistas com os redatores e as estrelas do esporte.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F36%2F28368460_6f3295fc62c52477fb35ffa85e1a5dfc.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213160000 -0300" stop="20261213170000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213170000 -0300" stop="20261213180000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213180000 -0300" stop="20261213190000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213190000 -0300" stop="20261213200000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">World Sport</title>
+    <desc lang="pt">Uma análise abrangente das notícias esportivas de todo o mundo, incluindo todos os principais destaques, perfis e entrevistas com os redatores e as estrelas do esporte.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F36%2F28368460_6f3295fc62c52477fb35ffa85e1a5dfc.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213200000 -0300" stop="20261213210000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213210000 -0300" stop="20261213220000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213220000 -0300" stop="20261213230000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Luigi Mangione: When A Murder Becomes A Meme</title>
+    <desc lang="pt">Quando Luigi Mangione matou o CEO da UnitedHealthcare, Brian Thompson, muitos viram nele um herói popular. Para outros, ele era um assassino a sangue-frio. Acusado de um crime que pode resultar em prisão perpétua, Mangione é o centro deste programa.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F82%2F28823729_8bfb250ba862de82f3c37d47dd3ec233.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213230000 -0300" stop="20261214020000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">Fareed Zakaria GPS</title>
+    <desc lang="pt">O jornalista e autor Fareed Zakaria apresenta um panorama sobre os principais acontecimentos globais da semana com ênfases em novas ideias e soluções inovadoras para as maiores dificuldades mundiais.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F27%2F27%2F27279775_c2ca62db23ab3f45a680b67cac362231.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261214020000 -0300" stop="20261214030000 -0300" channel="CNN INTERNACIONAL">
+    <title lang="pt">CNN Newsroom</title>
+    <desc lang="pt">Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F25%2F21257297_4A10250BD116C497.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
   <programme start="20261210220000 -0300" stop="20261211020000 -0300" channel="COMBATE">
     <title lang="pt">Combate</title>
     <desc lang="pt">Acompanhe o melhor do mundo do MMA.</desc>
@@ -11188,6 +11576,499 @@
     <title lang="pt">O Método</title>
     <desc lang="pt">As técnicas, ferramentas e conhecimentos utilizados por experientes documentaristas na arte e no ofício de representarem a realidade.</desc>
     <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F74%2F28749630_f4ea93dd2107160c6509c6f4c10c4f90.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211015700 -0300" stop="20261211022000 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Operação Fronteira - Brasil : Fundo Falso</title>
+    <desc lang="pt">Um estrangeiro chega da fronteira boliviana com bagagens especiais; um menor desacompanhado viaja por região próxima ao Paraguai com encomenda suspeita; no estado de São Paulo, informações desencontradas de motorista e carona chamam atenção.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F63%2F28633157_675b18fb457f9b678a97d82e77fe8249.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211022000 -0300" stop="20261211024400 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Operação Fronteira - Brasil : Comboio Suspeito</title>
+    <desc lang="pt">Noite de combate ao contrabando e crimes ambientais na fronteira do Brasil.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F68%2F28680140_d657da6bb87761f33f68b1f73968e348.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211024400 -0300" stop="20261211030700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Operação Fronteira - Brasil : Fuga na Cidade</title>
+    <desc lang="pt">Um carro foge em alta velocidade em uma cidade na rota da fronteira com o Paraguai; um caminhoneiro é flagrado tentando camuflar mercadoria proibida; o passageiro de um ônibus na região da divisa com a Bolívia tenta ocultar uma mochila suspeita.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F68%2F28685314_76aeaac7356bb7e3ddfa1101b41ff11d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211030700 -0300" stop="20261211033500 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Operação Fronteira - Brasil : 1 Tonelada</title>
+    <desc lang="pt">A PRF suspeita de um caminhão que carrega uma máquina pesada e estranha perto da fronteira com o Paraguai; uma viagem de carro de aplicativo ao sul do país acaba na delegacia; um empresário chinês é flagrado com pedras misteriosas em sua mala.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F73%2F28732181_8a19a0b8f59a5c71fdf7796b8c5c2d86.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211033500 -0300" stop="20261211035800 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Operação Fronteira - Brasil : Cozinheira de Garimpo</title>
+    <desc lang="pt">PRF entra em ação contra garimpo ilegal, tráfico e fugitivos da justiça.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754462_14c931415c8ad4a1e7406a56c1cd768d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211035800 -0300" stop="20261211042600 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Operação Fronteira - Brasil : Motor Zumbi</title>
+    <desc lang="pt">O combate ao garimpo ilegal e ao tráfico de drogas na fronteira brasileira.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754609_d54a1f9fecca3c554730c5431ead5ba6.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211042600 -0300" stop="20261211044900 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Operação Fronteira - Brasil : Golpe do Seguro</title>
+    <desc lang="pt">Apreensão de drogas, carro roubado e fugitivo da Justiça na fronteira.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754293_b41bcc8ad1ef76a61d12c84b264602ec.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211044900 -0300" stop="20261211051700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Operação Fronteira - Brasil : Batedor</title>
+    <desc lang="pt">Policiais tentam descobrir uma conexão entre veículos suspeitos na divisa entre São Paulo e Paraná; uma mercadoria exótica chama a atenção em bagageiro de ônibus com bolivianos; um motorista tenta explicar um crime antigo ao ser parado pela PRF.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754770_267d0df68d0c581537ed8b657d6d685e.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211051700 -0300" stop="20261211060000 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Operação Fronteira: Suécia : Paddy Encontra Drogas</title>
+    <desc lang="pt">Olivia impede um golpe quando vê dois homens tentando trocar de malas; Paddy, o cão, descobre entorpecentes na fronteira de Skåne.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F20%2F93%2F20931692_F5855350A85B5665.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211060000 -0300" stop="20261211064900 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Febre do Ouro - Freddy Dodge ao Resgate : O Exército de Juan</title>
+    <desc lang="pt">Juan se vê em uma situação complicada quando dois soldados de Montanha se desesperam para encontrar ouro e se aposentar. A poucos dias do congelamento do inverno, ele recorre a uma lenda da mineração.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F66%2F28665167_cc40aad69eeae70935bbb7d9f8a7057e.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211064900 -0300" stop="20261211073300 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Largados e Pelados : Pântano Inclemente</title>
+    <desc lang="pt">Os sobrevivencialistas Jake Nodar e Melissa Miller enfrentam um pântano na Flórida infestado de cobras venenosas e jacarés. Quando um deles fica desorientado, as autoridades iniciam uma operação de busca.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754567_d7d5b11cf1a8a37d3236824d0372fc3a.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211073300 -0300" stop="20261211082300 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Largados e Pelados : Desafio na África</title>
+    <desc lang="pt">Um sobrevivente de ataques de cascavel, tubarão e urso e uma caçadora experiente enfrentam juntos a savana africana. Leões, hienas e o ambiente inóspito logo colocam suas habilidades à prova.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754648_6ed632d3ff33043e90e2f241c7dccbe2.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211082300 -0300" stop="20261211091300 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Desafio em Dose Dupla : Nuvens na Floresta</title>
+    <category lang="pt">Outros, Faça Você Mesmo, Reality Show</category>
+    <desc lang="pt">Dave e Cody vão para as florestas úmidas e sombrias do Panamá levando apenas um poncho, um frasco de amostras e um isqueiro quebrado.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754781_8f8160c9055d9c18a0e6c4f58d87ef90.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211091300 -0300" stop="20261211100600 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Desafio em Dose Dupla - Brasil : Mar de Morros</title>
+    <category lang="pt">Reality Show</category>
+    <desc lang="pt">Partindo do cenário de dois caçadores que se perdem no Vale do Ribeira, Leo Rocha e Coronel Leite começam a jornada com um desafio a mais: precisam encontrar-se reciprocamente na densa Mata Atlântica.</desc>
+    <rating system="Brazil">
+      <value>10</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F27%2F17%2F27178770_ac316231fb782ea0da68886c5a1f4aeb.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211100600 -0300" stop="20261211105800 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Ed Stafford, o Sobrevivente : Bornéu</title>
+    <category lang="pt">Ao ar livre, Turismo, Aventura</category>
+    <desc lang="pt">Ed enfrenta a selva de Bornéu completamente sozinho, sem água, comida ou sequer um canivete. Como ele conseguirá viver assim por dez dias?</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754659_ebcdea0696e7a62bf936e13a684adabf.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211105800 -0300" stop="20261211115000 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Ed Stafford, o Sobrevivente : Romênia</title>
+    <category lang="pt">Ao ar livre, Turismo, Aventura</category>
+    <desc lang="pt">Ed está perdido nos Montes Cárpatos completamente sozinho e sem nada: água, comida ou ferramentas. Ele conseguirá viver assim por dez dias?</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754407_79696b547d8ad142a65942ac50bbebaf.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211115000 -0300" stop="20261211133000 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Vida Remota : Pântano Perigoso</title>
+    <category lang="pt">Casa e Decoração, Ao ar livre, Reality Show</category>
+    <desc lang="pt">Para salvar uma propriedade rural da Geórgia que está sendo tomada por um pântano infestado de cobras e jacarés, os Raneys devem encontrar uma maneira engenhosa de recuperar as terras dos Buchannans da lama invasora e de tudo que ela traz consigo.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754735_0e3e61ad51ab33366d67ed77e6e86c99.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211133000 -0300" stop="20261211142000 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Largados e Pelados : Pântano Inclemente</title>
+    <category lang="pt">Ao ar livre, Reality Show, Aventura</category>
+    <desc lang="pt">Os sobrevivencialistas Jake Nodar e Melissa Miller enfrentam um pântano na Flórida infestado de cobras venenosas e jacarés. Quando um deles fica desorientado, as autoridades iniciam uma operação de busca.</desc>
+    <rating system="Brazil">
+      <value>14</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754567_d7d5b11cf1a8a37d3236824d0372fc3a.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211142000 -0300" stop="20261211151200 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Largados e Pelados : Desafio na África</title>
+    <category lang="pt">Ao ar livre, Reality Show, Aventura</category>
+    <desc lang="pt">Um sobrevivente de ataques de cascavel, tubarão e urso e uma caçadora experiente enfrentam juntos a savana africana. Leões, hienas e o ambiente inóspito logo colocam suas habilidades à prova.</desc>
+    <rating system="Brazil">
+      <value>14</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754648_6ed632d3ff33043e90e2f241c7dccbe2.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211151200 -0300" stop="20261211160100 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Desafio em Dose Dupla : Nuvens na Floresta</title>
+    <desc lang="pt">Dave e Cody vão para as florestas úmidas e sombrias do Panamá levando apenas um poncho, um frasco de amostras e um isqueiro quebrado.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754781_8f8160c9055d9c18a0e6c4f58d87ef90.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211160100 -0300" stop="20261211165000 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Desafio em Dose Dupla - Brasil : Mar de Morros</title>
+    <desc lang="pt">Partindo do cenário de dois caçadores que se perdem no Vale do Ribeira, Leo Rocha e Coronel Leite começam a jornada com um desafio a mais: precisam encontrar-se reciprocamente na densa Mata Atlântica.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F27%2F17%2F27178770_ac316231fb782ea0da68886c5a1f4aeb.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211165000 -0300" stop="20261211173900 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Ed Stafford, o Sobrevivente : Bornéu</title>
+    <desc lang="pt">Ed enfrenta a selva de Bornéu completamente sozinho, sem água, comida ou sequer um canivete. Como ele conseguirá viver assim por dez dias?</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754659_ebcdea0696e7a62bf936e13a684adabf.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211173900 -0300" stop="20261211182900 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Ed Stafford, o Sobrevivente : Romênia</title>
+    <desc lang="pt">Ed está perdido nos Montes Cárpatos completamente sozinho e sem nada: água, comida ou ferramentas. Ele conseguirá viver assim por dez dias?</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754407_79696b547d8ad142a65942ac50bbebaf.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211182900 -0300" stop="20261211200900 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Largados e Pelados : A Revanche das Abelhas</title>
+    <desc lang="pt">No cerrado brasileiro, os sobrevivencialistas Wes e Jesse enfrentam o calor escaldante, vespas paralisantes, abelhas agressivas e cascavéis venenosas; a fome obriga Jesse a atacar uma colmeia, mas acaba sofrendo graves consequências.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F74%2F28742931_2043d25538a89b66f576a49088c5e939.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211200900 -0300" stop="20261211210000 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Largados e Pelados: Espanha : A Volta para Casa</title>
+    <desc lang="pt">Faltando apenas três dias para o fim do desafio, alguns participantes estão tão debilitados que pensam em desistir. Nem todos concluem os 21 dias, mas os que resistiram iniciam hoje sua jornada de volta para casa.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754762_478b47123deb5ec5c11cd87d69f22cda.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211210000 -0300" stop="20261211221500 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Largados e Pelados : Inquebrável</title>
+    <desc lang="pt">Após sobreviver a uma queda quase fatal, uma acrobática equestre tenta aguentar 21 dias na Colômbia, mas quando ela e seu parceiro não conseguem encontrar comida, eles precisam enfrentar a dura possibilidade de morrer de fome.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F24%2F00%2F24002252_0278aac41e8c1aa10d8f669a935dc1d7.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211221500 -0300" stop="20261211235100 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Vida Remota - Missão Resgate : Sobrevivendo por Conta Própria</title>
+    <desc lang="pt">Após a trágica perda de seu pai e de sua esposa, um jovem colono tenta sobreviver sozinho nas montanhas da Carolina do Norte, utilizando técnicas que aprendeu na internet, mas a família Raney intervém.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757408_786180ce74bd4baeb5e9aa4ec6f920e0.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211235100 -0300" stop="20261212003700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">A Grande Família do Alasca : Tiros no Escuro</title>
+    <desc lang="pt">Estranhos disparos danificam propriedades às margens de Browntown e preocupam a alcateia; a força da família é testada quando os Browns precisam terminar um trabalho com poucas mãos para ajudar.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757306_be3a4ab260faf66192e666fafe796998.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212003700 -0300" stop="20261212012300 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">A Grande Família do Alasca : O Dia do Juízo Final</title>
+    <desc lang="pt">Os Browns aproveitam o início da primavera para caçar e fazer melhorias em Browntown. Mas, em 72 horas, a família será obrigada a abandonar tudo e enfrentar um destino incerto em Juneau, no Alasca.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757309_ccaa829a8ba745e7b64f96e2e8a35a60.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212012300 -0300" stop="20261212020300 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Construções Remotas : Refúgio em Grande Altitude</title>
+    <desc lang="pt">Joey Caiafa enfrenta ferimentos e os rigores do clima para construir um refúgio no alto de uma montanha no Colorado, nos Estados Unidos.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757496_079ad961c1cc8251dd5c3c2f57d6b0c1.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212020300 -0300" stop="20261212024700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">América do Norte : O Poder da Adaptação</title>
+    <desc lang="pt">O deserto está mais vivo do que você jamais imaginou. Humanos e animais resistem apesar da fúria da natureza. Do Vale da Morte aos desertos do México, criaturas lutam para sobreviver e se adaptam de forma impressionante.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757519_7388b9a775c4a8719d5d2e1116eff36a.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212024700 -0300" stop="20261212034100 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Planeta Azul II : As Profundezas</title>
+    <desc lang="pt">Veja como a vida resiste nas regiões mais profundas do oceano. Conheça as estratégias de caça das espécies abissais e uma incrível descoberta recente.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757437_90836575ac4817f9886f6254f8f36ddd.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212034100 -0300" stop="20261212043200 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Predadores : O Maior Desafio</title>
+    <desc lang="pt">Conheça a extraordinária variedade de técnicas usadas por predadores para pegar suas presas, incluindo o trabalho em equipe, o deslocamento furtivo, a exaustão da presa e a paciência para esperar o momento certo.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F58%2F21589691_C3EF7C686490BBDC.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212043200 -0300" stop="20261212051600 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">África : O Kalahari</title>
+    <desc lang="pt">David Attenborough descobre na Namíbia como as criaturas sobrevivem no Kalahari, o deserto mais antigo do mundo. Suricatos espertos são enganados por um pássaro, insetos gigantes perseguem aves, e girafas brigam na maior batalha já filmada.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F58%2F21589665_47C7A559F12C66C7.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212051600 -0300" stop="20261212060000 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Instintos da Vida Selvagem : A Grande Aventura</title>
+    <desc lang="pt">A paternidade é uma jornada como nenhuma outra, cheia de momentos de alegria e perigo, e no mundo animal os riscos não poderiam ser maiores: o sucesso garante o futuro da vida em nosso planeta.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757412_4e73224685bcbe8dc2f5e788ce3a443d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212060000 -0300" stop="20261212062300 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Encontro Selvagem com Coyote Peterson : A Noite dos Monstros do Rio</title>
+    <desc lang="pt">Coyote Peterson enfrenta os rios sinuosos de Maleny, na Austrália, em busca de um verdadeiro monstro do rio: a enguia esquiva e maciça de nadadeiras longas. Ele também encontra uma sorridente tartaruga com casca de serra.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789383_7d68e13c5eadd237d556eaa97720e697.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212062300 -0300" stop="20261212071200 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">América do Norte : O Poder da Adaptação</title>
+    <desc lang="pt">O deserto está mais vivo do que você jamais imaginou. Humanos e animais resistem apesar da fúria da natureza. Do Vale da Morte aos desertos do México, criaturas lutam para sobreviver e se adaptam de forma impressionante.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757519_7388b9a775c4a8719d5d2e1116eff36a.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212071200 -0300" stop="20261212080700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Éden : Galápagos - Ilhas Encantadas</title>
+    <desc lang="pt">Das encostas de lava até seu centro flamejante, descubra como este lugar se tornou uma das áreas de biodiversidade mais importantes do mundo.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757329_5b45d9c4e799eeb535bcbdcba8649fdb.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212080700 -0300" stop="20261212085600 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Planeta Terra II : Cidades</title>
+    <desc lang="pt">Muitos animais encontram oportunidades na selva urbana. Leopardos espreitam as ruas de Mumbai, falcões-peregrinos caçam em Nova York e milhões de estorninhos executam uma dança aérea sobre Roma.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F01%2F28012010_6094334bb247b5a50863e3e040a47c39.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212085600 -0300" stop="20261212095200 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Planeta Azul II : As Profundezas</title>
+    <desc lang="pt">Veja como a vida resiste nas regiões mais profundas do oceano. Conheça as estratégias de caça das espécies abissais e uma incrível descoberta recente.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757437_90836575ac4817f9886f6254f8f36ddd.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212095200 -0300" stop="20261212104700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Predadores : O Maior Desafio</title>
+    <desc lang="pt">Conheça a extraordinária variedade de técnicas usadas por predadores para pegar suas presas, incluindo o trabalho em equipe, o deslocamento furtivo, a exaustão da presa e a paciência para esperar o momento certo.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F58%2F21589691_C3EF7C686490BBDC.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212104700 -0300" stop="20261212113700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">África : O Kalahari</title>
+    <desc lang="pt">David Attenborough descobre na Namíbia como as criaturas sobrevivem no Kalahari, o deserto mais antigo do mundo. Suricatos espertos são enganados por um pássaro, insetos gigantes perseguem aves, e girafas brigam na maior batalha já filmada.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F58%2F21589665_47C7A559F12C66C7.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212113700 -0300" stop="20261212123200 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Sete Mundos, um Planeta : América do Norte</title>
+    <desc lang="pt">Um continente em transformação. No inverno, um lince espreita uma lebre e peixes-boi procuram fontes quentes para escapar do frio. No verão, peixes constroem pirâmides espetaculares e ursos polares caçam belugas.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757492_1ba9cc530cadbae7c2f774dd67c6cb2a.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212123200 -0300" stop="20261212132700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Ilhas Tropicais : Havaí</title>
+    <desc lang="pt">Descubra como as diversas ilhas do Havaí se formaram e a incrível fauna selvagem que elas abrigam.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F01%2F28011636_3bc1de89c80b62e6c166a01e1a5a3d42.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212132700 -0300" stop="20261212141700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Gladiadores da Natureza : Zona Costeira</title>
+    <desc lang="pt">Os gladiadores que habitam os cursos d&#x27;água do norte dos Estados Unidos. Com o derretimento da neve na primavera, a competição começa: águias enfrentam garças, ursos disputam entre si e libélulas encaram insetos marinhos gigantes e venenosos.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F23%2F69%2F23694032_ea80368f520d158b0a673ca192dfee2b.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212141700 -0300" stop="20261212150700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Menu Selvagem : México: Floresta de Altitude</title>
+    <desc lang="pt">Josh James e Matt Tebbutt viajam para uma floresta impenetrável no México, repleta de perigos e desafios. Sua primeira tarefa é encontrar uma clareira plana para montar um acampamento.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757264_227ddd4f6b354524071d0ecbe1f9af2f.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212150700 -0300" stop="20261212155700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Desafio em Dose Dupla - Brasil : Hato Aurora</title>
+    <desc lang="pt">Tigre e Rene precisam sair vivos da região de Los Llanos, o coração de uma savana entre os Andes e a Floresta Amazônica, na Colômbia. Contando apenas com objetos que encontram pelo caminho e suas técnicas, a dupla precisa cruzar águas escuras.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F09%2F28095301_7a5cd59a1986ca0d9e460f568d744c48.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212155700 -0300" stop="20261212164700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Desafio em Dose Dupla - Brasil : Chicuí - A Floresta Tropical</title>
+    <desc lang="pt">Tigre e Rene são encurralados na densa, úmida e inabitável floresta tropical de Chicuí, na Colômbia. Desta vez, eles precisam usar técnicas de sobrevivência eficazes e criativas para navegar por manguezais.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F14%2F28146786_cfc42823c51aaa30f26fba64d8d7a8d3.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212164700 -0300" stop="20261212173700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Ed Stafford - Desafio Mortal : Bolívia</title>
+    <desc lang="pt">Ed precisa confiar em sua experiência e engenhosidade para sobreviver no deserto do Atacama, o mais elevado e árido deserto do mundo.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F52%2F28524035_9481b43c4190ef2952d993939744ee89.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212173700 -0300" stop="20261212182600 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Ed Stafford - Desafio Mortal : Bulgária</title>
+    <desc lang="pt">Ed se perde entre os imponentes Montes Ródope, no sul da Bulgária.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F52%2F28524161_99015ff241a17b254aae44fa41442393.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212182600 -0300" stop="20261212191500 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Ed Stafford - Desafio Mortal : Laos</title>
+    <desc lang="pt">O Laos ostenta paisagens fascinantes, penhascos de calcário e vales misteriosos. Também esconde milhares de minas terrestres, vestígios da Guerra da Indochina - é essa terra que Ed precisa conquistar.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F52%2F28524274_f3e83ae6cd43b74c9003ff32ca2270fa.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212191500 -0300" stop="20261212200400 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Ed Stafford, o Sobrevivente : Austrália</title>
+    <desc lang="pt">Ed está perdido no litoral hostil da Austrália Ocidental sozinho, sem água, comida ou ferramentas. Ele conseguirá viver assim por dez dias?</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F43%2F28433301_52019e8cf71b83e6fe0a6234cb4932c2.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212200400 -0300" stop="20261212205300 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Ed Stafford, o Sobrevivente : Botswana</title>
+    <desc lang="pt">Ed enfrenta os perigos do Delta do Okavango, no sul da África, sozinho, sem água, comida ou ferramentas. Ele conseguirá viver assim por dez dias?</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F76%2F28763628_b9011b3c121ec2f41e4b65f73af80478.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212205300 -0300" stop="20261212214200 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Ed Stafford, o Sobrevivente : Venezuela</title>
+    <desc lang="pt">Ed está perdido nas florestas tropicais da Venezuela. Ele não tem comida, não tem água e nem uma faca. Como ele fará para aguentar por dez dias?</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F43%2F28438898_e266dd11a2519cb9faa74816bf8f61f4.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212214200 -0300" stop="20261212220600 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Operação Fronteira - Brasil : Fuga por Canavial</title>
+    <desc lang="pt">Em Goiás, a PRF persegue o motorista que foge por canavial. Mãe chama a atenção por nervosismo em ônibus. Uma análise de risco aponta carro suspeito.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F76%2F28760783_351ee96fb76a7f3fe19e7dc46df80b74.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212220600 -0300" stop="20261212223300 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Operação Fronteira - Brasil : Comboio de Muambeiros</title>
+    <desc lang="pt">No Mato Grosso do Sul, a operação da PRF mira muambeiros. Em Corumbá, uma carga sem dono é encontrada em ônibus. Em São Paulo, a PRF apreende um preso com mandado em aberto.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F76%2F28760794_f4e1c7169d77de9f457888486e4c2182.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212223300 -0300" stop="20261212225700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Operação Fronteira - Brasil : Carga de Erva-Mate</title>
+    <desc lang="pt">No Mato Grosso do Sul, passageiros de ônibus carregam ilícitos. Em Dourados, caminhão de mate levanta suspeita. Dupla é detida com carga suspeita no Rio Grande do Sul.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F76%2F28760640_f7afb8c21cb032ac0db7ecffb4e89a57.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212225700 -0300" stop="20261212232400 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Aeroporto - Área Restrita</title>
+    <desc lang="pt">Jovem monitorada vinda da Europa é procurada no Rio. Em Foz, agentes buscam por produtos ocultos. Em Guarulhos, chinês é fiscalizado.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F81%2F28818891_76ae2546daaaa73cff85bb417d8b1191.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212232400 -0300" stop="20261212235100 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Aeroporto - Área Restrita</title>
+    <desc lang="pt">No Galeão, a suspeita é de tráfico humano. Em Fortaleza, viajante pode perder sua bagagem. Em Foz, agentes abordam dupla com ilícitos.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F81%2F28818892_95405f8aebbce05cb692f1895c7bc67f.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212235100 -0300" stop="20261213003700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Aeroporto - Área Restrita: Estados Unidos : O Relógio do Meu Irmão</title>
+    <desc lang="pt">O aumento das tarifas leva alguns cidadãos a comprarem artigos de luxo no exterior por 40% a menos e trazê-los para casa sem pagar os devidos impostos. Porém, uma viajante afirma estar com um relógio de 50 mil dólares que pertence ao irmão.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F74%2F28749155_353a1442bf2369a6cfb981824adb05f1.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213003700 -0300" stop="20261213010300 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Aeroporto - Área Restrita : A União Faz a Força</title>
+    <desc lang="pt">Agentes da Imigração e aula prática do InterCops, com participação de vários policiais do mundo, se deparam com suspeitos de terrorismo e trabalho escravo.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F51%2F28515553_f128b2658aa77044ef8c43c4aaddb3f2.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213010300 -0300" stop="20261213012700 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Aeroporto - Área Restrita : Pátria Amada</title>
+    <desc lang="pt">Polícia Federal e Receita Federal se unem para prender um traficante de drogas saindo do país. Na alfândega, agentes aduaneiros se deparam com um novo esquema para entrada ilegal de produtos e joias.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F69%2F28691490_241bd8e1c79ab66b724a16b545f7b845.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213012700 -0300" stop="20261213015200 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Aeroporto - Área Restrita : Fechado para Pousos</title>
+    <desc lang="pt">Uma passageira paga um preço alto por desconhecer as leis alfandegárias, enquanto outra demora a revelar a verdade sobre as substâncias ilícitas encontradas em sua mala.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F69%2F28691553_425e7c0a1e962ef060f2540b58117ca8.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213015200 -0300" stop="20261213021800 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Aeroporto - Área Restrita : Melhor Falar Agora!</title>
+    <desc lang="pt">Uma mala com cocaína é deixada para trás no aeroporto, mas, para surpresa geral, o dono resolve voltar para buscá-la. Os agentes da Receita Federal e da Vigilância Agropecuária agem em conjunto em um dia cheio de apreensões.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F69%2F28691795_6bcdc87658b13afa240ec0508968c94d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213021800 -0300" stop="20261213024200 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Aeroporto - Área Restrita : Excesso de Bagagem</title>
+    <desc lang="pt">Uma passageira vinda de Miami tenta enganar os agentes da Receita de forma inusitada. Funcionárias do aeroporto correm para ajudar um passageiro a embarcar com seu cachorro para o Canadá.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F69%2F28691863_8ed13006b75bb8cb0823682e7c8ea0a8.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213024200 -0300" stop="20261213030800 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Aeroporto - Área Restrita : Impedidos de Embarcar</title>
+    <desc lang="pt">Uma passageira leva um pacote suspeito na bagagem e é retirada do avião momentos antes de decolar. Um suposto caso de racismo mobiliza os funcionários do aeroporto. Uma brasileira volta da Europa carregando um segredo.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F35%2F28356251_e001151b884089d81800b8f15829219b.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213030800 -0300" stop="20261213033300 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Aeroporto - Área Restrita : Você Está me Acusando?</title>
+    <desc lang="pt">Em São Paulo, os agentes da Receita Federal efetuam uma grande apreensão de mercadorias falsificadas. No setor de Remessas Internacionais do Rio de Janeiro, cães farejadores buscam drogas em cargas inusitadas.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F35%2F28356379_9663742265a79d65bc92ca77b351d388.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213033300 -0300" stop="20261213035900 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Aeroporto - Área Restrita : Autorização de Menores</title>
+    <desc lang="pt">Uma passageira leva um pacote suspeito na bagagem e é retirada do avião momentos antes de decolar. Um suposto caso de racismo mobiliza os funcionários do aeroporto. Uma brasileira volta da Europa carregando um segredo.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F35%2F28356412_5cf3bfe3a2a29290bed9be055c14dcb3.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213035900 -0300" stop="20261213042300 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Aeroporto - Área Restrita : Vamos Perder Nosso Voo?</title>
+    <desc lang="pt">Um passageiro se recusa a ter seu excesso de mercadoria retido pela Receita Federal. Um casal tenta sair do país com anabolizantes proibidos na bagagem.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F35%2F28356499_eb608c9fdfc114a00bc6e97f4aa7eec0.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213042300 -0300" stop="20261213044900 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Aeroporto - Área Restrita : O que Você Está Trazendo na Bagagem?</title>
+    <desc lang="pt">Um passageiro acima de qualquer suspeita acaba se entregando ao contar mal sua história. Viajantes desavisados precisam acertar as contas - e os impostos - na alfândega.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F54%2F28545274_59c2361b2b152578b679d501ed764bad.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213044900 -0300" stop="20261213051300 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Aeroporto - Área Restrita : Está Pegando Bastante Fogo!</title>
+    <desc lang="pt">Um raro nevoeiro atrasa os voos, afetando o trabalho dos agentes na espera de um alvo. Um incêndio próximo ao aeroporto ameaça atingir a área restrita e os bombeiros devem agir com cuidado.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F54%2F28545164_ed505b63524bcdb5956a0328da572519.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213051300 -0300" stop="20261213060000 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Os Quebradores da Banca : O Árbitro Corrupto</title>
+    <desc lang="pt">Um árbitro da NBA ganha milhares de dólares no maior esquema de apostas da história do esporte profissional.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F23%2F73%2F23739224_6266e4f1e0dfb709a1fb5ef892098234.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213060000 -0300" stop="20261213063900 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Construções no Alasca : Minha Vida Está em Suas Mãos</title>
+    <desc lang="pt">Três novos casais desafiam as intempéries do Alasca. Mike e Kathleen constroem um chalé em uma área de tundra; Mike e Teresa constroem um chalé complexo; Paige e Cody criam um centro de treinamento para cães.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789413_67f995f7f2c00a4e78ef488360d35bcf.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213063900 -0300" stop="20261213073400 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Predadores : Corrida contra o Tempo</title>
+    <desc lang="pt">Os litorais são um habitat em contínua transformação - o único em que predadores do ar, da terra e do mar se encontram. Golfinhos saem do mar para pescar, polvos caminham e baleias-corcundas se reúnem para se alimentar.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F66%2F28668427_5f13acd2c0c7c3609c032f04eee623d4.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213073400 -0300" stop="20261213083000 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Ilhas Tropicais : Madagascar</title>
+    <desc lang="pt">Acompanhe uma viagem fascinante por Madagascar, a mais antiga ilha da Terra. Ao longo de milênios, ela deu lugar a mais plantas e animais singulares do que qualquer outra do mundo, de lêmures a camaleões.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F75%2F21754347_082B7D85BD7D62EE.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213083000 -0300" stop="20261213092000 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">África : África em Close Up</title>
+    <desc lang="pt">Os desertos escaldantes, as montanhas geladas e as florestas densas da África testam a resistência das equipes de filmagem.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F72%2F28725374_b251c041f16d6aa6f6eceb4f9a8aa085.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213092000 -0300" stop="20261213101400 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Sete Mundos, um Planeta : Europa</title>
+    <desc lang="pt">Na Europa, a fauna selvagem sobrevive ao lado da população humana. Neste continente de contos de fadas, lobos uivam nas florestas, dragões se escondem em cavernas e filhotes de urso vagam pelas matas.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F72%2F28725639_82ff7e621640e83bac617a937f78839d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213101400 -0300" stop="20261213110800 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Éden : Luangwa - O Vale Esmeralda</title>
+    <desc lang="pt">No final do Grande Vale do Rift, na África Oriental, existe uma terra que o tempo esqueceu: as savanas do vale do rio Luangwa.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F72%2F28725369_272d92769c73d253ced0df811bdae842.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213110800 -0300" stop="20261213115900 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Planeta Terra II : Florestas</title>
+    <desc lang="pt">As florestas são os habitats mais competitivos da Terra. Selvas inundadas abrigam onças que caçam jacarés e golfinhos. Em Madagascar, criaturas bioluminescentes são filmadas pela primeira vez.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F25%2F97%2F25976345_1ff5125a5485c3e2ab9e07d579d2bd08.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213115900 -0300" stop="20261213125000 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Gladiadores da Natureza : Costa Selvagem</title>
+    <desc lang="pt">Os gladiadores da Austrália: cangurus boxeadores e aranhas venenosas lutam para sobreviver às mudanças climáticas.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F23%2F62%2F23628056_3caf4bcf00843abc92d0caf6603adc2f.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213125000 -0300" stop="20261213134100 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Instintos da Vida Selvagem : A Grande Aventura</title>
+    <desc lang="pt">A paternidade é uma jornada como nenhuma outra, cheia de momentos de alegria e perigo, e no mundo animal os riscos não poderiam ser maiores: o sucesso garante o futuro da vida em nosso planeta.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757412_4e73224685bcbe8dc2f5e788ce3a443d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213134100 -0300" stop="20261213143500 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Reino Selvagem</title>
+    <desc lang="pt">O leopardo Olimba encontra uma parceira, mas a sorte muda para os leões. Enchentes extremas trazem desastre para as hienas, e Mutima precisa partir.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F52%2F28526802_5cc270d8c0ab8eec26d985776c0cc3e6.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213143500 -0300" stop="20261213153200 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Dinastias : Hiena</title>
+    <desc lang="pt">Com o surgimento de uma jovem rival, uma rainha hiena-malhada luta para manter seu domínio, enquanto tenta criar uma família nas vastas e implacáveis savanas da planície.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F52%2F28520771_ff4695fd266eda0f1253ea427408ff36.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213153200 -0300" stop="20261213162900 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Largados e Pelados - Brasil : A Caça do Jacaré</title>
+    <desc lang="pt">Os especialistas em sobrevivência avaliam possíveis estratégias para chegar no ponto de extração. Um participante executa o plano mais arriscado: caçar um jacaré.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F64%2F28643812_2f3b455121aa261199eda9703f20bbac.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213162900 -0300" stop="20261213173600 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Largados e Pelados - Brasil : Missão Final</title>
+    <desc lang="pt">Na etapa final, os participantes encontram-se no limite de suas capacidades físicas e mentais. Sem fontes significativas de proteínas, carecem da energia necessária para enfrentar a jornada até o ponto de extração, comprometendo suas chances.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F67%2F28675663_666d194c39c38d4a288c5c22c6c04227.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213173600 -0300" stop="20261213191600 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Largados e Pelados : Estados Unidos</title>
+    <desc lang="pt">Dois estrangeiros tentam se tornar os primeiros participantes do programa a concluir o desafio de 21 dias em solo americano. No entanto, cascavéis e temperaturas baixíssimas ameaçam seu objetivo.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F77%2F28776701_9f37af8f142496716c01f28ed64ff4d0.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213191600 -0300" stop="20261213200500 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Largados e Pelados : Trapaceiros da Cidade em Meio à Natureza</title>
+    <desc lang="pt">Dois trapaceiros da selva urbana de Nova York testam se são capazes de sobreviver a 14 dias na África do Sul. Mas o território árduo, o calor extremo e a escassez de recursos causarão mais dificuldades do que eles imaginam.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F76%2F28760546_21b445b0cbdf387a172ffda3d0e1aae1.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213200500 -0300" stop="20261213214300 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Largados e Pelados : Sede Mortal nos Everglades</title>
+    <desc lang="pt">Dois sobreviventes lutam para suportar 21 dias de desidratação extrema nos Everglades, região assolada pela seca. Sem água potável, a dupla corre risco de desistir.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F76%2F28760535_77aad2c5192e31191b3eb946abb9c2b7.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213214300 -0300" stop="20261213232000 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Largados e Pelados : O Retorno do Rei</title>
+    <desc lang="pt">A lenda Steven Lee Hall Jr. é o parceiro de duas sobrevivencialistas novatas em uma floresta inóspita no Kentucky. As perigosas cobras cabeças-de-cobre e tempestades violentas abalam até o rei da floresta.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F76%2F28763510_d8883edcdc44053cadad5489e33b4a0c.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213232000 -0300" stop="20261214000400 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Conspirações e Ficções : Pânico dos Drones em Jersey</title>
+    <desc lang="pt">Andrew investiga teorias da conspiração sobre aeronaves misteriosas no céu de Nova Jersey e revela a verdade por trás dos avistamentos que causaram pânico.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F76%2F28763626_8e87d58b24ecd45bb47d586af57f41d1.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261214000400 -0300" stop="20261214005200 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Rumo ao Desconhecido : Mistérios dos Manuscritos do Mar Morto</title>
+    <desc lang="pt">Josh Gates viaja para a Terra Santa para encontrar um arqueólogo que descobriu os novos Manuscritos do Mar Morto. Ele também conhece uma tecnologia de restauração que pode mudar nossa interpretação da Bíblia.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F76%2F28763578_55052141ec4184e1ffaf402e00883834.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261214005200 -0300" stop="20261214013900 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Rumo ao Desconhecido : O Tesouro do Manuscrito de Cobre</title>
+    <desc lang="pt">Josh Gates investiga um Manuscrito do Mar Morto com enigmas que podem levar a um antigo tesouro. Seguindo novas pistas, Josh percorre o deserto da Jordânia em busca da fortuna perdida.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F76%2F28763573_83a8d84b1dfafca717ae75574f8206c6.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261214013900 -0300" stop="20261214022600 -0300" channel="DISCOVERY CHANNEL">
+    <title lang="pt">Rumo ao Desconhecido : Em Busca da Fortuna de Sir Francis Drake</title>
+    <desc lang="pt">Josh Gates procura o tesouro perdido de um pirata lendário, Sir Francis Drake. Ao lado de caçadores de tesouros e arqueólogos marinhos, Josh busca uma arca com ouro espanhol e os restos mortais do próprio Drake.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F76%2F28763756_05c665629f3c41a645975f0fd1e5e4fd.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
   </programme>
   <programme start="20261211012700 -0300" stop="20261211021500 -0300" channel="DISCOVERY HOME &amp; HEALTH">
     <title lang="pt">Mama June - Vida Nova : A Grande Revelação</title>
@@ -15803,6 +16684,111 @@
     <title lang="pt">Paraísos pelo Mundo - Praias : Um Paraíso no Panamá</title>
     <desc lang="pt">Uma família de Iowa que adora viajar pelo mundo decide se estabelecer no Panamá. O casal não tem medo de encarar reformas, e sua lista de desejos inclui ouvir os sons da floresta e do oceano diariamente.</desc>
     <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F22%2F95%2F22959896_3d9468aa1b062a6736d3a45327dfe45d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211060000 -0300" stop="20261211120000 -0300" channel="DOG TV">
+    <title lang="pt">Programação Dog TV</title>
+    <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261211120000 -0300" stop="20261211180000 -0300" channel="DOG TV">
+    <title lang="pt">Programação Dog TV</title>
+    <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261211180000 -0300" stop="20261212000000 -0300" channel="DOG TV">
+    <title lang="pt">Programação Dog TV</title>
+    <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261212000000 -0300" stop="20261212060000 -0300" channel="DOG TV">
+    <title lang="pt">Programação Dog TV</title>
+    <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261212060000 -0300" stop="20261212120000 -0300" channel="DOG TV">
+    <title lang="pt">Programação Dog TV</title>
+    <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261212120000 -0300" stop="20261212180000 -0300" channel="DOG TV">
+    <title lang="pt">Programação Dog TV</title>
+    <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261212180000 -0300" stop="20261213000000 -0300" channel="DOG TV">
+    <title lang="pt">Programação Dog TV</title>
+    <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261213000000 -0300" stop="20261213060000 -0300" channel="DOG TV">
+    <title lang="pt">Programação Dog TV</title>
+    <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261213060000 -0300" stop="20261213120000 -0300" channel="DOG TV">
+    <title lang="pt">Programação Dog TV</title>
+    <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261213120000 -0300" stop="20261213180000 -0300" channel="DOG TV">
+    <title lang="pt">Programação Dog TV</title>
+    <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261213180000 -0300" stop="20261214000000 -0300" channel="DOG TV">
+    <title lang="pt">Programação Dog TV</title>
+    <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261214000000 -0300" stop="20261214060000 -0300" channel="DOG TV">
+    <title lang="pt">Programação Dog TV</title>
+    <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261214060000 -0300" stop="20261214120000 -0300" channel="DOG TV">
+    <title lang="pt">Programação Dog TV</title>
+    <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261214120000 -0300" stop="20261214180000 -0300" channel="DOG TV">
+    <title lang="pt">Programação Dog TV</title>
+    <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261214180000 -0300" stop="20261215000000 -0300" channel="DOG TV">
+    <title lang="pt">Programação Dog TV</title>
+    <desc lang="pt">Com 24h de programação desenvolvida cientificamente para atender a visão e audição dos cãezinhos, o DOGTV é a companhia perfeita para entreter seu melhor amigo. Assine já por R$19,90</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
   </programme>
   <programme start="20261211015400 -0300" stop="20261211020100 -0300" channel="DUMDUM">
     <title lang="pt">Flash, o Aventureiro : Jabuti</title>
@@ -35613,6 +36599,550 @@
     <title lang="pt">Coliseu : A Gladiadora</title>
     <desc lang="pt">Durante os jogos que o Imperador Trajano realizou em 107 d.C., a multidão do Coliseu presenciou a entrada na arena de uma gladiadora, chamada Mévia, que entrou na arena para lutar após ter tido que renunciar ao seu status de cidadã livre de Roma.</desc>
     <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F18%2F58%2F18585722_B8C5D286B7BE8C9E.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211013000 -0300" stop="20261211021400 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Mentiras Criminosas : Um Homicídio É uma Carga Pesada</title>
+    <desc lang="pt">O caminhoneiro Albert Thomas é morto a tiros em seu caminhão, e a polícia tem poucas pistas para chegar ao assassino. Dois anos depois, uma confissão resolve o caso e desvenda uma rede de mentiras de uma década.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F23%2F90%2F23902146_262cd0d773660b95dc18678ec532435d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211021400 -0300" stop="20261211025700 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">People Magazine - Além da Notícia : O Assassino de Delphi</title>
+    <desc lang="pt">Uma cidade rural tranquila é abalada quando duas adolescentes saem para uma caminhada e são encontradas mortas. A polícia descobre que uma das garotas pode ter gravado o assassino com o celular e corre para pegá-lo.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754731_920c1bb02c8f89f6b525f3b5b3b8c34a.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211025700 -0300" stop="20261211034100 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Assassinato de uma Sexta à Noite : Pego em uma Armadilha</title>
+    <desc lang="pt">Jaz Granderson, de 27 anos, técnico de futebol americano de uma escola particular, morre pouco após ligar para a emergência após ser baleado. A polícia tenta identificar uma mulher misteriosa que atraiu Jaz para a morte.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754336_fda5331f6bdf4178dfeb7200ce91c5da.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211034100 -0300" stop="20261211042500 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Ainda um Mistério : Segredos nos Carros</title>
+    <desc lang="pt">Depois de sair com amigos, Jaleayah Davis de 20 anos é encontrada morta de forma brutal; Kelsie Schelling, uma jovem grávida de 21 anos, desaparece depois de dirigir duas horas para dar a notícia ao pai do bebê.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754629_26d896f92423e703cac9776ff72bb94c.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211042500 -0300" stop="20261211050800 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Câmera Crime : A Emboscada</title>
+    <desc lang="pt">Don Fluitt é assassinado e o crime é registrado por uma câmera de segurança. As imagens e o áudio gravados pouco antes do homicídio escondem uma reviravolta surpreendente.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28754487_97060f6a98b28de5f481387d6a7244d7.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211050800 -0300" stop="20261211053000 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Sinais de um Psicopata : Jovem Demais para Morrer</title>
+    <desc lang="pt">A polícia encontra o corpo de uma adolescente em uma vala, com dois ferimentos de bala. Dois amigos da vítima garantem que a morte foi acidental, mas os investigadores descobrem que o crime foi cometido por psicopatas.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F65%2F28659384_9645def483417f15bc86db4c29ceb77d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211053000 -0300" stop="20261211060000 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Sinais de um Psicopata : Desculpa para Matar</title>
+    <desc lang="pt">Uma cidade de Nova Hampshire se abala quando quatro adolescentes assassinam uma mulher e mutilam a filha dela, de 11 anos. Os investigadores descobrem dois suspeitos que não são criminosos comuns, mas psicopatas sádicos.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F65%2F28659675_4a6629fe113022817844bfac118726d1.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211060000 -0300" stop="20261211063300 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Sinais de um Psicopata : Me Chamaram de Tormentosa</title>
+    <desc lang="pt">Em Deerfield, Ohio, após o assassinato brutal de um jovem, a principal suspeita é sua esposa.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789644_93fa1778268e9514d9e591a490d5bae8.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211063300 -0300" stop="20261211071600 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">DNA Criminoso : Disputa entre Irmãos</title>
+    <desc lang="pt">A família Fuss acredita que todos os seus sonhos estão se tornando realidade. No entanto, a rivalidade entre irmãos rapidamente se espalha e acaba saindo do controle. E, diante desse cenário, o que todos sempre temeram finalmente acontece.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789701_15f57a983b423c544603f6b444c0387d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211071600 -0300" stop="20261211080000 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">DNA Criminoso : A Luta de Uma Mãe</title>
+    <desc lang="pt">Um médico e sua esposa vivem a vida dos sonhos com suas lindas filhas. No entanto, quando o casamento começa a apresentar uma série de problemas, o lado violento do marido vem à tona e o sonho se transforma em pesadelo.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789452_8e4ea7340a2948acbc53b7553b82b3d9.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211080000 -0300" stop="20261211084300 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Vivendo com o Inimigo : Ele Fingiu me Salvar</title>
+    <category lang="pt">Policial, Mistério</category>
+    <desc lang="pt">Rodney Metzer salva sua esposa, Morgan, de um encontro violento, mas ela logo desconfia que ele não seja nenhum herói, e sim alguém que recorre a estratégias sinistras para impedir que ela o abandone.</desc>
+    <rating system="Brazil">
+      <value>14</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789141_c807d710f2f5afb937c5f24280e99bc0.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211084300 -0300" stop="20261211092700 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Vivendo com o Inimigo : Um Lugar Especial no Inferno</title>
+    <category lang="pt">Policial, Mistério</category>
+    <desc lang="pt">Faith Green pensa que sabe tudo sobre o passado de Gregory Green quando o reencontra na igreja. Criada para acreditar em perdão, ela dá uma segunda chance ao rapaz, uma decisão que traz consequências trágicas.</desc>
+    <rating system="Brazil">
+      <value>14</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789528_e8ab8ce969463f05aff149fb63013d7d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211092700 -0300" stop="20261211101100 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Vidas Destruídas : A Madeira</title>
+    <category lang="pt">Policial, Mistério</category>
+    <desc lang="pt">Em Portland, Oregon, no ano de 1990, uma jovem sobrevive a um ataque brutal. Uma mãe vê seu pior pesadelo se tornar realidade. E um detetive descobre que o serial killer é alguém que ele já conhece.</desc>
+    <rating system="Brazil">
+      <value>16</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F36%2F28365163_61ed215a93d1b4b13877378775d8883e.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211101100 -0300" stop="20261211105400 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Vidas Destruídas : Assassino do Tronco Velho</title>
+    <category lang="pt">Policial, Mistério</category>
+    <desc lang="pt">Uma mulher lamenta a morte da irmã em um incêndio, mas um detetive descobre que foi um homicídio. Um homem descobre a verdadeira natureza de seu irmão.</desc>
+    <rating system="Brazil">
+      <value>16</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F37%2F28370488_3a25ea5e1730f46bac34fd7f1bd74da8.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211105400 -0300" stop="20261211113800 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Emboscada : Mantenha Seus Amigos por Perto</title>
+    <category lang="pt">Policial, Mistério</category>
+    <desc lang="pt">Anna Lisa Raymundo parece ter uma vida perfeita: uma carreira promissora, uma bela casa e um namorado que a ama. Uma traição, porém, interrompe tragicamente seu sonho de formar uma família.</desc>
+    <rating system="Brazil">
+      <value>14</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789165_162d2845822a334fc75b7a77be233260.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211113800 -0300" stop="20261211122100 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Emboscada : Inferno Sobre Rodas</title>
+    <category lang="pt">Policial, Mistério</category>
+    <desc lang="pt">Diane Snellen é uma mulher de meia-idade que dirige motocicletas e tem uma relação conturbada com a filha adolescente. Quando é assassinada brutalmente dentro da própria casa, a polícia desconfia das pessoas próximas.</desc>
+    <rating system="Brazil">
+      <value>14</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789285_3ce6bf8237bb0e42ad7c979e4fdf8e46.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211122100 -0300" stop="20261211130500 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Diabólicos - A Face Oculta do Amor : O Diabo Mascarado</title>
+    <category lang="pt">Policial</category>
+    <desc lang="pt">Um carro aparece queimado na estrada na mesma noite em que a mãe de dois filhos desaparece. Os dois eventos estão conectados e levam os investigadores a um criminoso que estava escondido.</desc>
+    <rating system="Brazil">
+      <value>16</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789743_229f25ef9def0288bb9311e3e62614a2.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211130500 -0300" stop="20261211134800 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Diabólicos - A Face Oculta do Amor : A Mão que Rouba o Berço</title>
+    <category lang="pt">Policial</category>
+    <desc lang="pt">Dois crimes muito parecidos ocorrem a 600 quilômetros de distância, com a morte de mães jovens e o desaparecimento de seus filhos. Anos depois, a polícia desvenda um plano sórdido, que deixa os detetives em choque.</desc>
+    <rating system="Brazil">
+      <value>16</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F42%2F28427793_e7e9f24806b7ced401eeff062723b87a.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211134800 -0300" stop="20261211143100 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Crime em Tempo Real : Irreconhecível</title>
+    <category lang="pt">Policial</category>
+    <desc lang="pt">Um assassinato é filmado por câmeras e a polícia em Enid, Oklahoma, usa a tecnologia para capturar um trio de assassinos; em Dubuque, Iowa, os investigadores usam vídeos para achar o assassino de uma mulher.</desc>
+    <rating system="Brazil">
+      <value>16</value>
+    </rating>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789232_c130fce9da2526140ba7652d59467bc3.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211143100 -0300" stop="20261211151500 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Crime em Tempo Real : Aviso de Gatilho</title>
+    <desc lang="pt">No condado de Indian River, na Flórida, o que começa como um furto vira uma perseguição mortal; em Sioux City, Iowa, a polícia usa tecnologia para solucionar um assassinato em um triângulo amoroso.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789339_47317edd770e238e60abbce3a5596610.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211151500 -0300" stop="20261211155800 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Crime em Tempo Real : Corra, Junior; Vigilância de Bairro</title>
+    <desc lang="pt">Em Nova York, um garoto de 15 anos é morto e as câmeras de segurança registram o ataque e os assassinos; em Baltimore, a polícia usa o sistema de segurança de um vizinho para resolver o caso.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789814_0d282602a2ba433402bcefcc5c4234ad.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211155800 -0300" stop="20261211164200 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Vivendo com o Inimigo - Sombras da Morte : O que Ele Levou</title>
+    <desc lang="pt">O perpetrador de um tiroteio brutal afirma que os seus assassinatos não foram aleatórios e um promotor deve tentar separar os fatos da ficção.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789767_492e8f22c3d8f68c794a58a62e2be917.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211164200 -0300" stop="20261211172500 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Vivendo com o Inimigo - Sombras da Morte : 360 Graus de Terror</title>
+    <desc lang="pt">Em 2017, a esperança de um jovem casal em viver feliz para sempre termina em um banho de sangue, deixando duas avós sofrendo com um terror e uma dor insuportáveis.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789170_5f885ca9280fe2c0f188cf0880d689f6.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211172500 -0300" stop="20261211180900 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Vivendo com o Inimigo - Sombras da Morte : Livre para Matar Novamente</title>
+    <desc lang="pt">A família de Erika Verdecia busca um homem de 33 anos que desapareceu em 2021, e a investigação local revela um trágico rastro de derramamento de sangue 36 anos atrás.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789195_ca626ebc262e4b2e2e0aa0e3dd8a8aa4.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211180900 -0300" stop="20261211183300 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Olhos da Lei : Perigos Calculados</title>
+    <desc lang="pt">GATE atua no caso de um homem em surto, que portando uma faca, se recusa a sair do próprio carro; acidente doméstico e outro de trânsito exige agilidade dos bombeiros; COPOM atua na apuração de uma denúncia de porte de arma em uma escola.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789470_749b5385ec2542a384845770084dd1ee.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211183300 -0300" stop="20261211185700 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Olhos da Lei : Conflitos, Acidentes e Perseguições</title>
+    <desc lang="pt">O Copom dá apoio a um caso de um homem que ameaça sua namorada com uma faca e não quer se entregar. Enquanto isso, motocicletas policiais perseguem um carro. E um grave acidente com um coletivo mobiliza os bombeiros do Cobom.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789815_7293196a66be33b7adc08dd1e77a0b1f.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211185700 -0300" stop="20261211191900 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Crimes que Viralizaram : Pega Ladrão</title>
+    <desc lang="pt">Um suspeito de assassinato é perseguido em alta velocidade, assustando uma cidade; um corajoso transeunte arrisca a vida para acabar com a ameaça; um caubói a cavalo para um ladrão de bicicleta com uma manobra ousada.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789342_5e60cf88461a8422e73c4528e1012e68.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211191900 -0300" stop="20261211194000 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Crimes que Viralizaram : Estranhos Perigosos</title>
+    <desc lang="pt">Sem razão aparente, um estranho ataca brutalmente uma mulher em Miami, no trem a caminho de casa; um casal relaxa no sofá, sem imaginar que um invasor observe da escada cada movimento deles.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789471_2afedb6843172fddf39b573ed141b223.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211194000 -0300" stop="20261211200200 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Crimes que Viralizaram : Ladrões sem Noção</title>
+    <desc lang="pt">No roubo a um posto de gasolina, ladrões se esquecem de que o caixa controla as portas. Outro meliante não se dá conta de que o cliente atrás dele é um policial.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789353_6b3bed1903d3a7bb8bba1f1069ef0f8e.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211200200 -0300" stop="20261211202400 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Crimes que Viralizaram : Bandidos Descarados</title>
+    <desc lang="pt">Ladrões esquecem que a maioria dos negócios tem câmeras de segurança; no Texas, bandidos, lagartas, são flagrados se arrastando pelo chão; em Nova York, um sequestrador de cachorro olha direto para a lente.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789600_6d208c0950b80db743e5e4a0be443811.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211202400 -0300" stop="20261211214700 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Lado Sombrio de Hollywood : A Receita Fatal</title>
+    <desc lang="pt">Uma overdose de celebridade vira manchete, mas os profissionais reverenciados nos bastidores quase nunca são notados. Médicos controversos e um império multimilionário de drogas entram em foco nas mortes de astros, de Marilyn Monroe a Matthew Perry.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F24%2F50%2F24506770_b61f34c11af931e664a42ca3876438cd.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211214700 -0300" stop="20261211222900 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Ligadas por um Serial Killer : Até que a Morte nos Separe</title>
+    <desc lang="pt">Kara Robinson Chamberlain relembra sua fuga de um serial killer, enquanto Bonnie Lou revela como era ser casada com ele. Elas se encontram pela primeira vez e começam a investigar crimes que podem revelar toda a extensão do legado do assassino.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F52%2F28524367_b879790a458997b55cc5ad7ed889acde.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211222900 -0300" stop="20261211231200 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Além do Placar - Crimes do Esporte : Tragédia Inesperada</title>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789143_41e31cf8e2d06bd063f9a11abdfe485e.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211231200 -0300" stop="20261211235600 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Playboy - Fama e Morte : Sugar Baby</title>
+    <desc lang="pt">Uma modelo da Playboy Itália de 25 anos se envolve com um médico de 71 anos. Ele a sustenta por dois anos e lhe dá mais de 300.000 dólares antes de ameaçar largá-la para sempre, e o relacionamento deles toma um rumo mortal.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F64%2F28640596_a5780fc6c1b92e2941d2f0a9c8f45b7e.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261211235600 -0300" stop="20261212003900 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Assassinos do Apocalipse - Lory Daybell : Desaparecimento</title>
+    <desc lang="pt">Um menino e sua meia-irmã desaparecem. Os avós tentam descobrir desesperadamente o que aconteceu.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F66%2F28668411_9b1968964fa66325a638213e8a263335.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212003900 -0300" stop="20261212012300 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Seu Pior Pesadelo : Sem Final à Vista</title>
+    <desc lang="pt">Debbie Puglisi está curtindo o marido em sua nova casa dos sonhos. Mas um visitante inesperado aparece na vizinhança e sua vida se transforma em um pesadelo.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789349_f793f2c22dad91218a349fcc44a43be8.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212012300 -0300" stop="20261212020600 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Mentiras Criminosas : O Inimigo Estava Perto</title>
+    <desc lang="pt">Em 2007, o namorado milionário de Marilou Johnson, Roger Blanchard, comunica seu desaparecimento. A polícia tem poucas pistas sobre o caso até uma testemunha improvável se manifestar, expondo uma teia de mentiras.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F18%2F46%2F18463119_2AC54903210B5623.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212020600 -0300" stop="20261212025000 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">People Magazine - Além da Notícia : O Estripador de Hollywood</title>
+    <desc lang="pt">Uma mulher é assassinada na mesma noite em que sairia com o ator Ashton Kutcher. A polícia acredita que as pistas apontam para um assassino em série. Conforme o número de vítimas aumenta, uma corajosa mulher escapa com vida.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789574_8c35b65cd7a750ae964ef59534312977.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212025000 -0300" stop="20261212033400 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Assassinato de uma Sexta à Noite : Felicidade Roubada</title>
+    <desc lang="pt">A adolescente Alicia DeBolt desaparece logo depois de entrar em uma equipe de líderes de torcida. A polícia questiona os membros da equipe e do time de futebol, mas a verdade é mais sinistra do que todos imaginam.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789480_cccf4036346db84f4d2574c4eee8892c.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212033400 -0300" stop="20261212041700 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Ainda um Mistério : As Moças Desaparecidas</title>
+    <desc lang="pt">Em julho de 2018, Danniella Vian, uma jovem mãe de 25 anos, desaparece em Mobile, Alabama; quatro anos depois da morte suspeita de Holly Moore, de 19 anos, encontrada enforcada em seu closet, ainda intriga a polícia.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789193_9f9fd178cec2e8a473e941fd5099f13a.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212041700 -0300" stop="20261212050100 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Câmera Crime : A Cena do Crime</title>
+    <desc lang="pt">Brad McGarry é assassinado em seu porão, um crime que abala uma pequena cidade mineradora. A polícia trabalha com a hipótese de latrocínio, mas um amigo da vítima sugere um suspeito improvável.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789178_312aab387583e0d6820f7b17db7a0029.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212050100 -0300" stop="20261212060000 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Sinais de um Psicopata : Eu Escolhi Ser Assim</title>
+    <desc lang="pt">Uma série de desaparecimentos leva a polícia a um criminoso conhecido e a namorada dele. Os investigadores descobrem um mundo repleto de esquemas ilícitos, fantasias macabras e um psicopata que manipula e explora mulheres.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789246_8a57e10b0c2b8488a9f5406c8a118c50.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212060000 -0300" stop="20261212064900 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Sinais de um Psicopata : Eu Sou o Pior Marido</title>
+    <desc lang="pt">Mulher desaparece e marido vira suspeito. Sem corpo ou provas, policiais percebem que ele é um psicopata frio e calculista.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757221_8111e3860c6467e25f02c24d26b81ca5.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212064900 -0300" stop="20261212073300 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Detetive Americano com Joe Kenda : Adeus, Cavalos</title>
+    <desc lang="pt">Uma jovem mãe é assassinada ao lado de uma casa de praia vazia. O detetive Plott descobre que ela foi atraída por uma ligação misteriosa, e logo percebe que o assassino está mais perto do que se imaginava.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757328_964e661450828bd06566d315a2402068.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212073300 -0300" stop="20261212081600 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Férias Mortais : Mistérios em Baja</title>
+    <desc lang="pt">O sonho de um homem rico de ter um paraíso à beira-mar no México se transforma em pesadelo após a polícia o encontrar brutalmente assassinado. Um triângulo amoroso, enganos e traição se desenrolam em um caso onde a ganância colide com ambição mortal.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F23%2F20%2F23203851_b062ce7d1bcf5b9d3027ade5cab58a7d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212081600 -0300" stop="20261212090000 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Letalmente Loira : Receita para o Crime</title>
+    <desc lang="pt">No Texas, em 2015, o aspirante a rapper, Daeveion Mangum, busca a fama por meio de escolhas arriscadas, mas uma decisão o arrasta para uma espiral mortal de violência.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F73%2F28731737_a73748db32cb1eaa34d83cdad4ed248d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212090000 -0300" stop="20261212094300 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Rivalidades Fatais : Vingança em Las Vegas</title>
+    <desc lang="pt">Em 2009, dois homens discutem por uma mulher na cidade de Las Vegas. As ameaças e a violência se intensificam, mas ninguém imaginava que três anos de rivalidade terminariam em 13 segundos fatais.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F46%2F21463376_C574B3B56F48B9CB.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212094300 -0300" stop="20261212102700 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Garotas Malvadas : Assassinato a Toda Velocidade</title>
+    <desc lang="pt">Em 2021, com as casas noturnas fechadas pela Covid, jovens do norte da Califórnia migram para uma cena automobilística clandestina chamada sideshow. Quando Leilani Beauchamp, de 19 anos, chama a atenção, a situação passa de veloz e furiosa a mortal.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F23%2F24%2F23248770_f4cac588848cf38d4b9085d5fb2443d7.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212102700 -0300" stop="20261212111100 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Murder at Carter County Mines</title>
+    <desc lang="pt">Um casal desaparece de sua casa na zona rural do Kentucky. A polícia segue pistas em outros estados, até que a denúncia de uma fonte improvável revela um crime chocante.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F19%2F84%2F19847600_2D6A0FA8A094D316.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212111100 -0300" stop="20261212115900 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Crimes e Mentiras - Ted Bundy</title>
+    <desc lang="pt">Theodore R. Bundy manteve um reinado de terror ao longo da década de 1970. Especialistas analisam imagens do tribunal e do interrogatório para revelar como ele conseguia ficar sempre um passo à frente da polícia.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F94%2F21942710_cc01890fdbf451aca92ee63a6e297e2a.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212115900 -0300" stop="20261212124200 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Lobo em Pele de Cordeiro : Eu a Levei para um Local Tranquilo</title>
+    <desc lang="pt">Tawnee Baird e Victoria Mendoza se apaixonaram na adolescência. Apesar das origens diferentes, ambas amam música e sonham em ser famosas. Mas quando a paixão vira raiva, apenas uma jovem sai viva.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757380_c73a843f55fbb10e5039e05a5d8aa22f.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212124200 -0300" stop="20261212132600 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Lobo em Pele de Cordeiro : Amigos Fora do Trabalho</title>
+    <desc lang="pt">Os pais Gary e Tasha Bentley estão aproveitando a vida. Eles ganham bem, têm uma bela casa e sempre tiram férias. Mas com cinco anos de casados, alguém tenta fugir da união com tiros.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757405_5bf3c343013b6b37188af5f4e2e9036d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212132600 -0300" stop="20261212140900 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Lobo em Pele de Cordeiro : Ele Não Devia Estar Aqui</title>
+    <desc lang="pt">Depois de três divórcios, Roberta e Ken Samard parecem estar em um casamento que vai para frente. Em quinze anos, eles parecem viver uma vida ótima, até uma ligação para a emergência expor a verdade.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757463_e67ef2affb230b7e71b8ef9b86380e47.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212140900 -0300" stop="20261212145300 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Vivendo com o Inimigo : Armadilha Materna</title>
+    <desc lang="pt">Após o divórcio da mãe, Kristyn foge de casa com a irmã e a avó, mas a decisão a persegue com arrependimentos e memórias dolorosas.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F23%2F89%2F23891660_9c43872a28af9a63296743f9e8cf7d9a.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212145300 -0300" stop="20261212153700 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Vivendo com o Inimigo : Um Demônio nas Costas</title>
+    <desc lang="pt">Kayla sempre desconfiou do padrasto violento. Quando sua mãe escapa de seu controle, ele executa uma vingança cruel que mudará suas vidas.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F60%2F28608937_f00eac232476b868cebba4a46b28c983.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212153700 -0300" stop="20261212162000 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Vivendo com o Inimigo : Trinta Anos no Inferno</title>
+    <desc lang="pt">Aos 16 anos, Roxie fica encantada quando conhece Gigada Pearson Sr., mas o casamento se torna um inferno repleto de violência e ameaças. Depois de 30 anos, Roxie paga um preço terrível quando tenta deixá-lo.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F77%2F28776729_c8f81e7e756024731824b12d7073ff5a.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212162000 -0300" stop="20261212170300 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Dose Fatal : Casamento Frio</title>
+    <desc lang="pt">Susan Winter, de Las Vegas, morre após ingerir fluido anticongelante. O caso é considerado um suicídio, mas os pais de Susan desconfiam que ela foi morta por seu marido Brent.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F80%2F21806019_7664e38f70458db411c9444e3c5c0ac8.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212170300 -0300" stop="20261212174700 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Dose Fatal : Esqueletos no Armário</title>
+    <desc lang="pt">O uso de drogas de Brent é exposto e sua assistente e filha saem em sua defesa, alegando que Susan tinha um lado obscuro. Os registros telefônicos de Brent revelam mais mentiras e a equipe decide fazê-lo depor.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757291_3161161913033d385aef89f56184bc10.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212174700 -0300" stop="20261212183000 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Dose Fatal : Dia de Reconhecimento</title>
+    <desc lang="pt">Com o depoimento de Brent novas testemunhas pintam Susan como suicida. A equipe de Tony acredita que o computador desaparecido da família guarda evidências decisivas para o caso.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757218_cfd8a8ff8397f97bd9169e38a0181546.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212183000 -0300" stop="20261212191200 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Caso Sherri Papini : Êxodo</title>
+    <desc lang="pt">Sherri Papini desaparece e retorna misteriosamente, com lesões e marcas pelo corpo. Ao descobrirem que sua história fascinante é falsa, o mundo se volta contra ela, mas Sherri afirma que a verdadeira história nunca foi contada.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757317_306d34b7610cc532c682080023848a7b.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212191200 -0300" stop="20261212195300 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Caso Sherri Papini : Sou uma Mentirosa</title>
+    <desc lang="pt">Sherri Papini fala pela primeira vez sobre as circunstâncias que levaram ao seu misterioso desaparecimento, explica por que mentiu para o FBI e os erros cometidos pela imprensa na cobertura do caso.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F22%2F28%2F22284627_96729cbef623976e547795d3da79636d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212195300 -0300" stop="20261212203500 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Caso Sherri Papini : Verdades Múltiplas</title>
+    <desc lang="pt">Após sair da prisão, detalhes perturbadores da infância e do casamento de Sherri Papini com Keith são revelados. A incapacidade de Sherri de recordar os detalhes de sua história provoca uma crise emocional.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757350_d891f9488d5869f4c9ace18ad03b1a3c.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212203500 -0300" stop="20261212211700 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Caso Sherri Papini : É Complicado</title>
+    <desc lang="pt">Pela primeira vez, Sherri conta o que aconteceu durante seu desaparecimento de 22 dias. Um teste de polígrafo a leva a mudar radicalmente sua versão. Duas confrontações finais complicam a busca pela verdade.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757209_cfbb02c748c27e2cd9c1aab4e45c160b.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212211700 -0300" stop="20261212220000 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Amores Tóxicos : Em Busca de um Fantasma</title>
+    <desc lang="pt">Após descobrir uma série de supostas novas vítimas, Elizabeth Chambers continua no encalço do golpista Anthony Strangis. Munida de novas informações, ela fica frente a frente com o golpista.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F76%2F28760593_e12e4ae4f7fcac80795d01dd703d484b.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212220000 -0300" stop="20261212224300 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Sob Efeito do Amor : Protegida com Algemas</title>
+    <desc lang="pt">Victoria, de uma boa família, se apaixona pelo bad boy Ramon e começa a invadir casas com ele. Quando o casal se arma para cometer assaltos, a vida dos dois muda para sempre.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F76%2F28760714_5b5295bd0f7a497c9d622df1d9e77f03.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212224300 -0300" stop="20261212232700 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Casados com o Inimigo : O Diabo de Denver</title>
+    <desc lang="pt">Stacy Malman e Robert Feldman se apaixonaram, mas a vida se tornou um inferno entre quatro paredes. Uma noite, uma visita desencadeia uma série de eventos que terminam em terror.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F73%2F28731986_0e4c8dd1cdadc1d2e39f721d1f2d840c.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212232700 -0300" stop="20261212234900 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Encontros Infernais : Tapete Vermelho Sangue</title>
+    <desc lang="pt">A bela Kendra tem tido pouca sorte no amor. Agora, uma antiga paixão volta à sua vida: um guitarrista gentil chamado David. Mas um visitante surpresa traz a escuridão para sua casa e transforma a noite em um banho de sangue.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F05%2F28051819_4fe686cdf4784f807355974221a40ee6.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261212234900 -0300" stop="20261213001100 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Encontros Infernais : Fúria Trágica</title>
+    <desc lang="pt">Em seu aniversário, o namorado de Jennifer a leva a um restaurante japonês e, também, ao melhor clube da cidade. Mas, em uma reviravolta terrível, demônios são revelados e suas vidas são consumidas por uma torrente de raiva e sangue.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F05%2F28051765_dfb8e3147ae87c432aaccc8e9bf3dbef.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213001100 -0300" stop="20261213005400 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Como Não Matar Seu Amor : O Golpe</title>
+    <desc lang="pt">A casa de Freddy e Laura é destruída por um incêndio. A polícia investiga Paul, que ganhou muito dinheiro depois da morte da esposa. Um carteiro desconfia da infidelidade da esposa.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F76%2F28760665_7eaddab320f6d08641ee9cbbd44eba7e.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213005400 -0300" stop="20261213013700 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Dose Fatal : Casamento Frio</title>
+    <desc lang="pt">Susan Winter, de Las Vegas, morre após ingerir fluido anticongelante. O caso é considerado um suicídio, mas os pais de Susan desconfiam que ela foi morta por seu marido Brent.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F80%2F21806019_7664e38f70458db411c9444e3c5c0ac8.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213013700 -0300" stop="20261213022100 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Dose Fatal : Esqueletos no Armário</title>
+    <desc lang="pt">O uso de drogas de Brent é exposto e sua assistente e filha saem em sua defesa, alegando que Susan tinha um lado obscuro. Os registros telefônicos de Brent revelam mais mentiras e a equipe decide fazê-lo depor.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757291_3161161913033d385aef89f56184bc10.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213022100 -0300" stop="20261213030400 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Dose Fatal : Dia de Reconhecimento</title>
+    <desc lang="pt">Com o depoimento de Brent novas testemunhas pintam Susan como suicida. A equipe de Tony acredita que o computador desaparecido da família guarda evidências decisivas para o caso.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757218_cfd8a8ff8397f97bd9169e38a0181546.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213030400 -0300" stop="20261213034600 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Caso Sherri Papini : Sou uma Mentirosa</title>
+    <desc lang="pt">Sherri Papini fala pela primeira vez sobre as circunstâncias que levaram ao seu misterioso desaparecimento, explica por que mentiu para o FBI e os erros cometidos pela imprensa na cobertura do caso.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F22%2F28%2F22284627_96729cbef623976e547795d3da79636d.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213034600 -0300" stop="20261213042700 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Caso Sherri Papini : Êxodo</title>
+    <desc lang="pt">Sherri Papini desaparece e retorna misteriosamente, com lesões e marcas pelo corpo. Ao descobrirem que sua história fascinante é falsa, o mundo se volta contra ela, mas Sherri afirma que a verdadeira história nunca foi contada.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757317_306d34b7610cc532c682080023848a7b.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213042700 -0300" stop="20261213051500 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Caso Sherri Papini : Verdades Múltiplas</title>
+    <desc lang="pt">Após sair da prisão, detalhes perturbadores da infância e do casamento de Sherri Papini com Keith são revelados. A incapacidade de Sherri de recordar os detalhes de sua história provoca uma crise emocional.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757350_d891f9488d5869f4c9ace18ad03b1a3c.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213051500 -0300" stop="20261213060000 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Caso Sherri Papini : É Complicado</title>
+    <desc lang="pt">Pela primeira vez, Sherri conta o que aconteceu durante seu desaparecimento de 22 dias. Um teste de polígrafo a leva a mudar radicalmente sua versão. Duas confrontações finais complicam a busca pela verdade.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F75%2F28757209_cfbb02c748c27e2cd9c1aab4e45c160b.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213060000 -0300" stop="20261213062200 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Sinais de um Psicopata : Me Faça Parecer Inocente</title>
+    <desc lang="pt">Uma adolescente desaparece pouco antes do Natal. Sem conseguir encontrá-la, a polícia encontra uma gravação secreta que revela o plano de um psicopata disposto a tudo para satisfazer seus desejos perversos.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789430_f101068b13b11c5e0b25c1e04cbd1fd0.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213062200 -0300" stop="20261213064400 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Sinais de um Psicopata : Estranho</title>
+    <desc lang="pt">Um atirador solitário dispara contra um homem e uma mulher quando eles estão indo do trabalho para casa. Enquanto interrogam um suspeito, os detetives descobrem que não foi um ataque aleatório.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F77%2F28776598_00e35e74795b08eb127b961009669ab9.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213064400 -0300" stop="20261213072800 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Detetive Americano com Joe Kenda : O Que Ela Viu</title>
+    <desc lang="pt">Uma pacata cidade é abalada pelo brutal assassinato de um casal local. O detetive Bellino acredita que a chave para solucionar o crime é a filha das vítimas, portadora de deficiência e testemunha de ambas as mortes.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789615_3aeb1dc6e32fbf764e4bc78e0e14672c.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213072800 -0300" stop="20261213085100 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Lado Sombrio de Hollywood : A Receita Fatal</title>
+    <desc lang="pt">Uma overdose de celebridade vira manchete, mas os profissionais reverenciados nos bastidores quase nunca são notados. Médicos controversos e um império multimilionário de drogas entram em foco nas mortes de astros, de Marilyn Monroe a Matthew Perry.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F24%2F50%2F24506770_b61f34c11af931e664a42ca3876438cd.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213085100 -0300" stop="20261213093300 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Ligadas por um Serial Killer : Até que a Morte nos Separe</title>
+    <desc lang="pt">Kara Robinson Chamberlain relembra sua fuga de um serial killer, enquanto Bonnie Lou revela como era ser casada com ele. Elas se encontram pela primeira vez e começam a investigar crimes que podem revelar toda a extensão do legado do assassino.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F52%2F28524367_b879790a458997b55cc5ad7ed889acde.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213093300 -0300" stop="20261213101700 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Além do Placar - Crimes do Esporte : Tragédia Inesperada</title>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789143_41e31cf8e2d06bd063f9a11abdfe485e.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213101700 -0300" stop="20261213110100 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Playboy - Fama e Morte : Sugar Baby</title>
+    <desc lang="pt">Uma modelo da Playboy Itália de 25 anos se envolve com um médico de 71 anos. Ele a sustenta por dois anos e lhe dá mais de 300.000 dólares antes de ameaçar largá-la para sempre, e o relacionamento deles toma um rumo mortal.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F64%2F28640596_a5780fc6c1b92e2941d2f0a9c8f45b7e.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213110100 -0300" stop="20261213114500 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Assassinos do Apocalipse - Lory Daybell : Desaparecimento</title>
+    <desc lang="pt">Um menino e sua meia-irmã desaparecem. Os avós tentam descobrir desesperadamente o que aconteceu.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F66%2F28668411_9b1968964fa66325a638213e8a263335.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213114500 -0300" stop="20261213122900 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Playboy - Fama e Morte : Indiscrição Fatal</title>
+    <desc lang="pt">Jill Ann Spaulding sonha em se tornar modelo da Playboy, mas quando chega à mansão de Hugh Hefner, suas expectativas são frustradas. Após escrever um livro sobre o assunto, Jill morre de forma misteriosa.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789524_df18bab2bc8e9d5a40535ea0431e2eda.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213122900 -0300" stop="20261213131300 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Playboy - Fama e Morte : Última Dança</title>
+    <desc lang="pt">Após o fim do namoro, uma bela assistente de audições da Playboy entra sozinha na vida noturna de Los Angeles pela primeira vez.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789160_7457d57342d4383f4e0e45fb52d76823.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213131300 -0300" stop="20261213135700 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Playboy - Fama e Morte : O Doutor e a Coelhinha</title>
+    <desc lang="pt">Jackie Hendrickson está proibida de confraternizar com os clientes. Mas o cirurgião plástico de Atlanta, Dr. Warren Brown, é irresistível.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F52%2F28526881_ce645cafac9d7fee85e3a801d69c4ad1.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213135700 -0300" stop="20261213144100 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">People Magazine - Além da Notícia : Morto na Cama</title>
+    <desc lang="pt">Em 2007, o assassinato brutal de uma jovem entristece uma pequena cidade no leste do Texas.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789267_b2755800eab0b6a9e9dcd21c1b6e61fa.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213144100 -0300" stop="20261213152300 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Mal na sua Essência: A História de Hadden Clark : Michele</title>
+    <desc lang="pt">Em 1986, uma menina de seis anos desaparece sem deixar vestígios. Quinze anos depois, um homem confessa detalhes de homicídios brutais após acreditar que seu novo colega de cela é Jesus Cristo.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789783_d66a6d2d1853f20e18e21079d417ed7e.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213152300 -0300" stop="20261213160600 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Mal na sua Essência: A História de Hadden Clark : Laura</title>
+    <desc lang="pt">Uma jovem conclui a faculdade, mas desaparece antes de poder começar uma vida nova. Os investigadores do caso descobrem evidências de um crime brutal e encontram um suspeito ligado a um caso anterior.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789710_b56c556ee5fa25fb806f5d7b0a0a1746.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213160600 -0300" stop="20261213164800 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Mal na sua Essência: A História de Hadden Clark : Bradfield</title>
+    <desc lang="pt">Os investigadores aumentam a pressão durante um interrogatório. As confissões de Hadden comprometem Jesus. O histórico de abuso infantil na família Clark é exposto, assim como o romance de Bradfield, irmão de Hadden.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F63%2F28636954_ad952a6b778a10d7524bba6c15b5f70f.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213164800 -0300" stop="20261213173000 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Mal na sua Essência: A História de Hadden Clark : Kristen E. Bluefin</title>
+    <desc lang="pt">O crime de Jesus é descoberto; os investigadores tentam extrair mais informações de Hadden, que revela detalhes terríveis do assassinato de mais uma garota; Hadden confessa a identidade de um cúmplice inesperado.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F66%2F28668283_089cb1eb35a8a16692c3734657d30bb9.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213173000 -0300" stop="20261213181200 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Mal na sua Essência: A História de Hadden Clark : Senhora das Dunas</title>
+    <desc lang="pt">Os investigadores viajam com Hadden e Jesus para recuperar corpos de vítimas e novas provas que condenem Hadden à prisão perpétua; Hadden assombra os investigadores com a gravidade de seus crimes.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F72%2F28725377_787a494abd1cc1b47fecc5d2ac3424b5.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213181200 -0300" stop="20261213193800 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">As 93 Vítimas de Samuel Little : Mapa da Morte</title>
+    <desc lang="pt">Um telefonema ao acaso dá início a uma colaboração entre FBI, o departamento de justiça e os Texas Rangers, na tentativa de conseguir uma confissão do serial killer Samuel Little, mas conseguem muito mais do que imaginavam.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F39%2F21396660_415051C61A4BCE2E.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213193800 -0300" stop="20261213210600 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">As 93 Vítimas de Samuel Little : Mapa da Morte</title>
+    <desc lang="pt">Após desvendar a maioria dos crimes de Samuel Little, uma equipe precisa descobrir a identidade de mais 90 de suas vítimas.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789496_893eef813c0625b2241edc5bc77c2f36.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213210600 -0300" stop="20261213215000 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Letalmente Loira : Fantasia Mortal</title>
+    <desc lang="pt">O fascínio pela fama nas redes sociais atrai uma jovem para o lado sombrio do cosplay e para um mundo de exploração sexual, trolls da internet e homicídio.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789188_35cf4569d05a1a0aeadd5e82c940da6c.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213215000 -0300" stop="20261213223400 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Rivalidades Fatais : Divisão de Bens</title>
+    <desc lang="pt">Uma rixa entre Jerry Hancock e seu padrasto, Gene Capps, se acirra enquanto disputam a casa da família. De comida a dinheiro, eles discutem por tudo, até que uma noite de violência destrói a família.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789281_ad423774e14135d396eb73201370c16e.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213223400 -0300" stop="20261213231800 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Garotas Malvadas : Assassina do Acampamento da Igreja</title>
+    <desc lang="pt">Um grupo de garotas começa a fazer amizades duradouras no acampamento da igreja. Quando se tornam adultas, a vida as leva por caminhos bem diferentes, mas seus laços permanecem até que uma delas desaparece.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789613_5daeb30f1a4ebef8bd5f789ac5c107fc.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261213231800 -0300" stop="20261214000200 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Assassinatos na Hamburgueria</title>
+    <desc lang="pt">Um assalto a uma lanchonete se transforma em uma noite de terror para quatro funcionários.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789243_513ec990d6b04cb6cb75ca266c97304b.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261214000200 -0300" stop="20261214004800 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">Crimes e Mentiras: O Caso Chris Watts</title>
+    <desc lang="pt">Shanann Watts e suas duas filhas desaparecem de casa e os Estados Unidos param. Especialistas em linguagem corporal e linguística analisam as pistas de que Chris Watts foi o responsável.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F22%2F87%2F22874799_dff2243fec95dcaaa36e8111b688ec19.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261214004800 -0300" stop="20261214013000 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Mal na sua Essência: A História de Hadden Clark : Michele</title>
+    <desc lang="pt">Em 1986, uma menina de seis anos desaparece sem deixar vestígios. Quinze anos depois, um homem confessa detalhes de homicídios brutais após acreditar que seu novo colega de cela é Jesus Cristo.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789783_d66a6d2d1853f20e18e21079d417ed7e.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
+  </programme>
+  <programme start="20261214013000 -0300" stop="20261214021200 -0300" channel="INVESTIGACAO DISCOVERY">
+    <title lang="pt">O Mal na sua Essência: A História de Hadden Clark : Laura</title>
+    <desc lang="pt">Uma jovem conclui a faculdade, mas desaparece antes de poder começar uma vida nova. Os investigadores do caso descobrem evidências de um crime brutal e encontram um suspeito ligado a um caso anterior.</desc>
+    <icon src="https://spotlight-br.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F78%2F28789710_b56c556ee5fa25fb806f5d7b0a0a1746.jpg&amp;width=455&amp;height=256&amp;resize=CROP&amp;format=WEBP"/>
   </programme>
   <programme start="20261211015000 -0300" stop="20261211024500 -0300" channel="JOVEM PAN NEWS">
     <title lang="pt">Jornal Jovem Pan</title>
