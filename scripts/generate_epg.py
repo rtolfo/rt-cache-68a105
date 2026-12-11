@@ -30,7 +30,9 @@ TZ = "-0300"
 VIVO_CALL_LETTER_ALIASES = {
     "GLOBO SP": "HDGLO",
     "GLOBO": "HDGLO",
+    "TELECINE PREMIUM": "HDTPR",
     "PREMIERE CLUBES": "HDPR1",
+    **{f"PREMIERE {number}": f"HDPR{number}" for number in range(2, 9)},
     "ESPN 1": "ESPN",
     "SONY CHANNEL": "HDSNY",
     "WARNER CHANNEL": "HDWAR",
@@ -302,7 +304,7 @@ def build_vivo_items(channels, vivo_channels):
         call_letter = channel.get("vivo_call_letter") or VIVO_CALL_LETTER_ALIASES.get(name)
         if call_letter:
             vivo = by_call.get(call_letter.upper())
-        if not vivo:
+        if not vivo and name != "TELECINE PREMIUM" and not re.fullmatch(r"PREMIERE (?:CLUBES|[2-8])", name):
             if name in ("GLOBO SP", "GLOBO"):
                 regional = []
                 for key, values in by_title.items():
@@ -324,6 +326,8 @@ def build_vivo_items(channels, vivo_channels):
                 title = clean_text(program.get("title") or "")
                 if not title or not start or not stop or stop <= start:
                     continue
+                if re.fullmatch(r"PREMIERE [2-8]", name) and re.fullmatch(r"Premiere\s+[2-9]", title, flags=re.I):
+                    title = name.title()
                 rating = (program.get("ageRating") or {}).get("code") or ""
                 image = (program.get("image") or {}).get("url") or ""
                 converted.append({
@@ -479,6 +483,9 @@ def write_xml(channels, items, out_file=OUT_FILE):
         name = channel["name"].upper()
         lines.append(f'  <channel id="{xml_escape(name)}">')
         lines.append(f'    <display-name lang="pt">{xml_escape(name)}</display-name>')
+        if out_file == VIVO_OUT_FILE and name == "PREMIERE CLUBES":
+            lines.append('    <display-name lang="pt">PREMIERE 1</display-name>')
+            lines.append('    <display-name lang="pt">PREMIERE</display-name>')
         lines.append("  </channel>")
     for item in sorted(items, key=lambda x: (x["channel"], x["start"])):
         channel = item["channel"].upper()
@@ -506,7 +513,7 @@ def update_vivo(channels):
         at = now + dt.timedelta(hours=hours)
         covered = {item["channel"] for item in items if item["start"] <= at < item["stop"]}
         print(f"Vivo: {len(covered)} canais com grade em +{hours}h")
-        if len(covered) < 80 or not {"GLOBO SP", "GLOBO NEWS", "PREMIERE CLUBES"}.issubset(covered):
+        if len(covered) < 80 or not {"GLOBO SP", "GLOBO NEWS", "PREMIERE CLUBES", "TELECINE PREMIUM"}.issubset(covered):
             raise RuntimeError(f"Cobertura Vivo insuficiente em +{hours}h; mantendo o XML publicado")
     preserve_vivo_images(items, load_existing_vivo_images())
     write_xml(channels, items, VIVO_OUT_FILE)
