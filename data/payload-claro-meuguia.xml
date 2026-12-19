@@ -9128,8 +9128,11 @@
     </rating>
   </programme>
   <programme start="20261218213000 -0300" stop="20261218223000 -0300" channel="ARTE 1">
-    <title lang="pt">Arte na Tecnologia</title>
-    <category lang="pt">Séries/Artes</category>
+    <title lang="pt">Arte na Tecnologia: O Som e o Toque</title>
+    <desc lang="pt">Os artistas Herbert Baioco, que busca a sinestesia no ato de ouvir; Novíssimo Edgar, que se aprofunda entre a tecnologia e a ancestralidade; e Aline Martinez, com seus Wearables, são o foco deste episódio.</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
   </programme>
   <programme start="20261218223000 -0300" stop="20261218230000 -0300" channel="ARTE 1">
     <title lang="pt">Especial Arte 1</title>
@@ -14772,12 +14775,12 @@
     </rating>
   </programme>
   <programme start="20261219233000 -0300" stop="20261220010000 -0300" channel="BAND">
-    <title lang="pt">SFT - MMA - ao vivo</title>
-    <desc lang="pt">Faixa dedicada à transmissão de eventos de lutas, a cada semana apresenta uma nova modalidade, nesta edição, o MMA.</desc>
+    <title lang="pt">SFT - MMA</title>
+    <desc lang="pt">As melhores lutas dos atletas que disputarão o SFT MMA.</desc>
   </programme>
   <programme start="20261219233000 -0300" stop="20261220010000 -0300" channel="BAND">
-    <title lang="pt">SFT - MMA - ao vivo</title>
-    <desc lang="pt">Faixa dedicada à transmissão de eventos de lutas, a cada semana apresenta uma nova modalidade, nesta edição, o MMA.</desc>
+    <title lang="pt">SFT - MMA</title>
+    <desc lang="pt">As melhores lutas dos atletas que disputarão o SFT MMA.</desc>
   </programme>
   <programme start="20261220010000 -0300" stop="20261220020000 -0300" channel="BAND">
     <title lang="pt">BWF - Luta Livre</title>
@@ -25810,91 +25813,6 @@
   <programme start="20261222200000 -0300" stop="20261223000000 -0300" channel="BM&amp;C">
     <title lang="pt">Programação BM&amp;C News</title>
     <desc lang="pt">Programação BM&amp;C News.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218210500 -0300" stop="20261218220000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Cortando Estradas com Jesus</title>
-    <category lang="pt">Variedades/Musical</category>
-    <desc lang="pt">Com alto astral traz música legionária, conteúdo dedicado aos caminhoneiros as famílias, mostra as atividades das Igrejas Familiares da Religião de Divina e traz a palavra ecumênica do Irmão Paiva Netto.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218220000 -0300" stop="20261218220500 -0300" channel="BOA VONTADE">
-    <title lang="pt">Momento Ecumênico de Oração</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">De hora em hora, na Boa Vontade TV, Momento Ecumênico de Oração para fortalecer a Alma na busca de soluções para os embates diários.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218220500 -0300" stop="20261218230000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Cortando Estradas com Jesus</title>
-    <category lang="pt">Variedades/Musical</category>
-    <desc lang="pt">Com alto astral traz música legionária, conteúdo dedicado aos caminhoneiros as famílias, mostra as atividades das Igrejas Familiares da Religião de Divina e traz a palavra ecumênica do Irmão Paiva Netto.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218230000 -0300" stop="20261218231000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Momento Ecumênico de Oração</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">De hora em hora, na Boa Vontade TV, Momento Ecumênico de Oração para fortalecer a Alma na busca de soluções para os embates diários.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218231000 -0300" stop="20261218233000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Programa Boa Vontade, com Paiva Netto</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">Exibe as atividades fraternas da Legião da Boa Vontade, que há mais de 70 anos trabalha por um Brasil melhor e por uma Humanidade mais feliz, educando com Espiritualidade Ecumênica.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218233000 -0300" stop="20261218233500 -0300" channel="BOA VONTADE">
-    <title lang="pt">Mensagem de Paiva Netto</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">Mensagem Ecumênica e de Paz do Irmão Paiva Netto, Líder Espiritual da Religião de Deus, do Cristo e do Espírito Santo, que segue atuante na Grande Pátria da Verdade, sob a AURA DIVINA de seus 70 anos de Comunica...</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218233500 -0300" stop="20261219000000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Boa Vontade Notícias</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Orientações de Utilidade Pública e os principais destaques do dia para ficar bem informado</desc>
-  </programme>
-  <programme start="20261219000000 -0300" stop="20261219010000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Vamos Falar Com Deus</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">Conforta e eleva o Ser Humano por meio do ecumenismo. Educa sobre a importância da oração e a necessidade de buscar uma constante ligação com Deus, a fim de que se possa vencer os desafios cotidianos.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219010000 -0300" stop="20261219010500 -0300" channel="BOA VONTADE">
-    <title lang="pt">Momento Ecumênico de Oração</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">De hora em hora, na Boa Vontade TV, Momento Ecumênico de Oração para fortalecer a Alma na busca de soluções para os embates diários.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219010500 -0300" stop="20261219020000 -0300" channel="BOA VONTADE">
-    <title lang="pt">Vamos Falar Com Deus</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">Conforta e eleva o Ser Humano por meio do ecumenismo. Educa sobre a importância da oração e a necessidade de buscar uma constante ligação com Deus, a fim de que se possa vencer os desafios cotidianos.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219020000 -0300" stop="20261219020500 -0300" channel="BOA VONTADE">
-    <title lang="pt">Momento Ecumênico de Oração</title>
-    <category lang="pt">Variedades/Religião</category>
-    <desc lang="pt">De hora em hora, na Boa Vontade TV, Momento Ecumênico de Oração para fortalecer a Alma na busca de soluções para os embates diários.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -43104,222 +43022,6 @@
     <desc lang="pt">O programa é um grande grupo de oração, com músicas e meditação da palavra de Deus.</desc>
     <rating system="Brazil">
       <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218212300 -0300" stop="20261218213400 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Os Jovens Titãs em Ação</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Conheça Robin, Ciborgue, Estelar, Ravena e Mutano. Claro, eles ainda são super-heróis que salvam o dia, mas o que acontece quando terminam suas missões?</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218213400 -0300" stop="20261218214700 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Os Jovens Titãs em Ação</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Conheça Robin, Ciborgue, Estelar, Ravena e Mutano. Claro, eles ainda são super-heróis que salvam o dia, mas o que acontece quando terminam suas missões?</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218214700 -0300" stop="20261218220000 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Os Jovens Titãs em Ação</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Robin se esforça para liderar os Titãs depois de descobrir que seu bordão &quot;VAI!&quot; é uma marca registrada de outra equipe.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218220000 -0300" stop="20261218223000 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Hora de Aventura: Missões Secundárias</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Finn e Jake precisam ajudar o Rei Gelado a encontrar a chave reserva do castelo depois que eles o teletransportam acidentalmente para a casa na árvore enquanto ele está nu.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218223000 -0300" stop="20261218224100 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Apenas Um Show</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">O Sr. Maellard (o pai do Pairulito e dono do parque) espera que seu filho faça um importante discurso. Entretanto, Pairulito sofre de Medo do Palco. Então, Mordecai e Rigby tentam ajudar Pairulito com o discurso.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218224100 -0300" stop="20261218225400 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Apenas Um Show</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">O Sr. Maellard (o pai do Pairulito e dono do parque) espera que seu filho faça um importante discurso. Entretanto, Pairulito sofre de Medo do Palco. Então, Mordecai e Rigby tentam ajudar Pairulito com o discurso.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218225400 -0300" stop="20261218230000 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Apenas Um Show</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">O Sr. Maellard (o pai do Pairulito e dono do parque) espera que seu filho faça um importante discurso. Entretanto, Pairulito sofre de Medo do Palco. Então, Mordecai e Rigby tentam ajudar Pairulito com o discurso.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218230000 -0300" stop="20261218231100 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Steven Universo</title>
-    <category lang="pt">Séries/Animação</category>
-    <desc lang="pt">Steven faz um documentário sobre uma banda local que alcança o sucesso.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218231100 -0300" stop="20261218232400 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Steven Universo</title>
-    <category lang="pt">Séries/Animação</category>
-    <desc lang="pt">Steven faz um documentário sobre uma banda local que alcança o sucesso.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218232400 -0300" stop="20261218233000 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Steven Universo</title>
-    <category lang="pt">Séries/Animação</category>
-    <desc lang="pt">Steven faz um documentário sobre uma banda local que alcança o sucesso.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218233000 -0300" stop="20261218234100 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Clarêncio, o Otimista</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Após perder a chance de assistir ao trailer do novo filme de Robofrog, o trio bola um plano para se infiltrar na sala de cinema e dar uma espiada na produção antes de todo mundo.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218234100 -0300" stop="20261218235300 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Clarêncio, o Otimista</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Após perder a chance de assistir ao trailer do novo filme de Robofrog, o trio bola um plano para se infiltrar na sala de cinema e dar uma espiada na produção antes de todo mundo.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218235300 -0300" stop="20261219000000 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Clarêncio, o Otimista</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Após perder a chance de assistir ao trailer do novo filme de Robofrog, o trio bola um plano para se infiltrar na sala de cinema e dar uma espiada na produção antes de todo mundo.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261219000000 -0300" stop="20261219001100 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Ursos Sem Curso</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Para ajudar Panda a esquecer seus problemas com as garotas, Pardo e Polar o levam para passear de limusine.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219001100 -0300" stop="20261219002300 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Ursos Sem Curso</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Para ajudar Panda a esquecer seus problemas com as garotas, Pardo e Polar o levam para passear de limusine.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219002300 -0300" stop="20261219003500 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Ursos Sem Curso</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Para ajudar Panda a esquecer seus problemas com as garotas, Pardo e Polar o levam para passear de limusine.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219003500 -0300" stop="20261219004700 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Ursos Sem Curso</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Para ajudar Panda a esquecer seus problemas com as garotas, Pardo e Polar o levam para passear de limusine.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219004700 -0300" stop="20261219010000 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Ursos Sem Curso</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Os Ursos descobrem que existe uma série de túneis embaixo da caverna. Estarão eles preparados para descobrir onde os túneis desembocam e quem os cavou?</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219010000 -0300" stop="20261219011200 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">O Incrível Mundo de Gumball</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">As fantasias de artes marciais de Gumball e Darwin os transformam na grande piada da escola.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219011200 -0300" stop="20261219012300 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">O Incrível Mundo de Gumball</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">As fantasias de artes marciais de Gumball e Darwin os transformam na grande piada da escola.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219012300 -0300" stop="20261219013500 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">O Incrível Mundo de Gumball</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">As fantasias de artes marciais de Gumball e Darwin os transformam na grande piada da escola.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219013500 -0300" stop="20261219014700 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">O Incrível Mundo de Gumball</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">As fantasias de artes marciais de Gumball e Darwin os transformam na grande piada da escola.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219014700 -0300" stop="20261219015900 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">O Incrível Mundo de Gumball</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Darwin fica animado quando eles encontram antigos brinquedos de infância. Mas logo descobre que algumas coisas deveriam ser deixadas no passado.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219015900 -0300" stop="20261219021100 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">O Incrível Mundo de Gumball</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">O Diretor Brown pede a Gumball e Darwin que cuidem do hamster ancestral da escola, Chris Morris, durante o fim de semana. No entanto, eles sem querer o deixam na escola e levam para casa um chumaço do cabelo do Diretor.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219021100 -0300" stop="20261219022300 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">O Incrível Mundo de Gumball</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Gumball e Darwin estão ansiosos para conhecer o famoso tio de Ocho.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219022300 -0300" stop="20261219023000 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">O Incrível Mundo de Gumball</title>
-    <category lang="pt">Infantil/Desenho</category>
-    <desc lang="pt">Gumball e Darwin correm para casa com a intenção de brincar com Anaís. Mas não faltarão os velhos obstáculos pelo caminho... e alguns novos também!</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219023000 -0300" stop="20261219024100 -0300" channel="CARTOON NETWORK">
-    <title lang="pt">Steven Universo</title>
-    <category lang="pt">Séries/Animação</category>
-    <desc lang="pt">Steven e Ametista ficam competitivos enquanto treinam com Pérola.</desc>
-    <rating system="Brazil">
-      <value>10</value>
     </rating>
   </programme>
   <programme start="20261219024100 -0300" stop="20261219025200 -0300" channel="CARTOON NETWORK">
@@ -66137,44 +65839,6 @@
       <value>L</value>
     </rating>
   </programme>
-  <programme start="20261218210000 -0300" stop="20261218220000 -0300" channel="CNN INTERNACIONAL">
-    <title lang="pt">Anderson Cooper 360</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Direto da cidade de Nova York, o espirituoso e cativante apresentador Anderson Cooper traz sua perspectiva única e inteligente dos principais acontecimentos da atualidade de uma forma que, às vezes, pode incomodar.</desc>
-  </programme>
-  <programme start="20261218220000 -0300" stop="20261218230000 -0300" channel="CNN INTERNACIONAL">
-    <title lang="pt">The Source with Kaitlan Collins</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Kaitlan Collins vai direto à fonte para obter as melhores reportagens sobre as maiores histórias do dia.</desc>
-  </programme>
-  <programme start="20261218230000 -0300" stop="20261219000000 -0300" channel="CNN INTERNACIONAL">
-    <title lang="pt">CNN NewsNight</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Abby Phillip adota uma abordagem inteligente e precisa para as maiores notícias do dia.</desc>
-  </programme>
-  <programme start="20261219000000 -0300" stop="20261219010000 -0300" channel="CNN INTERNACIONAL">
-    <title lang="pt">Laura Coates Live</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Laura Coates aborda os tópicos mais relevantes do dia neste dinâmico jornal noturno.</desc>
-  </programme>
-  <programme start="20261219010000 -0300" stop="20261219013000 -0300" channel="CNN INTERNACIONAL">
-    <title lang="pt">CNN Newsroom</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Contexto e clareza ao vivo das principais notícias do dia em todo o mundo.</desc>
-  </programme>
-  <programme start="20261219013000 -0300" stop="20261219020000 -0300" channel="CNN INTERNACIONAL">
-    <title lang="pt">Artisans</title>
-    <category lang="pt">Documentário/Cultural</category>
-    <desc lang="pt">Na esperança de preservar a tradição do trabalho com madeira para as próximas gerações, os artesãos de todo o Japão traçam um novo caminho, mantendo um profundo respeito pelo passado e pelo futuro do ma...</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219020000 -0300" stop="20261219023000 -0300" channel="CNN INTERNACIONAL">
-    <title lang="pt">CNN Newsroom</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Contexto e clareza ao vivo das principais notícias do dia em todo o mundo.</desc>
-  </programme>
   <programme start="20261219023000 -0300" stop="20261219030000 -0300" channel="CNN INTERNACIONAL">
     <title lang="pt">Living Golf</title>
     <category lang="pt">Jornalismo/Esportivo</category>
@@ -69908,9 +69572,21 @@
     <title lang="pt">Dushanbe, Tajiquistão - ao vivo</title>
     <desc lang="pt">&#x27;A elite do judô mundial se encontra no tatame em busca de grandes conquistas no World Masters 2026.</desc>
   </programme>
-  <programme start="20261218203500 -0300" stop="20261218225500 -0300" channel="COMBATE">
-    <title lang="pt">One Fight Night 49</title>
-    <category lang="pt">Esporte/Luta</category>
+  <programme start="20261218165500 -0300" stop="20261218205500 -0300" channel="COMBATE">
+    <title lang="pt">Dushanbe, Tajiquistão - ao vivo</title>
+    <desc lang="pt">&#x27;A elite do judô mundial se encontra no tatame em busca de grandes conquistas no World Masters 2026.</desc>
+  </programme>
+  <programme start="20261218165500 -0300" stop="20261218205500 -0300" channel="COMBATE">
+    <title lang="pt">Dushanbe, Tajiquistão - ao vivo</title>
+    <desc lang="pt">&#x27;A elite do judô mundial se encontra no tatame em busca de grandes conquistas no World Masters 2026.</desc>
+  </programme>
+  <programme start="20261218205500 -0300" stop="20261218225500 -0300" channel="COMBATE">
+    <title lang="pt">Dushanbe, Tajiquistão - ao vivo</title>
+    <desc lang="pt">&#x27;A elite do judô mundial se encontra no tatame em busca de grandes conquistas no World Masters 2026.</desc>
+  </programme>
+  <programme start="20261218205500 -0300" stop="20261218225500 -0300" channel="COMBATE">
+    <title lang="pt">Dushanbe, Tajiquistão - ao vivo</title>
+    <desc lang="pt">&#x27;A elite do judô mundial se encontra no tatame em busca de grandes conquistas no World Masters 2026.</desc>
   </programme>
   <programme start="20261218225500 -0300" stop="20261219025500 -0300" channel="COMBATE">
     <title lang="pt">One Fight Night 50 - ao vivo</title>
@@ -71461,38 +71137,6 @@
   <programme start="20261222223000 -0300" stop="20261223000000 -0300" channel="CURTA!">
     <title lang="pt">Maria - Não Esqueça que Eu Venho dos Trópicos</title>
     <desc lang="pt">Uma investigação sobre a vida e a arte de Maria Martins (1894-1973), hoje reconhecida como uma das maiores escultoras brasileiras e também celebrada por suas gravuras e textos.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218203700 -0300" stop="20261218221500 -0300" channel="DISCOVERY CHANNEL">
-    <title lang="pt">Vida Remota: Missão Resgate</title>
-    <category lang="pt">Séries/Aventura</category>
-    <desc lang="pt">Em Montana, amigos pedem ajuda aos Raney antes que o rigoroso inverno de La Niña deixe uma família isolada, sem abrigo adequado nem comida estocada.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261218221500 -0300" stop="20261218235200 -0300" channel="DISCOVERY CHANNEL">
-    <title lang="pt">Vida Remota: Missão Resgate</title>
-    <category lang="pt">Séries/Aventura</category>
-    <desc lang="pt">No Arizona, os Raney confrontam uma família mais focada em ganhar espaço nas redes sociais do que em enfrentar o calor e as enchentes das monções.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261218235200 -0300" stop="20261219010400 -0300" channel="DISCOVERY CHANNEL">
-    <title lang="pt">Vida Remota: Missão Resgate</title>
-    <category lang="pt">Séries/Aventura</category>
-    <desc lang="pt">No Novo México, um jovem casal enfrenta a doença de Lyme e os perigos do deserto, mas o orgulho os impede de aceitar ajuda.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261219010400 -0300" stop="20261219020900 -0300" channel="DISCOVERY CHANNEL">
-    <title lang="pt">Construções Remotas</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Um corretor de imóveis e seus três filhos pequenos convertem três contêineres em um paraíso fora da rede, nas Montanhas Ozark de Oklahoma. Cercado por vistas deslumbrantes, eles construirão tudo à mão com a ...</desc>
     <rating system="Brazil">
       <value>10</value>
     </rating>
@@ -114949,26 +114593,6 @@
     <category lang="pt">Jornalismo/Esportivo</category>
     <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
   </programme>
-  <programme start="20261218203000 -0300" stop="20261218220000 -0300" channel="ESPN 1">
-    <title lang="pt">Sportscenter - Ao Vivo</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261218220000 -0300" stop="20261218230000 -0300" channel="ESPN 1">
-    <title lang="pt">Resenha: Alan Ruschel</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-    <desc lang="pt">Resenha com jogadores e ex-jogadores de futebol em um ambiente descontraído e cheio de histórias imperdíveis.</desc>
-  </programme>
-  <programme start="20261218230000 -0300" stop="20261219000000 -0300" channel="ESPN 1">
-    <title lang="pt">Sportscenter - Ao Vivo</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-  </programme>
-  <programme start="20261219000000 -0300" stop="20261219010000 -0300" channel="ESPN 1">
-    <title lang="pt">Mina de Passe</title>
-    <category lang="pt">Jornalismo/Esportivo</category>
-    <desc lang="pt">O Mina de Passe chegou para ficar. Toda sexta-feira, às 21h, teremos a nossa mesa redonda sobre futebol feminino nacional. Inclusive Seleção Brasileira, claro! E vamos acompanhar de perto o crescimento da modalidade no país.</desc>
-  </programme>
   <programme start="20261219010000 -0300" stop="20261219030000 -0300" channel="ESPN 1">
     <title lang="pt">VT - Roma x Real Madrid</title>
     <category lang="pt">Esporte/Futebol Feminino</category>
@@ -126277,8 +125901,11 @@
     </rating>
   </programme>
   <programme start="20261218223000 -0300" stop="20261218230000 -0300" channel="FUTURA">
-    <title lang="pt">Autores 4ª Temporada</title>
-    <category lang="pt">Séries/Diversos</category>
+    <title lang="pt">Autores</title>
+    <desc lang="pt">A atriz Luana Xavier, que brilhou no teatro com o monólogo &quot;Pequeno Manual Antirracista&quot;, adaptado do livro de Djamila Ribeiro, convida-nos a conhecer mais sobre a escritora.</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
   </programme>
   <programme start="20261218230000 -0300" stop="20261218233000 -0300" channel="FUTURA">
     <title lang="pt">Claquete</title>
@@ -129413,51 +129040,6 @@
     <title lang="pt">Giro da Rodada</title>
     <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
   </programme>
-  <programme start="20261218213000 -0300" stop="20261218224000 -0300" channel="GLOBO">
-    <title lang="pt">Quem Ama Cuida</title>
-    <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Pedro decide reportar o presente enviado por Pilar à delegada. Tiago se nega a ajudar Pilar. Adriana expulsa Pilar da joalheria, e aconselha Lyris a se afastar de Ulisses.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261218224000 -0300" stop="20261218233000 -0300" channel="GLOBO">
-    <title lang="pt">Globo Repórter</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Com apresentação de William Bonner e Sandra Annenberg, o &#x27;Globo Repórter&#x27; é o jornalístico documental que vai ao ar nas noites de sexta-feira.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218233000 -0300" stop="20261219002000 -0300" channel="GLOBO">
-    <title lang="pt">This Is Us</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">Jack conhece os pais de Rebecca. Novos personagens são apresentados.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261219002000 -0300" stop="20261219011000 -0300" channel="GLOBO">
-    <title lang="pt">Jornal da Globo</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">As notícias do dia com a análise de comentaristas, espaço para a crônica e opinião.</desc>
-  </programme>
-  <programme start="20261219011000 -0300" stop="20261219015000 -0300" channel="GLOBO">
-    <title lang="pt">Lá na Minha Terra</title>
-    <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Almerindo afirma que deseja celebrar com Rosenda sua nova vida. Lina comenta com Brícia que elas precisam descobrir o que aconteceu com Rosenda em São Paulo.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261219015000 -0300" stop="20261219023500 -0300" channel="GLOBO">
-    <title lang="pt">Por Você</title>
-    <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Vanessa oferece ajudar Lia a voltar para sua cidade, e Vitor a confronta. Bela diz a Gabriel que não está pronta para morar junto, e o advogado questiona a amada sobre Lucas. Vanessa e Vitor discutem.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261219023500 -0300" stop="20261219032000 -0300" channel="GLOBO">
     <title lang="pt">Comédia Na Madruga - Vai Que Cola I</title>
     <category lang="pt">Séries/Humor</category>
@@ -129514,7 +129096,7 @@
   <programme start="20261219141000 -0300" stop="20261219144000 -0300" channel="GLOBO">
     <title lang="pt">Roque Santeiro</title>
     <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Ambientada na fictícia Asa Branca, a trama gira em torno de Roque Santeiro, artesão de santos que teria morrido ao defender a cidade do temido bandido Navalhada.</desc>
+    <desc lang="pt">Zé das Medalhas foge. Roque pergunta a Sinhozinho porque ele demitiu João Ligeiro. Roque fala para Padre Hipólito que deram 6 tiros no Padre Albano.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
@@ -129522,10 +129104,6 @@
   <programme start="20261219144000 -0300" stop="20261219161500 -0300" channel="GLOBO">
     <title lang="pt">Sessão de Sábado</title>
     <category lang="pt">Variedades/Cinema</category>
-    <desc lang="pt">Sessão de filmes da tarde de sábado.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
   </programme>
   <programme start="20261219161500 -0300" stop="20261219184000 -0300" channel="GLOBO">
     <title lang="pt">Caldeirão com Mion</title>
@@ -129538,7 +129116,7 @@
   <programme start="20261219184000 -0300" stop="20261219192500 -0300" channel="GLOBO">
     <title lang="pt">Lá na Minha Terra</title>
     <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Lina enfrenta Raimundo Gerardo no sertão. Rosenda pede a Almerindo mais prazo para quitar o aluguel de sua casa. Almerindo admira Rosenda, que sente falta de Severino.</desc>
+    <desc lang="pt">Ismália se irrita ao chegar em Lavra Seca, e Josélia e Heraldo tentam ajudar a patroa. Raimundo pede ajuda a Natércia para resolver o problema causado por seu gado. Daniel admira Lina nadando no rio.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
@@ -129550,7 +129128,7 @@
   <programme start="20261219194500 -0300" stop="20261219203000 -0300" channel="GLOBO">
     <title lang="pt">Por Você</title>
     <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Sinopse não disponível.</desc>
+    <desc lang="pt">Peixe homenageia Juli e dedica seu diploma à Bela. Vanessa recebe resultado do exame de DNA. Sílvia se revolta com Vanessa. Todos comemoram a formatura dos alunos, e Zé observa Leandra dançar com Toy.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
@@ -129563,7 +129141,7 @@
   <programme start="20261219213000 -0300" stop="20261219224000 -0300" channel="GLOBO">
     <title lang="pt">Quem Ama Cuida</title>
     <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Adriana, após ser demitida, tem sua casa destruída por uma enchente e que também leva seu marido. Ainda sem entender como seguir, vai parar em um abrigo, onde cruza, pela primeira vez, com o caminho de Pedro.</desc>
+    <desc lang="pt">Adriana tenta tirar informações de Laura sobre Zeni. Elenice comenta com Rosa que notou a presença de dois homens a observando. Maurício e Felipe se reaproximam e decidem enfrentar Fábia e Otoniel.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
@@ -130500,7 +130078,7 @@
   <programme start="20261225234000 -0300" stop="20261226005500 -0300" channel="GLOBO">
     <title lang="pt">This Is Us</title>
     <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">Jack conhece os pais de Rebecca. Novos personagens são apresentados.</desc>
+    <desc lang="pt">Ganhadora do Globo de Ouro, do Emmy e do Critics Choice Awards. &quot;This Is Us&quot; é a história de um grupo de pessoas cuja vida e os caminhos se cruzam de maneira inesperada.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
@@ -131569,7 +131147,7 @@
   <programme start="20270101234000 -0300" stop="20270102004000 -0300" channel="GLOBO">
     <title lang="pt">This Is Us</title>
     <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">Jack conhece os pais de Rebecca. Novos personagens são apresentados.</desc>
+    <desc lang="pt">Ganhadora do Globo de Ouro, do Emmy e do Critics Choice Awards. &quot;This Is Us&quot; é a história de um grupo de pessoas cuja vida e os caminhos se cruzam de maneira inesperada.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
@@ -132968,14 +132546,14 @@
   </programme>
   <programme start="20261218233000 -0300" stop="20261219002000 -0300" channel="GLOBO SP">
     <title lang="pt">This Is Us</title>
-    <desc lang="pt">Jack conhece os pais de Rebecca. Novos personagens são apresentados.</desc>
+    <desc lang="pt">Ganhadora do Globo de Ouro, do Emmy e do Critics Choice Awards. &quot;This Is Us&quot; é a história de um grupo de pessoas cuja vida e os caminhos se cruzam de maneira inesperada.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
   <programme start="20261218233000 -0300" stop="20261219002000 -0300" channel="GLOBO SP">
     <title lang="pt">This Is Us</title>
-    <desc lang="pt">Jack conhece os pais de Rebecca. Novos personagens são apresentados.</desc>
+    <desc lang="pt">Ganhadora do Globo de Ouro, do Emmy e do Critics Choice Awards. &quot;This Is Us&quot; é a história de um grupo de pessoas cuja vida e os caminhos se cruzam de maneira inesperada.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
@@ -133046,17 +132624,14 @@
   </programme>
   <programme start="20261219141000 -0300" stop="20261219144000 -0300" channel="GLOBO SP">
     <title lang="pt">Roque Santeiro</title>
-    <desc lang="pt">Ambientada na fictícia Asa Branca, a trama gira em torno de Roque Santeiro, artesão de santos que teria morrido ao defender a cidade do temido bandido Navalhada.</desc>
+    <desc lang="pt">Zé das Medalhas foge. Roque pergunta a Sinhozinho porque ele demitiu João Ligeiro. Roque fala para Padre Hipólito que deram 6 tiros no Padre Albano.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
   <programme start="20261219144000 -0300" stop="20261219161500 -0300" channel="GLOBO SP">
     <title lang="pt">Sessão de Sábado</title>
-    <desc lang="pt">Sessão de filmes da tarde de sábado.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
+    <category lang="pt">Variedades/Cinema</category>
   </programme>
   <programme start="20261219161500 -0300" stop="20261219184000 -0300" channel="GLOBO SP">
     <title lang="pt">Caldeirão com Mion</title>
@@ -133067,7 +132642,7 @@
   </programme>
   <programme start="20261219184000 -0300" stop="20261219192500 -0300" channel="GLOBO SP">
     <title lang="pt">Lá na Minha Terra</title>
-    <desc lang="pt">Lina enfrenta Raimundo Gerardo no sertão. Rosenda pede a Almerindo mais prazo para quitar o aluguel de sua casa. Almerindo admira Rosenda, que sente falta de Severino.</desc>
+    <desc lang="pt">Ismália se irrita ao chegar em Lavra Seca, e Josélia e Heraldo tentam ajudar a patroa. Raimundo pede ajuda a Natércia para resolver o problema causado por seu gado. Daniel admira Lina nadando no rio.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
@@ -133078,7 +132653,7 @@
   </programme>
   <programme start="20261219194500 -0300" stop="20261219203000 -0300" channel="GLOBO SP">
     <title lang="pt">Por Você</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
+    <desc lang="pt">Peixe homenageia Juli e dedica seu diploma à Bela. Vanessa recebe resultado do exame de DNA. Sílvia se revolta com Vanessa. Todos comemoram a formatura dos alunos, e Zé observa Leandra dançar com Toy.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
@@ -133089,7 +132664,7 @@
   </programme>
   <programme start="20261219213000 -0300" stop="20261219224000 -0300" channel="GLOBO SP">
     <title lang="pt">Quem Ama Cuida</title>
-    <desc lang="pt">Adriana, após ser demitida, tem sua casa destruída por uma enchente e que também leva seu marido. Ainda sem entender como seguir, vai parar em um abrigo, onde cruza, pela primeira vez, com o caminho de Pedro.</desc>
+    <desc lang="pt">Adriana tenta tirar informações de Laura sobre Zeni. Elenice comenta com Rosa que notou a presença de dois homens a observando. Maurício e Felipe se reaproximam e decidem enfrentar Fábia e Otoniel.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
@@ -133993,7 +133568,7 @@
   <programme start="20261225234000 -0300" stop="20261226005500 -0300" channel="GLOBO SP">
     <title lang="pt">This Is Us</title>
     <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">Jack conhece os pais de Rebecca. Novos personagens são apresentados.</desc>
+    <desc lang="pt">Ganhadora do Globo de Ouro, do Emmy e do Critics Choice Awards. &quot;This Is Us&quot; é a história de um grupo de pessoas cuja vida e os caminhos se cruzam de maneira inesperada.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
@@ -135062,7 +134637,7 @@
   <programme start="20270101234000 -0300" stop="20270102004000 -0300" channel="GLOBO SP">
     <title lang="pt">This Is Us</title>
     <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">Jack conhece os pais de Rebecca. Novos personagens são apresentados.</desc>
+    <desc lang="pt">Ganhadora do Globo de Ouro, do Emmy e do Critics Choice Awards. &quot;This Is Us&quot; é a história de um grupo de pessoas cuja vida e os caminhos se cruzam de maneira inesperada.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
@@ -135211,14 +134786,14 @@
   </programme>
   <programme start="20261218233000 -0300" stop="20261219002000 -0300" channel="GLOBO TV BRASILIA">
     <title lang="pt">This Is Us</title>
-    <desc lang="pt">Jack conhece os pais de Rebecca. Novos personagens são apresentados.</desc>
+    <desc lang="pt">Ganhadora do Globo de Ouro, do Emmy e do Critics Choice Awards. &quot;This Is Us&quot; é a história de um grupo de pessoas cuja vida e os caminhos se cruzam de maneira inesperada.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
   <programme start="20261218233000 -0300" stop="20261219002000 -0300" channel="GLOBO TV BRASILIA">
     <title lang="pt">This Is Us</title>
-    <desc lang="pt">Jack conhece os pais de Rebecca. Novos personagens são apresentados.</desc>
+    <desc lang="pt">Ganhadora do Globo de Ouro, do Emmy e do Critics Choice Awards. &quot;This Is Us&quot; é a história de um grupo de pessoas cuja vida e os caminhos se cruzam de maneira inesperada.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
@@ -135295,16 +134870,20 @@
   </programme>
   <programme start="20261219141000 -0300" stop="20261219144000 -0300" channel="GLOBO TV BRASILIA">
     <title lang="pt">Roque Santeiro</title>
-    <desc lang="pt">Ambientada na fictícia Asa Branca, a trama gira em torno de Roque Santeiro, artesão de santos que teria morrido ao defender a cidade do temido bandido Navalhada.</desc>
+    <desc lang="pt">Zé das Medalhas foge. Roque pergunta a Sinhozinho porque ele demitiu João Ligeiro. Roque fala para Padre Hipólito que deram 6 tiros no Padre Albano.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219144000 -0300" stop="20261219161500 -0300" channel="GLOBO TV BRASILIA">
-    <title lang="pt">Sessão de Sábado</title>
-    <desc lang="pt">Sessão de filmes da tarde de sábado.</desc>
+  <programme start="20261219144000 -0300" stop="20261219152000 -0300" channel="GLOBO TV BRASILIA">
+    <title lang="pt">Paulistar</title>
+    <desc lang="pt">Comandada pela jornalista Valéria Almeida, a atração semanal fará um mergulho na cultura, gastronomia, arte e, principalmente, nas histórias de vida que pulsam nas regiões contempladas.</desc>
+  </programme>
+  <programme start="20261219152000 -0300" stop="20261219161500 -0300" channel="GLOBO TV BRASILIA">
+    <title lang="pt">O Melhor da Escolinha</title>
+    <desc lang="pt">Em &#x27;O Melhor da Escolinha&#x27;, o público verá uma seleção de episódios da quarta, quinta e sexta temporadas, exibidas originalmente em 2018, 2019 e 2020.</desc>
     <rating system="Brazil">
-      <value>12</value>
+      <value>10</value>
     </rating>
   </programme>
   <programme start="20261219161500 -0300" stop="20261219184000 -0300" channel="GLOBO TV BRASILIA">
@@ -135316,7 +134895,7 @@
   </programme>
   <programme start="20261219184000 -0300" stop="20261219192500 -0300" channel="GLOBO TV BRASILIA">
     <title lang="pt">Lá na Minha Terra</title>
-    <desc lang="pt">Lina enfrenta Raimundo Gerardo no sertão. Rosenda pede a Almerindo mais prazo para quitar o aluguel de sua casa. Almerindo admira Rosenda, que sente falta de Severino.</desc>
+    <desc lang="pt">Ismália se irrita ao chegar em Lavra Seca, e Josélia e Heraldo tentam ajudar a patroa. Raimundo pede ajuda a Natércia para resolver o problema causado por seu gado. Daniel admira Lina nadando no rio.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
@@ -135327,7 +134906,7 @@
   </programme>
   <programme start="20261219194500 -0300" stop="20261219203000 -0300" channel="GLOBO TV BRASILIA">
     <title lang="pt">Por Você</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
+    <desc lang="pt">Peixe homenageia Juli e dedica seu diploma à Bela. Vanessa recebe resultado do exame de DNA. Sílvia se revolta com Vanessa. Todos comemoram a formatura dos alunos, e Zé observa Leandra dançar com Toy.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
@@ -135338,7 +134917,7 @@
   </programme>
   <programme start="20261219213000 -0300" stop="20261219224000 -0300" channel="GLOBO TV BRASILIA">
     <title lang="pt">Quem Ama Cuida</title>
-    <desc lang="pt">Adriana, após ser demitida, tem sua casa destruída por uma enchente e que também leva seu marido. Ainda sem entender como seguir, vai parar em um abrigo, onde cruza, pela primeira vez, com o caminho de Pedro.</desc>
+    <desc lang="pt">Adriana tenta tirar informações de Laura sobre Zeni. Elenice comenta com Rosa que notou a presença de dois homens a observando. Maurício e Felipe se reaproximam e decidem enfrentar Fábia e Otoniel.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
@@ -135910,14 +135489,14 @@
   </programme>
   <programme start="20261218233000 -0300" stop="20261219002000 -0300" channel="GLOBO TV EPTV CAMPINAS">
     <title lang="pt">This Is Us</title>
-    <desc lang="pt">Jack conhece os pais de Rebecca. Novos personagens são apresentados.</desc>
+    <desc lang="pt">Ganhadora do Globo de Ouro, do Emmy e do Critics Choice Awards. &quot;This Is Us&quot; é a história de um grupo de pessoas cuja vida e os caminhos se cruzam de maneira inesperada.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
   <programme start="20261218233000 -0300" stop="20261219002000 -0300" channel="GLOBO TV EPTV CAMPINAS">
     <title lang="pt">This Is Us</title>
-    <desc lang="pt">Jack conhece os pais de Rebecca. Novos personagens são apresentados.</desc>
+    <desc lang="pt">Ganhadora do Globo de Ouro, do Emmy e do Critics Choice Awards. &quot;This Is Us&quot; é a história de um grupo de pessoas cuja vida e os caminhos se cruzam de maneira inesperada.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
@@ -135994,16 +135573,20 @@
   </programme>
   <programme start="20261219141000 -0300" stop="20261219144000 -0300" channel="GLOBO TV EPTV CAMPINAS">
     <title lang="pt">Roque Santeiro</title>
-    <desc lang="pt">Ambientada na fictícia Asa Branca, a trama gira em torno de Roque Santeiro, artesão de santos que teria morrido ao defender a cidade do temido bandido Navalhada.</desc>
+    <desc lang="pt">Zé das Medalhas foge. Roque pergunta a Sinhozinho porque ele demitiu João Ligeiro. Roque fala para Padre Hipólito que deram 6 tiros no Padre Albano.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219144000 -0300" stop="20261219161500 -0300" channel="GLOBO TV EPTV CAMPINAS">
-    <title lang="pt">Sessão de Sábado</title>
-    <desc lang="pt">Sessão de filmes da tarde de sábado.</desc>
+  <programme start="20261219144000 -0300" stop="20261219152000 -0300" channel="GLOBO TV EPTV CAMPINAS">
+    <title lang="pt">Paulistar</title>
+    <desc lang="pt">Comandada pela jornalista Valéria Almeida, a atração semanal fará um mergulho na cultura, gastronomia, arte e, principalmente, nas histórias de vida que pulsam nas regiões contempladas.</desc>
+  </programme>
+  <programme start="20261219152000 -0300" stop="20261219161500 -0300" channel="GLOBO TV EPTV CAMPINAS">
+    <title lang="pt">O Melhor da Escolinha</title>
+    <desc lang="pt">Em &#x27;O Melhor da Escolinha&#x27;, o público verá uma seleção de episódios da quarta, quinta e sexta temporadas, exibidas originalmente em 2018, 2019 e 2020.</desc>
     <rating system="Brazil">
-      <value>12</value>
+      <value>10</value>
     </rating>
   </programme>
   <programme start="20261219161500 -0300" stop="20261219184000 -0300" channel="GLOBO TV EPTV CAMPINAS">
@@ -136015,7 +135598,7 @@
   </programme>
   <programme start="20261219184000 -0300" stop="20261219192500 -0300" channel="GLOBO TV EPTV CAMPINAS">
     <title lang="pt">Lá na Minha Terra</title>
-    <desc lang="pt">Lina enfrenta Raimundo Gerardo no sertão. Rosenda pede a Almerindo mais prazo para quitar o aluguel de sua casa. Almerindo admira Rosenda, que sente falta de Severino.</desc>
+    <desc lang="pt">Ismália se irrita ao chegar em Lavra Seca, e Josélia e Heraldo tentam ajudar a patroa. Raimundo pede ajuda a Natércia para resolver o problema causado por seu gado. Daniel admira Lina nadando no rio.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
@@ -136026,7 +135609,7 @@
   </programme>
   <programme start="20261219194500 -0300" stop="20261219203000 -0300" channel="GLOBO TV EPTV CAMPINAS">
     <title lang="pt">Por Você</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
+    <desc lang="pt">Peixe homenageia Juli e dedica seu diploma à Bela. Vanessa recebe resultado do exame de DNA. Sílvia se revolta com Vanessa. Todos comemoram a formatura dos alunos, e Zé observa Leandra dançar com Toy.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
@@ -136037,7 +135620,7 @@
   </programme>
   <programme start="20261219213000 -0300" stop="20261219224000 -0300" channel="GLOBO TV EPTV CAMPINAS">
     <title lang="pt">Quem Ama Cuida</title>
-    <desc lang="pt">Adriana, após ser demitida, tem sua casa destruída por uma enchente e que também leva seu marido. Ainda sem entender como seguir, vai parar em um abrigo, onde cruza, pela primeira vez, com o caminho de Pedro.</desc>
+    <desc lang="pt">Adriana tenta tirar informações de Laura sobre Zeni. Elenice comenta com Rosa que notou a presença de dois homens a observando. Maurício e Felipe se reaproximam e decidem enfrentar Fábia e Otoniel.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
@@ -136609,14 +136192,14 @@
   </programme>
   <programme start="20261218233000 -0300" stop="20261219002000 -0300" channel="GLOBO TV EPTV RIBEIRAO PRETO">
     <title lang="pt">This Is Us</title>
-    <desc lang="pt">Jack conhece os pais de Rebecca. Novos personagens são apresentados.</desc>
+    <desc lang="pt">Ganhadora do Globo de Ouro, do Emmy e do Critics Choice Awards. &quot;This Is Us&quot; é a história de um grupo de pessoas cuja vida e os caminhos se cruzam de maneira inesperada.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
   <programme start="20261218233000 -0300" stop="20261219002000 -0300" channel="GLOBO TV EPTV RIBEIRAO PRETO">
     <title lang="pt">This Is Us</title>
-    <desc lang="pt">Jack conhece os pais de Rebecca. Novos personagens são apresentados.</desc>
+    <desc lang="pt">Ganhadora do Globo de Ouro, do Emmy e do Critics Choice Awards. &quot;This Is Us&quot; é a história de um grupo de pessoas cuja vida e os caminhos se cruzam de maneira inesperada.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
@@ -136693,16 +136276,20 @@
   </programme>
   <programme start="20261219141000 -0300" stop="20261219144000 -0300" channel="GLOBO TV EPTV RIBEIRAO PRETO">
     <title lang="pt">Roque Santeiro</title>
-    <desc lang="pt">Ambientada na fictícia Asa Branca, a trama gira em torno de Roque Santeiro, artesão de santos que teria morrido ao defender a cidade do temido bandido Navalhada.</desc>
+    <desc lang="pt">Zé das Medalhas foge. Roque pergunta a Sinhozinho porque ele demitiu João Ligeiro. Roque fala para Padre Hipólito que deram 6 tiros no Padre Albano.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219144000 -0300" stop="20261219161500 -0300" channel="GLOBO TV EPTV RIBEIRAO PRETO">
-    <title lang="pt">Sessão de Sábado</title>
-    <desc lang="pt">Sessão de filmes da tarde de sábado.</desc>
+  <programme start="20261219144000 -0300" stop="20261219152000 -0300" channel="GLOBO TV EPTV RIBEIRAO PRETO">
+    <title lang="pt">Paulistar</title>
+    <desc lang="pt">Comandada pela jornalista Valéria Almeida, a atração semanal fará um mergulho na cultura, gastronomia, arte e, principalmente, nas histórias de vida que pulsam nas regiões contempladas.</desc>
+  </programme>
+  <programme start="20261219152000 -0300" stop="20261219161500 -0300" channel="GLOBO TV EPTV RIBEIRAO PRETO">
+    <title lang="pt">O Melhor da Escolinha</title>
+    <desc lang="pt">Em &#x27;O Melhor da Escolinha&#x27;, o público verá uma seleção de episódios da quarta, quinta e sexta temporadas, exibidas originalmente em 2018, 2019 e 2020.</desc>
     <rating system="Brazil">
-      <value>12</value>
+      <value>10</value>
     </rating>
   </programme>
   <programme start="20261219161500 -0300" stop="20261219184000 -0300" channel="GLOBO TV EPTV RIBEIRAO PRETO">
@@ -136714,7 +136301,7 @@
   </programme>
   <programme start="20261219184000 -0300" stop="20261219192500 -0300" channel="GLOBO TV EPTV RIBEIRAO PRETO">
     <title lang="pt">Lá na Minha Terra</title>
-    <desc lang="pt">Lina enfrenta Raimundo Gerardo no sertão. Rosenda pede a Almerindo mais prazo para quitar o aluguel de sua casa. Almerindo admira Rosenda, que sente falta de Severino.</desc>
+    <desc lang="pt">Ismália se irrita ao chegar em Lavra Seca, e Josélia e Heraldo tentam ajudar a patroa. Raimundo pede ajuda a Natércia para resolver o problema causado por seu gado. Daniel admira Lina nadando no rio.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
@@ -136725,7 +136312,7 @@
   </programme>
   <programme start="20261219194500 -0300" stop="20261219203000 -0300" channel="GLOBO TV EPTV RIBEIRAO PRETO">
     <title lang="pt">Por Você</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
+    <desc lang="pt">Peixe homenageia Juli e dedica seu diploma à Bela. Vanessa recebe resultado do exame de DNA. Sílvia se revolta com Vanessa. Todos comemoram a formatura dos alunos, e Zé observa Leandra dançar com Toy.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
@@ -136736,7 +136323,7 @@
   </programme>
   <programme start="20261219213000 -0300" stop="20261219224000 -0300" channel="GLOBO TV EPTV RIBEIRAO PRETO">
     <title lang="pt">Quem Ama Cuida</title>
-    <desc lang="pt">Adriana, após ser demitida, tem sua casa destruída por uma enchente e que também leva seu marido. Ainda sem entender como seguir, vai parar em um abrigo, onde cruza, pela primeira vez, com o caminho de Pedro.</desc>
+    <desc lang="pt">Adriana tenta tirar informações de Laura sobre Zeni. Elenice comenta com Rosa que notou a presença de dois homens a observando. Maurício e Felipe se reaproximam e decidem enfrentar Fábia e Otoniel.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
@@ -162041,54 +161628,6 @@
     <desc lang="pt">Jogo de Volta - Após morar no exterior, uma mulher volta para a Geórgia e procura um retiro no lago para ela e seus três filhos. Uma amiga de longa data ajuda a procurar o imóvel ideal e a iniciar as reformas necessárias.</desc>
     <rating system="Brazil">
       <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218212000 -0300" stop="20261218221000 -0300" channel="HISTORY CHANNEL">
-    <title lang="pt">Grandes Máquinas Da História Com Dolph Lundgren</title>
-    <category lang="pt">Séries/Histórica</category>
-    <desc lang="pt">Dolph Lundgren analisa máquinas revolucionárias como a imprensa, o computador Apple II e o Ford Modelo T, invenções que transformaram para sempre tanto a comunicação, como a tecnologia e o transporte.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261218221000 -0300" stop="20261218225500 -0300" channel="HISTORY CHANNEL">
-    <title lang="pt">Mistérios Revelados</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Seriam os lasers no céu havaiano uma arma espacial secreta? A foto de um turista teria capturado uma famosa criatura canadense? Tony e sua equipe de especialistas investigam essas alegações para descobrir a verdade.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218225500 -0300" stop="20261218234500 -0300" channel="HISTORY CHANNEL">
-    <title lang="pt">Grandes Mistérios da História Com Laurence Fishburne</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Logo após o fim da Segunda Guerra Mundial, diversos líderes nazistas foram capturados e julgados. Adolf Eichmann, no entanto, conseguiu escapar por anos, tendo se transformado em um dos fugitivos mais procurados do mundo.</desc>
-    <rating system="Brazil">
-      <value>6</value>
-    </rating>
-  </programme>
-  <programme start="20261218234500 -0300" stop="20261219003500 -0300" channel="HISTORY CHANNEL">
-    <title lang="pt">Grandes Mistérios da História Com Laurence Fishburne</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Logo após o fim da Segunda Guerra Mundial, diversos líderes nazistas foram capturados e julgados. Adolf Eichmann, no entanto, conseguiu escapar por anos, tendo se transformado em um dos fugitivos mais procurados do mundo.</desc>
-    <rating system="Brazil">
-      <value>6</value>
-    </rating>
-  </programme>
-  <programme start="20261219003500 -0300" stop="20261219012000 -0300" channel="HISTORY CHANNEL">
-    <title lang="pt">Inacreditável Com Dan Aykroyd</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Revisamos algumas das histórias mais improváveis de pessoas que sobreviveram a acontecimentos extraordinários.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261219012000 -0300" stop="20261219020500 -0300" channel="HISTORY CHANNEL">
-    <title lang="pt">Inacreditável Com Dan Aykroyd</title>
-    <category lang="pt">Séries/Documentário</category>
-    <desc lang="pt">Revisamos algumas das histórias mais improváveis de pessoas que sobreviveram a acontecimentos extraordinários.</desc>
-    <rating system="Brazil">
-      <value>12</value>
     </rating>
   </programme>
   <programme start="20261219020500 -0300" stop="20261219025000 -0300" channel="HISTORY CHANNEL">
@@ -201476,24 +201015,6 @@
       <value>L</value>
     </rating>
   </programme>
-  <programme start="20261218213000 -0300" stop="20261218220000 -0300" channel="REDETV!">
-    <title lang="pt">Rapidinhas da Fama</title>
-    <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">RAPIDINHAS DA FAMA é a sua dose diária de diversão. É conteúdo rápido, leve e informativo. Um giro pelo mundo das celebridades na velocidade da internet, pra você ficar por dentro do que está bombando no fee...</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261218220000 -0300" stop="20261219003000 -0300" channel="REDETV!">
-    <title lang="pt">Liga Monstro Combate</title>
-    <category lang="pt">Esporte/Luta</category>
-    <desc lang="pt">A Liga Monstro Combate (LMC) firmou parceria com a RedeTV! para transmitir as edições do torneio na TV aberta. O evento reúne um card diversificado que mistura MMA, boxe e música, contando com a participação de grande...</desc>
-  </programme>
-  <programme start="20261219003000 -0300" stop="20261219010000 -0300" channel="REDETV!">
-    <title lang="pt">Leitura Dinâmica</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Com originalidade e muita informação, o LEITURA DINÂMICA apresenta o que foi destaque no dia e o que será manchete amanhã. O jornal aborda ainda o universo da moda e cultura.</desc>
-  </programme>
   <programme start="20261219010000 -0300" stop="20261219030000 -0300" channel="REDETV!">
     <title lang="pt">Madrugada Animada</title>
     <category lang="pt">Variedades/Humor</category>
@@ -204999,46 +204520,6 @@
     <desc lang="pt">Atração que explora dois ingredientes essenciais para uma viagem inesquecível excelente comida combinada a uma hospedagem de qualidade</desc>
     <rating system="Brazil">
       <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218213000 -0300" stop="20261218220000 -0300" channel="SBT">
-    <title lang="pt">Sessão +SBT</title>
-    <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">A atração comemora os 45 anos da emissora e resgata momentos históricos, quadros marcantes e grandes sucessos do arquivo do canal.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261218220000 -0300" stop="20261218231500 -0300" channel="SBT">
-    <title lang="pt">Programa do Ratinho</title>
-    <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">Ratinho preocupado com as questões da população e com um jornalismo dinâmico, traz as principais notícias do dia. Não perca o Exame de DNA, o Jornal Rational e o Desafio do Ratinho com convidados especiais.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261218231500 -0300" stop="20261219001500 -0300" channel="SBT">
-    <title lang="pt">Aeroporto: Área Restrita</title>
-    <category lang="pt">Séries/Reality Show</category>
-    <desc lang="pt">Aeroporto - Área Restrita, que revela tudo o que acontece nos bastidores das operações policiais de grandes aeroportos. Cesar Fillho comandará, novamente, a apresentação do programa.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261219001500 -0300" stop="20261219011500 -0300" channel="SBT">
-    <title lang="pt">The Noite com Danilo Gentili</title>
-    <category lang="pt">Variedades/Humor</category>
-    <desc lang="pt">O programa traz muitos entrevistados interessantes e alto índice de piadas por minuto, abordando os fatos mais e menos relevantes do dia.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261219011500 -0300" stop="20261219014500 -0300" channel="SBT">
-    <title lang="pt">Operação Mesquita</title>
-    <category lang="pt">Variedades/Entrevista</category>
-    <desc lang="pt">Operação Mesquita se propõe a descobrir o lado B dos famosos. E também de anônimos. O grande diferencial da atração é a ausência de estúdio: todo o programa é feito sobre rodas; os passantes f...</desc>
-    <rating system="Brazil">
-      <value>12</value>
     </rating>
   </programme>
   <programme start="20261219014500 -0300" stop="20261219060000 -0300" channel="SBT">
@@ -216863,58 +216344,6 @@
       <value>L</value>
     </rating>
   </programme>
-  <programme start="20261218205300 -0300" stop="20261218214200 -0300" channel="TBS">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">A trama acompanha a médica Asya, que tem sua vida perfeita virada de cabeça para baixo após descobrir a traição do marido, Volkan.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261218214200 -0300" stop="20261218223000 -0300" channel="TBS">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">Ali deixa sua cidade natal com memórias dolorosas. Um acidente no aeroporto o impede de chegar a tempo para a reunião mais importante de sua vida.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218223000 -0300" stop="20261218231800 -0300" channel="TBS">
-    <title lang="pt">Será Isso Amor?</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">O candidato escolhido por Eda surpreende. Enquanto os paparazzi falam sobre o casamento de Aydan, Serkan e Eda a ajudam com a eleição.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218231800 -0300" stop="20261219000700 -0300" channel="TBS">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">A trama acompanha a médica Asya, que tem sua vida perfeita virada de cabeça para baixo após descobrir a traição do marido, Volkan.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261219000700 -0300" stop="20261219005600 -0300" channel="TBS">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">A trama acompanha a médica Asya, que tem sua vida perfeita virada de cabeça para baixo após descobrir a traição do marido, Volkan.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261219005600 -0300" stop="20261219014500 -0300" channel="TBS">
-    <title lang="pt">Iludida</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">A trama acompanha a médica Asya, que tem sua vida perfeita virada de cabeça para baixo após descobrir a traição do marido, Volkan.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261219014500 -0300" stop="20261219023300 -0300" channel="TBS">
-    <title lang="pt">Meu Lar, Meu Destino</title>
-    <category lang="pt">Séries/Drama</category>
-  </programme>
   <programme start="20261219023300 -0300" stop="20261219032100 -0300" channel="TBS">
     <title lang="pt">Meu Lar, Meu Destino</title>
     <category lang="pt">Séries/Drama</category>
@@ -219461,38 +218890,6 @@
     <desc lang="pt">A trama acompanha a médica Asya, que tem sua vida perfeita virada de cabeça para baixo após descobrir a traição do marido, Volkan.</desc>
     <rating system="Brazil">
       <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261218201800 -0300" stop="20261218220000 -0300" channel="TCM">
-    <title lang="pt">O Grande Tiro</title>
-    <category lang="pt">Filme/Ação</category>
-    <desc lang="pt">Um policial investiga uma rede mafiosa ligada ao negócio da construção na China quando seu amigo entra em coma após resistir a um despejo. A investigação o leva até o CEO de uma poderosa companhia, jovem e violento</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261218220000 -0300" stop="20261218232900 -0300" channel="TCM">
-    <title lang="pt">Carne</title>
-    <category lang="pt">Filme/Drama</category>
-    <desc lang="pt">Uma operária em uma fábrica de embalagem de carne se torna a garota de estranhos. Depois de fazer amor com o namorado, ela é estuprada por um colega de trabalho.</desc>
-    <rating system="Brazil">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261218232900 -0300" stop="20261219005400 -0300" channel="TCM">
-    <title lang="pt">Fiebre</title>
-    <category lang="pt">Filme/Drama</category>
-    <desc lang="pt">Fiebre.</desc>
-    <rating system="Brazil">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261219005400 -0300" stop="20261219021400 -0300" channel="TCM">
-    <title lang="pt">Fuego</title>
-    <category lang="pt">Filme/Drama</category>
-    <desc lang="pt">Fuego.</desc>
-    <rating system="Brazil">
-      <value>16</value>
     </rating>
   </programme>
   <programme start="20261219021400 -0300" stop="20261219034300 -0300" channel="TCM">
@@ -229835,12 +229232,18 @@
       <value>L</value>
     </rating>
   </programme>
-  <programme start="20261219012200 -0300" stop="20261219014900 -0300" channel="TNT">
-    <title lang="pt">Todo Mundo Odeia O Chris</title>
-    <category lang="pt">Séries/Humor</category>
+  <programme start="20261219010200 -0300" stop="20261219012600 -0300" channel="TNT">
+    <title lang="pt">Todo Mundo Odeia o Chris</title>
     <desc lang="pt">É Dia das Bruxas e Chris se anima quando outra garota o convida para uma festa a fantasia. Mas pode ser que Caruso já tenha planos para ele.</desc>
     <rating system="Brazil">
       <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261219012600 -0300" stop="20261219014900 -0300" channel="TNT">
+    <title lang="pt">Um Maluco no Pedaço</title>
+    <desc lang="pt">Enquanto os membros da família Banks e o Geoffrey se preparam para as mudanças, o Will finge que também tem grandes planos para o futuro. Após admitir a verdade, o Will decide ficar na Califórnia e terminar a faculdade.</desc>
+    <rating system="Brazil">
+      <value>12</value>
     </rating>
   </programme>
   <programme start="20261219014900 -0300" stop="20261219021100 -0300" channel="TNT">
@@ -233985,112 +233388,112 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218082800 -0300" stop="20261218094400 -0300" channel="TNT SERIES">
+  <programme start="20261218082800 -0300" stop="20261218091600 -0300" channel="TNT SERIES">
     <title lang="pt">Person of Interest</title>
     <desc lang="pt">Reese e Finch tentam proteger um psicólogo cujos métodos pouco ortodoxos para ajudar seus pacientes podem lhe custar a vida.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218094400 -0300" stop="20261218103300 -0300" channel="TNT SERIES">
+  <programme start="20261218091600 -0300" stop="20261218100600 -0300" channel="TNT SERIES">
     <title lang="pt">Person of Interest</title>
     <desc lang="pt">Reese deve proteger uma caçadora de recompensas que se recusa a deixar que ameaças tirem seu alvo de sua mira. Finch organiza seus planos para Hong Kong.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218103300 -0300" stop="20261218112400 -0300" channel="TNT SERIES">
+  <programme start="20261218100600 -0300" stop="20261218105700 -0300" channel="TNT SERIES">
     <title lang="pt">Person of Interest</title>
     <desc lang="pt">Reese e Finch se preparam para proteger um CEO da área de softwares quando o comportamento dele muda após o ataque de um hacker revelar seus segredos.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218112400 -0300" stop="20261218121200 -0300" channel="TNT SERIES">
+  <programme start="20261218105700 -0300" stop="20261218114700 -0300" channel="TNT SERIES">
     <title lang="pt">Person of Interest</title>
     <desc lang="pt">Reese tenta honrar a memória de Carter resolvendo um caso arquivado que ela não conseguiu.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218121200 -0300" stop="20261218125700 -0300" channel="TNT SERIES">
+  <programme start="20261218114700 -0300" stop="20261218123500 -0300" channel="TNT SERIES">
     <title lang="pt">Major Crimes</title>
     <desc lang="pt">O violento assassinato de um suposto estuprador coloca a equipe diante da tarefa emocionalmente difícil de interrogar os suspeitos. Rusty pega a mãe em uma mentira e questiona seus motivos.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218125700 -0300" stop="20261218134300 -0300" channel="TNT SERIES">
+  <programme start="20261218123500 -0300" stop="20261218132400 -0300" channel="TNT SERIES">
     <title lang="pt">Major Crimes</title>
-    <desc lang="pt">O violento assassinato de um suposto estuprador coloca a equipe diante da tarefa emocionalmente difícil de interrogar os suspeitos. Rusty pega a mãe em uma mentira e questiona seus motivos.</desc>
+    <desc lang="pt">O assassinato de um estrangeiro obriga a equipe a buscar o criminoso e a tentar evitar a repercussão internacional, depois que a diplomacia dos Estados Unidos se envolve na questão. Rusty tenta compartilhar um segredo.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218134300 -0300" stop="20261218143000 -0300" channel="TNT SERIES">
+  <programme start="20261218132400 -0300" stop="20261218141400 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
     <desc lang="pt">Os detetives tentam ajudar uma jovem que foi vítima de estupro quatro vezes. Para isso, Olivia tem que ir a Los Angeles conseguir informações importantes com a polícia local.</desc>
     <rating system="Brazil">
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261218143000 -0300" stop="20261218151700 -0300" channel="TNT SERIES">
+  <programme start="20261218141400 -0300" stop="20261218150300 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
     <desc lang="pt">Ao investigar o atropelamento de uma jovem subnutrida, os detetives descobrem um esquema de tráfico de pessoas.</desc>
     <rating system="Brazil">
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261218151700 -0300" stop="20261218160200 -0300" channel="TNT SERIES">
+  <programme start="20261218150300 -0300" stop="20261218155200 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
     <desc lang="pt">Stabler e Beck passam por dificuldades para relacionar um advogado a um estupro. Investigando o passado do acusado, os detetives descobrem que o suspeito havia estuprado outra vítima.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218160200 -0300" stop="20261218165100 -0300" channel="TNT SERIES">
+  <programme start="20261218155200 -0300" stop="20261218164300 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
-    <desc lang="pt">Stabler e Beck passam por dificuldades para relacionar um advogado a um estupro. Investigando o passado do acusado, os detetives descobrem que o suspeito havia estuprado outra vítima.</desc>
+    <desc lang="pt">Benson é chamada para ser testemunha em um caso de estupro. Porém, ela ainda está disfarçada como Persephone James. Episódio baseado em fatos reais.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218165100 -0300" stop="20261218173900 -0300" channel="TNT SERIES">
+  <programme start="20261218164300 -0300" stop="20261218173500 -0300" channel="TNT SERIES">
     <title lang="pt">Cold Case</title>
     <desc lang="pt">A equipe volta a investigar um caso de 1999. Um campeão de debates, estudante do ensino médio, teve sua morte inicialmente declarada como suicídio.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218173900 -0300" stop="20261218182900 -0300" channel="TNT SERIES">
+  <programme start="20261218173500 -0300" stop="20261218182500 -0300" channel="TNT SERIES">
     <title lang="pt">Cold Case</title>
     <desc lang="pt">A equipe volta a investigar um caso de 1980, em que um jogador de hockey foi assassinado.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218182900 -0300" stop="20261218191800 -0300" channel="TNT SERIES">
+  <programme start="20261218182500 -0300" stop="20261218191500 -0300" channel="TNT SERIES">
     <title lang="pt">Cold Case</title>
     <desc lang="pt">A equipe investiga o assassinato cometido em 2005 de um soldado suspeito de roubar joalherias quando seu antigo colega traz novas provas de sua inocência.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218191800 -0300" stop="20261218200500 -0300" channel="TNT SERIES">
+  <programme start="20261218191500 -0300" stop="20261218200500 -0300" channel="TNT SERIES">
     <title lang="pt">Cold Case</title>
     <desc lang="pt">A equipe volta a investigar um caso de 1974, em que um detetive particular foi assassinado.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218200500 -0300" stop="20261218205600 -0300" channel="TNT SERIES">
+  <programme start="20261218200500 -0300" stop="20261218205300 -0300" channel="TNT SERIES">
     <title lang="pt">The Mentalist</title>
     <desc lang="pt">Um tiroteio fatal dentro dos muros da CBI coloca Jane, Lisbon e o resto da equipe novamente na trilha de Red John.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218205600 -0300" stop="20261218214000 -0300" channel="TNT SERIES">
+  <programme start="20261218205300 -0300" stop="20261218214000 -0300" channel="TNT SERIES">
     <title lang="pt">The Mentalist</title>
     <desc lang="pt">Jane e o CBI investigam o assassinato de um rico joalheiro, que foi morto durante um evento de caridade.</desc>
     <rating system="Brazil">
@@ -234099,26 +233502,26 @@
   </programme>
   <programme start="20261218214000 -0300" stop="20261218223000 -0300" channel="TNT SERIES">
     <title lang="pt">The Mentalist</title>
-    <desc lang="pt">Jane e o CBI investigam o assassinato de um rico joalheiro, que foi morto durante um evento de caridade.</desc>
+    <desc lang="pt">Lisbon e a CBI investigam o assassinato de um profissional de baseball que montou o seu próprio centro de esportes para descobrir talentos do baseball. Enquanto isso, Jane precisa lidar com seu passado.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218223000 -0300" stop="20261218232000 -0300" channel="TNT SERIES">
+  <programme start="20261218223000 -0300" stop="20261218231900 -0300" channel="TNT SERIES">
     <title lang="pt">The Mentalist</title>
     <desc lang="pt">Um tiroteio fatal dentro dos muros da CBI coloca Jane, Lisbon e o resto da equipe novamente na trilha de Red John.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218232000 -0300" stop="20261219000500 -0300" channel="TNT SERIES">
+  <programme start="20261218231900 -0300" stop="20261219000500 -0300" channel="TNT SERIES">
     <title lang="pt">The Mentalist</title>
     <desc lang="pt">Jane e o CBI investigam o assassinato de um rico joalheiro, que foi morto durante um evento de caridade.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218232000 -0300" stop="20261219000500 -0300" channel="TNT SERIES">
+  <programme start="20261218231900 -0300" stop="20261219000500 -0300" channel="TNT SERIES">
     <title lang="pt">The Mentalist</title>
     <desc lang="pt">Jane e o CBI investigam o assassinato de um rico joalheiro, que foi morto durante um evento de caridade.</desc>
     <rating system="Brazil">
@@ -234127,222 +233530,243 @@
   </programme>
   <programme start="20261219000500 -0300" stop="20261219005300 -0300" channel="TNT SERIES">
     <title lang="pt">The Mentalist</title>
-    <desc lang="pt">Jane e o CBI investigam o assassinato de um rico joalheiro, que foi morto durante um evento de caridade.</desc>
+    <desc lang="pt">Lisbon e a CBI investigam o assassinato de um profissional de baseball que montou o seu próprio centro de esportes para descobrir talentos do baseball. Enquanto isso, Jane precisa lidar com seu passado.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219005300 -0300" stop="20261219013700 -0300" channel="TNT SERIES">
+  <programme start="20261219005300 -0300" stop="20261219014000 -0300" channel="TNT SERIES">
     <title lang="pt">The Mentalist</title>
     <desc lang="pt">Um tiroteio fatal dentro dos muros da CBI coloca Jane, Lisbon e o resto da equipe novamente na trilha de Red John.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219013700 -0300" stop="20261219021900 -0300" channel="TNT SERIES">
-    <title lang="pt">The Mentalist</title>
-    <desc lang="pt">Um tiroteio fatal dentro dos muros da CBI coloca Jane, Lisbon e o resto da equipe novamente na trilha de Red John.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261219021900 -0300" stop="20261219030300 -0300" channel="TNT SERIES">
+  <programme start="20261219014000 -0300" stop="20261219022200 -0300" channel="TNT SERIES">
     <title lang="pt">The Mentalist</title>
     <desc lang="pt">Jane e o CBI investigam o assassinato de um rico joalheiro, que foi morto durante um evento de caridade.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219030300 -0300" stop="20261219034600 -0300" channel="TNT SERIES">
+  <programme start="20261219022200 -0300" stop="20261219030500 -0300" channel="TNT SERIES">
+    <title lang="pt">The Mentalist</title>
+    <desc lang="pt">Jane e o CBI investigam o assassinato de um rico joalheiro, que foi morto durante um evento de caridade.</desc>
+    <rating system="Brazil">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261219030500 -0300" stop="20261219034800 -0300" channel="TNT SERIES">
     <title lang="pt">Person of Interest</title>
     <desc lang="pt">Reese e Finch tentam proteger um psicólogo cujos métodos pouco ortodoxos para ajudar seus pacientes podem lhe custar a vida.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219034600 -0300" stop="20261219043000 -0300" channel="TNT SERIES">
+  <programme start="20261219034800 -0300" stop="20261219043100 -0300" channel="TNT SERIES">
     <title lang="pt">Person of Interest</title>
     <desc lang="pt">Reese e Finch tentam proteger um psicólogo cujos métodos pouco ortodoxos para ajudar seus pacientes podem lhe custar a vida.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219043000 -0300" stop="20261219052100 -0300" channel="TNT SERIES">
+  <programme start="20261219043100 -0300" stop="20261219051300 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
     <desc lang="pt">Stabler e Beck passam por dificuldades para relacionar um advogado a um estupro. Investigando o passado do acusado, os detetives descobrem que o suspeito havia estuprado outra vítima.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219052100 -0300" stop="20261219060000 -0300" channel="TNT SERIES">
+  <programme start="20261219051300 -0300" stop="20261219055600 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
-    <desc lang="pt">Benson é chamada para ser testemunha em um caso de estupro. Porém, ela ainda está disfarçada como Persephone James. Episódio baseado em fatos reais.</desc>
+    <desc lang="pt">Stabler e Beck passam por dificuldades para relacionar um advogado a um estupro. Investigando o passado do acusado, os detetives descobrem que o suspeito havia estuprado outra vítima.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219060000 -0300" stop="20261219060600 -0300" channel="TNT SERIES">
-    <title lang="pt">Hollywood One on One</title>
-    <desc lang="pt">Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade.</desc>
+  <programme start="20261219055600 -0300" stop="20261219060000 -0300" channel="TNT SERIES">
+    <title lang="pt">TNT Buzz</title>
+    <desc lang="pt">TNT Buzz, o seu ponto de encontro sobre o melhor do mundo do entretenimento. Aqui vamos opinar, falar bem, falar mal, e dar risada do mundo pop e resumir todo o barulho que o mundo do entretenimento faz.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219060600 -0300" stop="20261219065300 -0300" channel="TNT SERIES">
+  <programme start="20261219060000 -0300" stop="20261219060300 -0300" channel="TNT SERIES">
+    <title lang="pt">TNT Buzz</title>
+    <desc lang="pt">TNT Buzz, o seu ponto de encontro sobre o melhor do mundo do entretenimento. Aqui vamos opinar, falar bem, falar mal, e dar risada do mundo pop e resumir todo o barulho que o mundo do entretenimento faz.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219060300 -0300" stop="20261219060700 -0300" channel="TNT SERIES">
+    <title lang="pt">TNT Buzz</title>
+    <desc lang="pt">TNT Buzz, o seu ponto de encontro sobre o melhor do mundo do entretenimento. Aqui vamos opinar, falar bem, falar mal, e dar risada do mundo pop e resumir todo o barulho que o mundo do entretenimento faz.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219060700 -0300" stop="20261219060900 -0300" channel="TNT SERIES">
+    <title lang="pt">TNT Buzz</title>
+    <desc lang="pt">TNT Buzz, o seu ponto de encontro sobre o melhor do mundo do entretenimento. Aqui vamos opinar, falar bem, falar mal, e dar risada do mundo pop e resumir todo o barulho que o mundo do entretenimento faz.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219060900 -0300" stop="20261219065500 -0300" channel="TNT SERIES">
     <title lang="pt">Person of Interest</title>
     <desc lang="pt">Reese volta a Nova York, mas, em sua primeira missão, uma reviravolta surpreendente faz com que a equipe planeje um assalto arriscado que pode mandar todos à prisão.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219065300 -0300" stop="20261219073800 -0300" channel="TNT SERIES">
+  <programme start="20261219065500 -0300" stop="20261219074300 -0300" channel="TNT SERIES">
     <title lang="pt">Person of Interest</title>
     <desc lang="pt">Finch trabalha disfarçado em um call center de emergências para proteger uma operadora do 190, porém a ameaça se mostra maior do que o time poderia imaginar.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219073800 -0300" stop="20261219082800 -0300" channel="TNT SERIES">
+  <programme start="20261219074300 -0300" stop="20261219083400 -0300" channel="TNT SERIES">
     <title lang="pt">Person of Interest</title>
-    <desc lang="pt">Finch trabalha disfarçado em um call center de emergências para proteger uma operadora do 190, porém a ameaça se mostra maior do que o time poderia imaginar.</desc>
+    <desc lang="pt">Como Finch agia antes do Homem de Terno? Os segredos de sua operação antes da chegada de Reese são revelados, incluindo ligações chocantes com os acontecimentos do presente.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219082800 -0300" stop="20261219091700 -0300" channel="TNT SERIES">
+  <programme start="20261219083400 -0300" stop="20261219092600 -0300" channel="TNT SERIES">
     <title lang="pt">Person of Interest</title>
     <desc lang="pt">A Máquina faz com que Root procure um zelador com um passado misterioso, mas, quando a presença dela coloca a vida dele em perigo, Finch também recebe o número do mesmo homem.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219091700 -0300" stop="20261219100400 -0300" channel="TNT SERIES">
+  <programme start="20261219092600 -0300" stop="20261219101600 -0300" channel="TNT SERIES">
     <title lang="pt">Person of Interest</title>
     <desc lang="pt">Finch e Reese devem mergulhar nas obscuras águas da política internacional quando recebem o número de um antigo contratante do governo que agora está perseguindo um diplomata das Nações Unidas.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219100400 -0300" stop="20261219105500 -0300" channel="TNT SERIES">
+  <programme start="20261219101600 -0300" stop="20261219110600 -0300" channel="TNT SERIES">
     <title lang="pt">Major Crimes</title>
     <desc lang="pt">Quando um olheiro de beisebol é encontrado morto em seu trailer, a folga de Natal da equipe é interrompida. Durante a investigação, eles descobrem um esquema de sequestro.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219105500 -0300" stop="20261219114800 -0300" channel="TNT SERIES">
+  <programme start="20261219110600 -0300" stop="20261219115700 -0300" channel="TNT SERIES">
     <title lang="pt">Major Crimes</title>
     <desc lang="pt">A divisão de crimes deve trabalhar com o FBI quando um estudante é baleado em um bairro que lida com guerra de gangues. Ao mesmo tempo, cada membro da unidade revela a razão de ter se juntado à força policial</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219114800 -0300" stop="20261219123400 -0300" channel="TNT SERIES">
+  <programme start="20261219115700 -0300" stop="20261219124600 -0300" channel="TNT SERIES">
     <title lang="pt">Major Crimes</title>
     <desc lang="pt">Uma bomba explode em um terreno que abriga carros usados, matando um dos donos do lugar. Enquanto isso, Rusty usa um colete à prova de balas em uma tentativa de capturar a pessoa responsável por ameaçar a sua vida e a de Sharon.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219123400 -0300" stop="20261219132300 -0300" channel="TNT SERIES">
+  <programme start="20261219124600 -0300" stop="20261219133500 -0300" channel="TNT SERIES">
     <title lang="pt">Major Crimes</title>
     <desc lang="pt">A equipe trabalha para encontrar o serial killer antes que ele ataque novamente, um jogo de xadrez que se mostra cada vez mais perigoso.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219132300 -0300" stop="20261219141300 -0300" channel="TNT SERIES">
+  <programme start="20261219133500 -0300" stop="20261219142700 -0300" channel="TNT SERIES">
     <title lang="pt">Major Crimes</title>
     <desc lang="pt">A unidade fica cada vez mais perto de encontrar o serial killer. Enquanto isso, Rusty testemunha com relação a Philip Stroh. Para completar, o time bate de frente com um poderoso promotor.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219141300 -0300" stop="20261219150100 -0300" channel="TNT SERIES">
+  <programme start="20261219142700 -0300" stop="20261219151600 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
     <desc lang="pt">Uma jovem mãe que é uma imigrante chinesa desaparece e quando os detetives tentam encontrar ela, eles descobrem uma rede de prostituição mortífera de imigrantes ilegais.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219150100 -0300" stop="20261219155100 -0300" channel="TNT SERIES">
+  <programme start="20261219151600 -0300" stop="20261219160700 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
     <desc lang="pt">Os detetives da Unidade de Vítimas Especiais rastreiam uma cabeça de mulher encontrada num ferro-velho e encontram um mercado negro. Essa jornada expõe a vida de pessoas que morrem à espera de um transplante de rim.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219155100 -0300" stop="20261219163800 -0300" channel="TNT SERIES">
+  <programme start="20261219160700 -0300" stop="20261219165800 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
     <desc lang="pt">Uma adolescente é estuprada e outra mantida presa por adultos manipuladores cujas únicas motivações são a celebridade e a publicidade para seus próprios interesses.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219163800 -0300" stop="20261219173000 -0300" channel="TNT SERIES">
+  <programme start="20261219165800 -0300" stop="20261219175100 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
     <desc lang="pt">Uma menina de 12 anos chega grávida ao hospital e Olivia e Stabler descobrem que o pai da criança é o líder de uma seita.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219173000 -0300" stop="20261219181700 -0300" channel="TNT SERIES">
+  <programme start="20261219175100 -0300" stop="20261219183800 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
     <desc lang="pt">Uma jovem de 16 anos, desaparecida, é encontrada em um prédio abandonado. Stabler e Benson a interrogam e a história contada pela menina apresenta muitas falhas.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219181700 -0300" stop="20261219190500 -0300" channel="TNT SERIES">
+  <programme start="20261219183800 -0300" stop="20261219192700 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
     <desc lang="pt">Criança de cinco anos desaparece e seu vizinho de treze anos, única testemunha do caso, se torna principal suspeito.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219190500 -0300" stop="20261219195400 -0300" channel="TNT SERIES">
+  <programme start="20261219192700 -0300" stop="20261219201600 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
     <desc lang="pt">Uma adolescente que trabalhava à noite como prostituta é assassinada, e a tragédia é ainda maior quando é descoberto que ela é HIV positivo.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219195400 -0300" stop="20261219204400 -0300" channel="TNT SERIES">
+  <programme start="20261219201600 -0300" stop="20261219210600 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
     <desc lang="pt">Benson e Stabler investigam a morte de um mulher e descobrem que ela está viva, quem morreu, na verdade, foi uma prima dela.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219204400 -0300" stop="20261219213200 -0300" channel="TNT SERIES">
+  <programme start="20261219210600 -0300" stop="20261219215300 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
     <desc lang="pt">Detetive Fin é atingido em roubo e fica à beira da morte. O evento traumático, no entanto leva diversas mudanças à sua vida.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219213200 -0300" stop="20261219222400 -0300" channel="TNT SERIES">
+  <programme start="20261219215300 -0300" stop="20261219224300 -0300" channel="TNT SERIES">
     <title lang="pt">Law &amp; Order SVU</title>
     <desc lang="pt">Benson conta com a ajuda de uma psiquiatra para desvendar caso de um assassino em série que só ataca mulheres inválidas.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219222400 -0300" stop="20261219231200 -0300" channel="TNT SERIES">
+  <programme start="20261219224300 -0300" stop="20261219233300 -0300" channel="TNT SERIES">
     <title lang="pt">Cold Case</title>
     <desc lang="pt">A equipe reabre um assassinato de 1989, no qual morreu uma jovem estrela da ópera russa que foi desertada e mandada para os Estados Unidos. Ela e sua família procuraram asilo na delegacia de polícia onde Nick Vera trabalhou.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219231200 -0300" stop="20261220000200 -0300" channel="TNT SERIES">
+  <programme start="20261219233300 -0300" stop="20261220002300 -0300" channel="TNT SERIES">
     <title lang="pt">Cold Case</title>
     <desc lang="pt">A equipe reabre o caso do assassinato de uma modelo ocorrido em 1953, quando uma fotografia antiga fornece uma nova e importante evidência.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261219231200 -0300" stop="20261220000200 -0300" channel="TNT SERIES">
+  <programme start="20261219233300 -0300" stop="20261220002300 -0300" channel="TNT SERIES">
     <title lang="pt">Cold Case</title>
     <desc lang="pt">A equipe reabre o caso do assassinato de uma modelo ocorrido em 1953, quando uma fotografia antiga fornece uma nova e importante evidência.</desc>
     <rating system="Brazil">
@@ -234351,7 +233775,7 @@
   </programme>
   <programme start="20261220000200 -0300" stop="20261220005200 -0300" channel="TNT SERIES">
     <title lang="pt">Cold Case</title>
-    <desc lang="pt">A equipe investiga um caso ocorrido em 2005. Um jovem e promissor político afrodescendente, que lutava para livrar comunidades carentes de traficantes de drogas, foi assassinado.</desc>
+    <desc lang="pt">A equipe reabre o caso do assassinato de uma modelo ocorrido em 1953, quando uma fotografia antiga fornece uma nova e importante evidência.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
@@ -235006,126 +234430,6 @@
     <rating system="Brazil">
       <value>14</value>
     </rating>
-  </programme>
-  <programme start="20261218212700 -0300" stop="20261218213700 -0300" channel="TOONCAST">
-    <title lang="pt">Hi Hi Puffy Ami Yumi</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218213700 -0300" stop="20261218214800 -0300" channel="TOONCAST">
-    <title lang="pt">Mike, Lu e Og</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218214800 -0300" stop="20261218220100 -0300" channel="TOONCAST">
-    <title lang="pt">Mike, Lu e Og</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218220100 -0300" stop="20261218220200 -0300" channel="TOONCAST">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218220200 -0300" stop="20261218220300 -0300" channel="TOONCAST">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218220300 -0300" stop="20261218220800 -0300" channel="TOONCAST">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218220800 -0300" stop="20261218221300 -0300" channel="TOONCAST">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218221300 -0300" stop="20261218221600 -0300" channel="TOONCAST">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218221600 -0300" stop="20261218221700 -0300" channel="TOONCAST">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218221700 -0300" stop="20261218221800 -0300" channel="TOONCAST">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218221800 -0300" stop="20261218222100 -0300" channel="TOONCAST">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218222100 -0300" stop="20261218222300 -0300" channel="TOONCAST">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218222300 -0300" stop="20261218222900 -0300" channel="TOONCAST">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218222900 -0300" stop="20261218223700 -0300" channel="TOONCAST">
-    <title lang="pt">Sheep Na Cidade Grande</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218223700 -0300" stop="20261218224800 -0300" channel="TOONCAST">
-    <title lang="pt">Esquadrão do Tempo</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261218224800 -0300" stop="20261218230000 -0300" channel="TOONCAST">
-    <title lang="pt">Esquadrão do Tempo</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261218230000 -0300" stop="20261218231100 -0300" channel="TOONCAST">
-    <title lang="pt">As Trapalhadas de Flapjack</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218231100 -0300" stop="20261218232200 -0300" channel="TOONCAST">
-    <title lang="pt">As Trapalhadas de Flapjack</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218232200 -0300" stop="20261218233400 -0300" channel="TOONCAST">
-    <title lang="pt">As Trapalhadas de Flapjack</title>
-    <category lang="pt">Infantil/Desenho</category>
-  </programme>
-  <programme start="20261218233400 -0300" stop="20261218234400 -0300" channel="TOONCAST">
-    <title lang="pt">Baby Looney Tunes</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261218234400 -0300" stop="20261218235400 -0300" channel="TOONCAST">
-    <title lang="pt">Baby Looney Tunes</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261218235400 -0300" stop="20261219000500 -0300" channel="TOONCAST">
-    <title lang="pt">Baby Looney Tunes</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261219000500 -0300" stop="20261219001500 -0300" channel="TOONCAST">
-    <title lang="pt">Baby Looney Tunes</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261219001500 -0300" stop="20261219002500 -0300" channel="TOONCAST">
-    <title lang="pt">Baby Looney Tunes</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261219002500 -0300" stop="20261219003600 -0300" channel="TOONCAST">
-    <title lang="pt">Baby Looney Tunes</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261219003600 -0300" stop="20261219005600 -0300" channel="TOONCAST">
-    <title lang="pt">Scooby-Doo! Cadê Você?</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261219005600 -0300" stop="20261219012000 -0300" channel="TOONCAST">
-    <title lang="pt">Scooby-Doo! Cadê Você?</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261219012000 -0300" stop="20261219014200 -0300" channel="TOONCAST">
-    <title lang="pt">Scooby-Doo! Mistério S/A</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261219014200 -0300" stop="20261219020500 -0300" channel="TOONCAST">
-    <title lang="pt">Scooby-Doo! Mistério S/A</title>
-    <category lang="pt">Séries/Animação</category>
-  </programme>
-  <programme start="20261219020500 -0300" stop="20261219023000 -0300" channel="TOONCAST">
-    <title lang="pt">Manda Chuva</title>
-    <category lang="pt">Infantil/Desenho</category>
   </programme>
   <programme start="20261219023000 -0300" stop="20261219025700 -0300" channel="TOONCAST">
     <title lang="pt">Manda Chuva</title>
@@ -249133,46 +248437,6 @@
       <value>L</value>
     </rating>
   </programme>
-  <programme start="20261218210000 -0300" stop="20261218220000 -0300" channel="TV BRASIL 2">
-    <title lang="pt">Docs Brasil - Pantanal, Planície das Águas</title>
-    <category lang="pt">Filme/Documentário</category>
-    <desc lang="pt">Luciano Candisani explora o Pantanal, destacando seu equilíbrio ambiental, a importância da água, desafios climáticos e a urgência de preservar este ecossistema único por meio de imagens e histórias de conserva...</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218220000 -0300" stop="20261218230000 -0300" channel="TV BRASIL 2">
-    <title lang="pt">Samba na Gamboa</title>
-    <category lang="pt">Variedades/Musical</category>
-    <desc lang="pt">Comandado pelo cantor e representante da nova geração do samba Diogo Nogueira, o programa Samba na Gamboa soma amigos, clima de boteco e muita música.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218230000 -0300" stop="20261218233000 -0300" channel="TV BRASIL 2">
-    <title lang="pt">Ciência Flutuante</title>
-    <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">Aqui, o laboratório pode ser uma floresta, um rio, uma comunidade quilombola, uma árvore centenária ou o céu estrelado.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218233000 -0300" stop="20261219013000 -0300" channel="TV BRASIL 2">
-    <title lang="pt">Sem Censura</title>
-    <category lang="pt">Variedades/Debate</category>
-    <desc lang="pt">Cissa Guimarães recebe em sua bancada convidados para conversar sobre os mais variados assuntos: serviço, cultura, saúde, educação, economia e tudo que ajude na representatividade e diversidade do país.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219013000 -0300" stop="20261219023000 -0300" channel="TV BRASIL 2">
-    <title lang="pt">Um Milagre</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">Ali deixa sua cidade natal com memórias dolorosas. Um acidente no aeroporto o impede de chegar a tempo para a reunião mais importante de sua vida.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
   <programme start="20261219023000 -0300" stop="20261219033000 -0300" channel="TV BRASIL 2">
     <title lang="pt">Docs Brasil - Pantanal, Planície das Águas</title>
     <category lang="pt">Filme/Documentário</category>
@@ -254918,48 +254182,6 @@
     <rating system="Brazil">
       <value>L</value>
     </rating>
-  </programme>
-  <programme start="20261218210000 -0300" stop="20261218220000 -0300" channel="TV CULTURA">
-    <title lang="pt">Jornal da Cultura</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">No ar de segunda a sábado, o Jornal da Cultura apresenta os principais fatos do Brasil e do mundo, sempre com comentários de especialistas.</desc>
-  </programme>
-  <programme start="20261218220000 -0300" stop="20261218223000 -0300" channel="TV CULTURA">
-    <title lang="pt">Metrópolis</title>
-    <category lang="pt">Variedades/Talk Show</category>
-    <desc lang="pt">O Metrópolis é dedicado ao mundo da arte e da cultura, abordando música, cinema, teatro, artes plásticas, moda, games e comportamento.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218223000 -0300" stop="20261218233000 -0300" channel="TV CULTURA">
-    <title lang="pt">Entrelinhas</title>
-    <category lang="pt">Variedades/Entrevista</category>
-    <desc lang="pt">A atração aborda o universo dos livros, da literatura e as diversas formas de leitura no mundo contemporâneo.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261218233000 -0300" stop="20261219003000 -0300" channel="TV CULTURA">
-    <title lang="pt">Cultura Memória</title>
-    <category lang="pt">Documentário/Diversos</category>
-    <desc lang="pt">Neste Ensaio, Fernando Faro recebe Dori e Danilo Caymmi. Em um bate-papo descontraído, Dori conta como é morar nos Estados Unidos e, junto com Danilo.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219003000 -0300" stop="20261219010000 -0300" channel="TV CULTURA">
-    <title lang="pt">Metrópolis</title>
-    <category lang="pt">Variedades/Talk Show</category>
-    <desc lang="pt">O Metrópolis é dedicado ao mundo da arte e da cultura, abordando música, cinema, teatro, artes plásticas, moda, games e comportamento.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219010000 -0300" stop="20261219020000 -0300" channel="TV CULTURA">
-    <title lang="pt">Linhas Cruzadas</title>
-    <category lang="pt">Jornalismo/Informativo</category>
-    <desc lang="pt">Linhas Cruzadas é um programa de análise aprofundada, diferenciada, de fatos do noticiário recente.</desc>
   </programme>
   <programme start="20261219020000 -0300" stop="20261219030000 -0300" channel="TV CULTURA">
     <title lang="pt">Jornal da Cultura</title>
@@ -261989,30 +261211,6 @@
       <value>L</value>
     </rating>
   </programme>
-  <programme start="20261218211100 -0300" stop="20261218221300 -0300" channel="TV ESCOLA">
-    <title lang="pt">Sempre Um Bom Papo</title>
-    <category lang="pt">Variedades/Diversos</category>
-  </programme>
-  <programme start="20261218221300 -0300" stop="20261218234800 -0300" channel="TV ESCOLA">
-    <title lang="pt">Sessão Cinemateca: Osso, Amor e Papagaios</title>
-    <category lang="pt">Filme/Comédia</category>
-  </programme>
-  <programme start="20261218234800 -0300" stop="20261219013000 -0300" channel="TV ESCOLA">
-    <title lang="pt">Meu País, Nosso Mundo</title>
-    <category lang="pt">Séries/Documentário</category>
-  </programme>
-  <programme start="20261219013000 -0300" stop="20261219020500 -0300" channel="TV ESCOLA">
-    <title lang="pt">Plano Sequência</title>
-    <category lang="pt">Variedades/Política</category>
-  </programme>
-  <programme start="20261219020500 -0300" stop="20261219023500 -0300" channel="TV ESCOLA">
-    <title lang="pt">Brasil 200</title>
-    <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">Da inclusão digital no sertão paraibano à nanotecnologia aplicada a bioativos amazônicos, o episódio mostra como inovação e tecnologia podem impulsionar educação, desenvolvimento local e bioeconomia.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
   <programme start="20261219023500 -0300" stop="20261219051300 -0300" channel="TV ESCOLA">
     <title lang="pt">Sempre Um Bom Papo</title>
     <category lang="pt">Variedades/Diversos</category>
@@ -263880,23 +263078,23 @@
       <value>L</value>
     </rating>
   </programme>
-  <programme start="20261218000000 -0300" stop="20261218040000 -0300" channel="TV JUSTICA">
+  <programme start="20261218000000 -0300" stop="20261218023200 -0300" channel="TV JUSTICA">
     <title lang="pt">Sessão do STF</title>
     <desc lang="pt">Neste programa, você vai rever as principais decisões tomadas nos maiores tribunais brasileiros, julgamentos que ficaram na história e modificaram a vida do país.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
   </programme>
-  <programme start="20261218040000 -0300" stop="20261218043000 -0300" channel="TV JUSTICA">
-    <title lang="pt">Pleno: STF - Curso Direito Constitucional Para Magistrados</title>
-    <desc lang="pt">A atividade busca contribuir para o aperfeiçoamento da atuação jurisdicional e para o fortalecimento dos vínculos institucionais entre os países de língua portuguesa.</desc>
+  <programme start="20261218023200 -0300" stop="20261218050600 -0300" channel="TV JUSTICA">
+    <title lang="pt">Pleno STF</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
   </programme>
-  <programme start="20261218043000 -0300" stop="20261218063000 -0300" channel="TV JUSTICA">
+  <programme start="20261218050600 -0300" stop="20261218063000 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -263916,21 +263114,24 @@
     <title lang="pt">Justiça Agora</title>
     <desc lang="pt">Acompanhe as últimas notícias do Judiciário.</desc>
   </programme>
-  <programme start="20261218090000 -0300" stop="20261218122000 -0300" channel="TV JUSTICA">
+  <programme start="20261218090000 -0300" stop="20261218100000 -0300" channel="TV JUSTICA">
     <title lang="pt">Justiça Agora</title>
     <desc lang="pt">Acompanhe as últimas notícias do Judiciário.</desc>
   </programme>
-  <programme start="20261218122000 -0300" stop="20261218130000 -0300" channel="TV JUSTICA">
+  <programme start="20261218100000 -0300" stop="20261218113000 -0300" channel="TV JUSTICA">
     <title lang="pt">Justiça Agora</title>
     <desc lang="pt">Acompanhe as últimas notícias do Judiciário.</desc>
   </programme>
-  <programme start="20261218130000 -0300" stop="20261218150000 -0300" channel="TV JUSTICA">
+  <programme start="20261218113000 -0300" stop="20261218150000 -0300" channel="TV JUSTICA">
     <title lang="pt">Justiça Agora</title>
     <desc lang="pt">Acompanhe as últimas notícias do Judiciário.</desc>
   </programme>
   <programme start="20261218150000 -0300" stop="20261218173000 -0300" channel="TV JUSTICA">
-    <title lang="pt">Justiça Agora</title>
-    <desc lang="pt">Acompanhe as últimas notícias do Judiciário.</desc>
+    <title lang="pt">Justiça na Tarde</title>
+    <desc lang="pt">Debates sobre temas atuais de interesse da população ligados à Justiça e ao Direito, sempre com participação de ouvintes e entrevistados.</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
   </programme>
   <programme start="20261218173000 -0300" stop="20261218180000 -0300" channel="TV JUSTICA">
     <title lang="pt">Plenárias</title>
@@ -263940,8 +263141,8 @@
     </rating>
   </programme>
   <programme start="20261218180000 -0300" stop="20261218183000 -0300" channel="TV JUSTICA">
-    <title lang="pt">Documentário Variado: Escravidão no Brasil - Parte 4</title>
-    <desc lang="pt">O quarto episódio trata da abolição e de como seu processo excludente sedimentou o racismo estrutural no Brasil. Mostra ainda a luta e as conquistas do movimento negro e as mudanças dentro da academia.</desc>
+    <title lang="pt">Documentário Variado: Múseu 2</title>
+    <desc lang="pt">Documentários que abordam questões de cultura, sociedade, história, tecnologia, geografia e arte.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -263965,8 +263166,8 @@
     </rating>
   </programme>
   <programme start="20261218200000 -0300" stop="20261218203000 -0300" channel="TV JUSTICA">
-    <title lang="pt">Documentário Variado: Justiça Restaurativa</title>
-    <desc lang="pt">O Documentário Justiça Restaurativa, traz exemplos de locais em que esse modelo de resolução de conflitos já é aplicado com sucesso. Projetos que foram criados para enfrentar os desafios de mudar paradigmas.</desc>
+    <title lang="pt">Documentário Variado: Lei da Democracia e Acesso á …</title>
+    <desc lang="pt">Documentários que abordam questões de cultura, sociedade, história, tecnologia, geografia e arte.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -264742,7 +263943,7 @@
   <programme start="20261223040000 -0300" stop="20261223054900 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -264750,7 +263951,7 @@
   <programme start="20261223054900 -0300" stop="20261223063000 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -264794,7 +263995,7 @@
   <programme start="20261223180000 -0300" stop="20261223183000 -0300" channel="TV JUSTICA">
     <title lang="pt">Documentário Variado: Escravidão no Brasil - Parte 2</title>
     <category lang="pt">Documentário/Diversos</category>
-    <desc lang="pt">O quarto episódio trata da abolição e de como seu processo excludente sedimentou o racismo estrutural no Brasil. Mostra ainda a luta e as conquistas do movimento negro e as mudanças dentro da academia.</desc>
+    <desc lang="pt">A série &quot;Abolição&quot; conta a história dos povos africanos que foram escravizados e trazidos ao nosso país em navios negreiros, trilhando uma trajetória de resistência e luta através de séculos e...</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -264871,7 +264072,7 @@
   <programme start="20261223233000 -0300" stop="20261224000000 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -264891,7 +264092,7 @@
   <programme start="20261224050500 -0300" stop="20261224063000 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -264943,7 +264144,7 @@
   <programme start="20261224180000 -0300" stop="20261224183000 -0300" channel="TV JUSTICA">
     <title lang="pt">Documentário Variado: Escravidão no Brasil - Parte 3</title>
     <category lang="pt">Documentário/Diversos</category>
-    <desc lang="pt">O quarto episódio trata da abolição e de como seu processo excludente sedimentou o racismo estrutural no Brasil. Mostra ainda a luta e as conquistas do movimento negro e as mudanças dentro da academia.</desc>
+    <desc lang="pt">A série &quot;Abolição&quot; conta a história dos povos africanos que foram escravizados e trazidos ao nosso país em navios negreiros, trilhando uma trajetória de resistência e luta através de séculos e...</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -265030,7 +264231,7 @@
   <programme start="20261224233000 -0300" stop="20261225000000 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -265046,15 +264247,11 @@
   <programme start="20261225040000 -0300" stop="20261225043000 -0300" channel="TV JUSTICA">
     <title lang="pt">Pleno: STF - Curso Direito Constitucional Para Magistrados</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">A atividade busca contribuir para o aperfeiçoamento da atuação jurisdicional e para o fortalecimento dos vínculos institucionais entre os países de língua portuguesa.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
   </programme>
   <programme start="20261225043000 -0300" stop="20261225063000 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -265108,7 +264305,7 @@
   <programme start="20261225180000 -0300" stop="20261225183000 -0300" channel="TV JUSTICA">
     <title lang="pt">Documentário Variado: Escravidão no Brasil - Parte 4</title>
     <category lang="pt">Documentário/Diversos</category>
-    <desc lang="pt">O quarto episódio trata da abolição e de como seu processo excludente sedimentou o racismo estrutural no Brasil. Mostra ainda a luta e as conquistas do movimento negro e as mudanças dentro da academia.</desc>
+    <desc lang="pt">A série &quot;Abolição&quot; conta a história dos povos africanos que foram escravizados e trazidos ao nosso país em navios negreiros, trilhando uma trajetória de resistência e luta através de séculos e...</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -265137,10 +264334,6 @@
   <programme start="20261225200000 -0300" stop="20261225203000 -0300" channel="TV JUSTICA">
     <title lang="pt">Documentário Variado: Justiça Restaurativa</title>
     <category lang="pt">Documentário/Diversos</category>
-    <desc lang="pt">O Documentário Justiça Restaurativa, traz exemplos de locais em que esse modelo de resolução de conflitos já é aplicado com sucesso. Projetos que foram criados para enfrentar os desafios de mudar paradigmas.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
   </programme>
   <programme start="20261225203000 -0300" stop="20261225210000 -0300" channel="TV JUSTICA">
     <title lang="pt">Saber Direito - Aula</title>
@@ -265869,7 +265062,7 @@
   <programme start="20261229000000 -0300" stop="20261229010100 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -265877,7 +265070,7 @@
   <programme start="20261229010100 -0300" stop="20261229025700 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -265885,7 +265078,7 @@
   <programme start="20261229025700 -0300" stop="20261229033000 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -266018,7 +265211,7 @@
   <programme start="20261229233000 -0300" stop="20261230000000 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -266034,7 +265227,7 @@
   <programme start="20261230040000 -0300" stop="20261230054900 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -266042,7 +265235,7 @@
   <programme start="20261230054900 -0300" stop="20261230063000 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -266086,7 +265279,7 @@
   <programme start="20261230180000 -0300" stop="20261230183000 -0300" channel="TV JUSTICA">
     <title lang="pt">Documentário Variado: Escravidão no Brasil - Parte 2</title>
     <category lang="pt">Documentário/Diversos</category>
-    <desc lang="pt">O quarto episódio trata da abolição e de como seu processo excludente sedimentou o racismo estrutural no Brasil. Mostra ainda a luta e as conquistas do movimento negro e as mudanças dentro da academia.</desc>
+    <desc lang="pt">A série &quot;Abolição&quot; conta a história dos povos africanos que foram escravizados e trazidos ao nosso país em navios negreiros, trilhando uma trajetória de resistência e luta através de séculos e...</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -266163,7 +265356,7 @@
   <programme start="20261230233000 -0300" stop="20261231000000 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -266183,7 +265376,7 @@
   <programme start="20261231050500 -0300" stop="20261231063000 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -266235,7 +265428,7 @@
   <programme start="20261231180000 -0300" stop="20261231183000 -0300" channel="TV JUSTICA">
     <title lang="pt">Documentário Variado: Escravidão no Brasil - Parte 3</title>
     <category lang="pt">Documentário/Diversos</category>
-    <desc lang="pt">O quarto episódio trata da abolição e de como seu processo excludente sedimentou o racismo estrutural no Brasil. Mostra ainda a luta e as conquistas do movimento negro e as mudanças dentro da academia.</desc>
+    <desc lang="pt">A série &quot;Abolição&quot; conta a história dos povos africanos que foram escravizados e trazidos ao nosso país em navios negreiros, trilhando uma trajetória de resistência e luta através de séculos e...</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -266322,7 +265515,7 @@
   <programme start="20261231233000 -0300" stop="20270101000000 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -266338,15 +265531,11 @@
   <programme start="20270101040000 -0300" stop="20270101043000 -0300" channel="TV JUSTICA">
     <title lang="pt">Pleno: STF - Curso Direito Constitucional Para Magistrados</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">A atividade busca contribuir para o aperfeiçoamento da atuação jurisdicional e para o fortalecimento dos vínculos institucionais entre os países de língua portuguesa.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
   </programme>
   <programme start="20270101043000 -0300" stop="20270101063000 -0300" channel="TV JUSTICA">
     <title lang="pt">Evento</title>
     <category lang="pt">Variedades/Diversos</category>
-    <desc lang="pt">O encontro reuniu especialistas, pesquisadores e representantes do Judiciário para refletir sobre liberdade de crença, pluralismo religioso, igualdade racial e enfrentamento da intolerância religiosa.</desc>
+    <desc lang="pt">Sinopse não disponível.</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -266400,7 +265589,7 @@
   <programme start="20270101180000 -0300" stop="20270101183000 -0300" channel="TV JUSTICA">
     <title lang="pt">Documentário Variado: Escravidão no Brasil - Parte 4</title>
     <category lang="pt">Documentário/Diversos</category>
-    <desc lang="pt">O quarto episódio trata da abolição e de como seu processo excludente sedimentou o racismo estrutural no Brasil. Mostra ainda a luta e as conquistas do movimento negro e as mudanças dentro da academia.</desc>
+    <desc lang="pt">A série &quot;Abolição&quot; conta a história dos povos africanos que foram escravizados e trazidos ao nosso país em navios negreiros, trilhando uma trajetória de resistência e luta através de séculos e...</desc>
     <rating system="Brazil">
       <value>L</value>
     </rating>
@@ -266429,10 +265618,6 @@
   <programme start="20270101200000 -0300" stop="20270101203000 -0300" channel="TV JUSTICA">
     <title lang="pt">Documentário Variado: Justiça Restaurativa</title>
     <category lang="pt">Documentário/Diversos</category>
-    <desc lang="pt">O Documentário Justiça Restaurativa, traz exemplos de locais em que esse modelo de resolução de conflitos já é aplicado com sucesso. Projetos que foram criados para enfrentar os desafios de mudar paradigmas.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
   </programme>
   <programme start="20270101203000 -0300" stop="20270101210000 -0300" channel="TV JUSTICA">
     <title lang="pt">Saber Direito - Aula</title>
@@ -272428,13 +271613,12 @@
       <value>L</value>
     </rating>
   </programme>
-  <programme start="20261218210000 -0300" stop="20261218223000 -0300" channel="TV SENADO">
-    <title lang="pt">Mostra Senadoc: Aqui Deste Lugar</title>
-    <category lang="pt">Documentário/Diversos</category>
-  </programme>
-  <programme start="20261218223000 -0300" stop="20261219000000 -0300" channel="TV SENADO">
-    <title lang="pt">Mostra Senadoc: A Última Abolição</title>
-    <category lang="pt">Documentário/Diversos</category>
+  <programme start="20261218210000 -0300" stop="20261219000000 -0300" channel="TV SENADO">
+    <title lang="pt">Mostra Senadoc</title>
+    <desc lang="pt">Documentários que apresentam personagens e fatos históricos e discutem as questões sociais e políticas do país.</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
   </programme>
   <programme start="20261219000000 -0300" stop="20261219011500 -0300" channel="TV SENADO">
     <title lang="pt">Senadoc: Armados</title>
@@ -274953,54 +274137,6 @@
   <programme start="20270101230000 -0300" stop="20270102000000 -0300" channel="TV SENADO">
     <title lang="pt">Senadoc: Palavra de Mulher</title>
     <category lang="pt">Documentário/Diversos</category>
-  </programme>
-  <programme start="20261218213000 -0300" stop="20261218222000 -0300" channel="UNIVERSAL CHANNEL">
-    <title lang="pt">Chicago P.D.</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">Ruzek lida com a piora do estado de saúde de seu pai enquanto a Inteligência procura por um difícil assassino em série.</desc>
-    <rating system="Brazil">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261218222000 -0300" stop="20261218231000 -0300" channel="UNIVERSAL CHANNEL">
-    <title lang="pt">The Rookie</title>
-    <category lang="pt">Séries/Drama</category>
-    <desc lang="pt">A equipe inicia uma busca de alto risco, a liderança de Lucy é colocada à prova e Nolan tenta equilibrar o trabalho com a família.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261218231000 -0300" stop="20261219000000 -0300" channel="UNIVERSAL CHANNEL">
-    <title lang="pt">Fbi</title>
-    <category lang="pt">Séries/Policial</category>
-    <desc lang="pt">O roubo de uma arma biológica de um desertor involuntário força a equipe a trabalhar com um antigo inimigo para garantir o patógeno letal e evitar um surto.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261219000000 -0300" stop="20261219005000 -0300" channel="UNIVERSAL CHANNEL">
-    <title lang="pt">Law &amp; Order: Svu</title>
-    <category lang="pt">Séries/Policial</category>
-    <desc lang="pt">Quando a filha de McGrath revela uma agressão sexual, Benson precisa balancear a investigação dele e seus atos impulsivos.</desc>
-    <rating system="Brazil">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261219005000 -0300" stop="20261219014000 -0300" channel="UNIVERSAL CHANNEL">
-    <title lang="pt">Law &amp; Order: Svu</title>
-    <category lang="pt">Séries/Policial</category>
-    <desc lang="pt">Uma mensagem criptografada coloca a UVE em um novo caminho para encontrar Maddie. Benson tentar ajudar um agente federal quando o caso fica muito próximo.</desc>
-    <rating system="Brazil">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261219014000 -0300" stop="20261219023000 -0300" channel="UNIVERSAL CHANNEL">
-    <title lang="pt">Law &amp; Order: Svu</title>
-    <category lang="pt">Séries/Policial</category>
-    <desc lang="pt">A UVE precisa encontrar um misterioso suspeito que está atacando turistas em hoteis e corre para identificar o agressor de uma mulher antes que ela resolva ir pra casa.</desc>
-    <rating system="Brazil">
-      <value>16</value>
-    </rating>
   </programme>
   <programme start="20261219023000 -0300" stop="20261219032000 -0300" channel="UNIVERSAL CHANNEL">
     <title lang="pt">Chicago Med</title>
@@ -284553,50 +283689,6 @@
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218210500 -0300" stop="20261218215500 -0300" channel="VIVA">
-    <title lang="pt">Deha - Entre O Bem E O Mal</title>
-    <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Devran usa um casamento no bairro para lavar dinheiro e proteger Ceylan, enquanto arma um plano contra Iskender. Ao obter novas imagens sobre Boran, a investigação avança.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261218215500 -0300" stop="20261218224000 -0300" channel="VIVA">
-    <title lang="pt">Maria Mercedes</title>
-    <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Malvina trama internar María Mercedes à força, mas o advogado de María Mercedes promete protegê-la. Ela ainda pensa em partir, sentindo que Jorge Luis não a ama.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261218224000 -0300" stop="20261218234100 -0300" channel="VIVA">
-    <title lang="pt">A Força Do Querer</title>
-    <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Ritinha tenta inverter o jogo com Zeca. Eurico pressiona Silvana. Irene inventa motivo para ficar perto de Eugênio. Rubinho consegue emprego. Zeca toma importante decisão de vida.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261218234100 -0300" stop="20261219004000 -0300" channel="VIVA">
-    <title lang="pt">Belíssima</title>
-    <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Júlia se desespera ao perceber que Vitória a traiu. Isaac ameaça fugir de casa se Freddy e Safira não se casarem. Júlia questiona Vitória porque ela a traiu.</desc>
-    <rating system="Brazil">
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme start="20261219004000 -0300" stop="20261219012600 -0300" channel="VIVA">
-    <title lang="pt">O Profeta</title>
-    <category lang="pt">Variedades/Novela</category>
-    <desc lang="pt">Herculano se apresenta a Analu, que fica feliz em conhecer o pai. Marcos descobre que Sônia não perdeu o bebê. Sabine descobre o paradeiro de Sônia. Ruth ouve uma conversa.</desc>
-    <rating system="Brazil">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261219012600 -0300" stop="20261219020500 -0300" channel="VIVA">
-    <title lang="pt">Final Feliz</title>
-    <category lang="pt">Variedades/Novela</category>
-  </programme>
   <programme start="20261219020500 -0300" stop="20261219025500 -0300" channel="VIVA">
     <title lang="pt">Deha - Entre O Bem E O Mal</title>
     <category lang="pt">Variedades/Novela</category>
@@ -287462,336 +286554,379 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218052500 -0300" stop="20261218060000 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218052500 -0300" stop="20261218054800 -0300" channel="WARNER CHANNEL">
     <title lang="pt">2 Broke Girls</title>
     <desc lang="pt">As meninas e o resto da gangue se preparam para a estreia do filme sobre a vida de Caroline. E ela analisa ao lado de Max o futuro das duas na lanchonete, assim como sua vida amorosa.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218060000 -0300" stop="20261218061300 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">Buzum</title>
-    <desc lang="pt">Ivo é um jovem despojado que viaja no Buzum ouvindo funk nas alturas. Alguns passageiros se incomodam com a atitude invasiva, mas Mariana parece se identificar com o gosto musical do rapaz.</desc>
+  <programme start="20261218054800 -0300" stop="20261218060000 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">Hollywood One on One</title>
+    <desc lang="pt">Entrevistas com personalidades de Hollywood sobre seus novos projetos.</desc>
+    <rating system="Brazil">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261218060000 -0300" stop="20261218060400 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">TNT Buzz</title>
+    <desc lang="pt">TNT Buzz, o seu ponto de encontro sobre o melhor do mundo do entretenimento. Aqui vamos opinar, falar bem, falar mal, e dar risada do mundo pop e resumir todo o barulho que o mundo do entretenimento faz.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218061300 -0300" stop="20261218074900 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218060400 -0300" stop="20261218060600 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">TNT Buzz</title>
+    <desc lang="pt">TNT Buzz, o seu ponto de encontro sobre o melhor do mundo do entretenimento. Aqui vamos opinar, falar bem, falar mal, e dar risada do mundo pop e resumir todo o barulho que o mundo do entretenimento faz.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261218060600 -0300" stop="20261218074600 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Os Mercenários 2</title>
     <desc lang="pt">Barney Ross e um grupo de mercenários recebem a missão de recuperar um cofre muito importante, quando repentinamente um de seus companheiros é assassinado de forma brutal.</desc>
     <rating system="Brazil">
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261218074900 -0300" stop="20261218084300 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218074600 -0300" stop="20261218081000 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Two and a Half Men</title>
     <desc lang="pt">Rose continua a &quot;trair&quot; seu marido com Charlie. Alan pede dinheiro emprestado à família para manter as portas de sua clínica aberta, mas logo tudo se transforma num plano cheio de reviravoltas.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218084300 -0300" stop="20261218090600 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218081000 -0300" stop="20261218083100 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">Two and a Half Men</title>
+    <desc lang="pt">Rose continua a &quot;trair&quot; seu marido com Charlie. Alan pede dinheiro emprestado à família para manter as portas de sua clínica aberta, mas logo tudo se transforma num plano cheio de reviravoltas.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261218083100 -0300" stop="20261218085500 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">Two and a Half Men</title>
+    <desc lang="pt">Rose continua a &quot;trair&quot; seu marido com Charlie. Alan pede dinheiro emprestado à família para manter as portas de sua clínica aberta, mas logo tudo se transforma num plano cheio de reviravoltas.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261218085500 -0300" stop="20261218091900 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Two and a Half Men</title>
     <desc lang="pt">Rose e Alan descobrem os segredos um do outro. Enquanto isso, Charlie se vê desesperado para passar algum tempo sozinho com Rose.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218090600 -0300" stop="20261218093100 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">Two and a Half Men</title>
-    <desc lang="pt">Rose e Alan descobrem os segredos um do outro. Enquanto isso, Charlie se vê desesperado para passar algum tempo sozinho com Rose.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261218093100 -0300" stop="20261218095200 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">Two and a Half Men</title>
-    <desc lang="pt">O estilo de vida, em Malibu, de Charlie (casa na praia, um Jaguar na garagem e muito sucesso com as mulheres) é interrompido quando seu irmão, Alan, aparece de surpresa e muito nervoso com seu filho.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261218095200 -0300" stop="20261218101200 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218091900 -0300" stop="20261218094300 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Two and a Half Men</title>
     <desc lang="pt">Inseguro de como disciplinar o Jake, Charlie esquece do menino e Jake passa a alimentar as gaivotas deixando a porta aberta. Como resultado, um bando de aves entra na casa.</desc>
     <rating system="Brazil">
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261218101200 -0300" stop="20261218103500 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218094300 -0300" stop="20261218100600 -0300" channel="WARNER CHANNEL">
     <title lang="pt">2 Broke Girls</title>
     <desc lang="pt">Max leva Caroline para fazer compras, mas as coisas ficam feias quando irrompe uma batalha por causa de uma cobiçada camiseta.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218103500 -0300" stop="20261218110000 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218100600 -0300" stop="20261218103100 -0300" channel="WARNER CHANNEL">
     <title lang="pt">2 Broke Girls</title>
     <desc lang="pt">Max leva Caroline para fazer compras, mas as coisas ficam feias quando irrompe uma batalha por causa de uma cobiçada camiseta.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218110000 -0300" stop="20261218112500 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218103100 -0300" stop="20261218105600 -0300" channel="WARNER CHANNEL">
     <title lang="pt">2 Broke girls</title>
     <desc lang="pt">Oleg e Sophie planejam ter Max e Caroline como padrinhos do bebê, até que a mãe dominadora de Oleg chega e demite as meninas de suas funções de madrinhas.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218112500 -0300" stop="20261218114700 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218105600 -0300" stop="20261218112000 -0300" channel="WARNER CHANNEL">
     <title lang="pt">The Big Bang Theory</title>
     <desc lang="pt">Sheldon é forçado a trabalhar com Barry Kripke e enfrenta uma crise de confiança. Enquanto isso, Howard e Raj gastam $1.000 em figuras de ação de si mesmos.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218114700 -0300" stop="20261218120700 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218112000 -0300" stop="20261218114200 -0300" channel="WARNER CHANNEL">
     <title lang="pt">The Big Bang Theory</title>
     <desc lang="pt">Sheldon é forçado a trabalhar com Barry Kripke e enfrenta uma crise de confiança. Enquanto isso, Howard e Raj gastam $1.000 em figuras de ação de si mesmos.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218120700 -0300" stop="20261218123000 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">The Big Bang Theory</title>
-    <desc lang="pt">Sheldon é forçado a trabalhar com Barry Kripke e enfrenta uma crise de confiança. Enquanto isso, Howard e Raj gastam $1.000 em figuras de ação de si mesmos.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261218123000 -0300" stop="20261218125300 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218114200 -0300" stop="20261218120500 -0300" channel="WARNER CHANNEL">
     <title lang="pt">The Big Bang Theory</title>
     <desc lang="pt">Uma briga entre Sheldon e Leonard impacta as condições de vida de Amy e Penny; enquanto Howard está longe, Raj fica de olho na Sra. Wolowitz.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218125300 -0300" stop="20261218131200 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218120500 -0300" stop="20261218122800 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">The Big Bang Theory</title>
+    <desc lang="pt">Uma briga entre Sheldon e Leonard impacta as condições de vida de Amy e Penny; enquanto Howard está longe, Raj fica de olho na Sra. Wolowitz.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261218122800 -0300" stop="20261218125100 -0300" channel="WARNER CHANNEL">
     <title lang="pt">The Big Bang Theory</title>
     <desc lang="pt">Depois de um encontro ruim, Koothrappali decide nunca mais sair de seu apartamento; as habilidades de atuação de Penny impressionam Sheldon.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218131200 -0300" stop="20261218133300 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218125100 -0300" stop="20261218131600 -0300" channel="WARNER CHANNEL">
     <title lang="pt">The Big Bang Theory</title>
-    <desc lang="pt">Depois de um encontro ruim, Koothrappali decide nunca mais sair de seu apartamento; as habilidades de atuação de Penny impressionam Sheldon.</desc>
+    <desc lang="pt">Leonard e Sheldon são dois cientistas brilhantes: gênios no laboratório, mas socialmente ineptos. É aí que entra a bela e despreocupada vizinha Penny, que promete ensinar algumas coisinhas sobre a vida aos dois.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218133300 -0300" stop="20261218135700 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218131600 -0300" stop="20261218134100 -0300" channel="WARNER CHANNEL">
     <title lang="pt">2 Broke Girls</title>
     <desc lang="pt">Max leva Caroline para fazer compras, mas as coisas ficam feias quando irrompe uma batalha por causa de uma cobiçada camiseta.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218135700 -0300" stop="20261218142100 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218134100 -0300" stop="20261218140500 -0300" channel="WARNER CHANNEL">
     <title lang="pt">2 Broke Girls</title>
     <desc lang="pt">Max leva Caroline para fazer compras, mas as coisas ficam feias quando irrompe uma batalha por causa de uma cobiçada camiseta.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218142100 -0300" stop="20261218144200 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218140500 -0300" stop="20261218143200 -0300" channel="WARNER CHANNEL">
     <title lang="pt">2 Broke girls</title>
     <desc lang="pt">Oleg e Sophie planejam ter Max e Caroline como padrinhos do bebê, até que a mãe dominadora de Oleg chega e demite as meninas de suas funções de madrinhas.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218144200 -0300" stop="20261218150600 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218143200 -0300" stop="20261218145600 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Two and a Half Men</title>
     <desc lang="pt">Rose continua a &quot;trair&quot; seu marido com Charlie. Alan pede dinheiro emprestado à família para manter as portas de sua clínica aberta, mas logo tudo se transforma num plano cheio de reviravoltas.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218150600 -0300" stop="20261218152900 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218145600 -0300" stop="20261218152100 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Two and a Half Men</title>
     <desc lang="pt">Rose continua a &quot;trair&quot; seu marido com Charlie. Alan pede dinheiro emprestado à família para manter as portas de sua clínica aberta, mas logo tudo se transforma num plano cheio de reviravoltas.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218152900 -0300" stop="20261218155500 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218152100 -0300" stop="20261218154600 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Two and a Half Men</title>
     <desc lang="pt">Rose e Alan descobrem os segredos um do outro. Enquanto isso, Charlie se vê desesperado para passar algum tempo sozinho com Rose.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218155500 -0300" stop="20261218175200 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218154600 -0300" stop="20261218174300 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Golpe Baixo</title>
     <desc lang="pt">O ex-jogador de futebol americano Paul Crewe vai para a prisão e sente que sua vida acabou. Mas tudo muda quando lhe pedem que organize uma equipe com os prisioneiros que vai enfrentar os guardas num maluco jogo sem regras.</desc>
     <rating system="Brazil">
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261218175200 -0300" stop="20261218201400 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218174300 -0300" stop="20261218200500 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Sniper Americano</title>
     <desc lang="pt">Nascido no Texas, Chris Kyle aprendeu a atirar ainda na infância ao caçar veados com seu pai. Quando cresceu, se tornou um dedicado e habilidoso atirador de elite das forças especiais da marinha norte-americana.</desc>
     <rating system="Brazil">
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261218201400 -0300" stop="20261218203600 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218200500 -0300" stop="20261218203000 -0300" channel="WARNER CHANNEL">
     <title lang="pt">The Big Bang Theory</title>
     <desc lang="pt">Sheldon é forçado a trabalhar com Barry Kripke e enfrenta uma crise de confiança. Enquanto isso, Howard e Raj gastam $1.000 em figuras de ação de si mesmos.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218203600 -0300" stop="20261218205900 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218203000 -0300" stop="20261218205300 -0300" channel="WARNER CHANNEL">
     <title lang="pt">The Big Bang Theory</title>
     <desc lang="pt">Sheldon é forçado a trabalhar com Barry Kripke e enfrenta uma crise de confiança. Enquanto isso, Howard e Raj gastam $1.000 em figuras de ação de si mesmos.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218205900 -0300" stop="20261218212400 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">The Big Bang Theory</title>
-    <desc lang="pt">Sheldon é forçado a trabalhar com Barry Kripke e enfrenta uma crise de confiança. Enquanto isso, Howard e Raj gastam $1.000 em figuras de ação de si mesmos.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261218212400 -0300" stop="20261218214800 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">The Big Bang Theory</title>
-    <desc lang="pt">Enquanto os rapazes tentam dar a suas namoradas o Dia dos Namorados perfeito, Raj e Stuart fazem uma festa de &quot;pessoas solitárias&quot; na loja de quadrinhos.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261218214800 -0300" stop="20261218220700 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">The Big Bang Theory</title>
-    <desc lang="pt">Depois de um encontro ruim, Koothrappali decide nunca mais sair de seu apartamento; as habilidades de atuação de Penny impressionam Sheldon.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261218220700 -0300" stop="20261218223000 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">The Big Bang Theory</title>
-    <desc lang="pt">Depois de um encontro ruim, Koothrappali decide nunca mais sair de seu apartamento; as habilidades de atuação de Penny impressionam Sheldon.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261218223000 -0300" stop="20261219002800 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">12 Horas Para Sobreviver: O Ano da Eleição</title>
-    <desc lang="pt">Leo Barnes agora é o principal guarda-costas da senadora Charlie Roan, que planeja acabar com a Purga para sempre. Mas, em uma última noite de anarquia, uma traição os força a sair às ruas, onde Charlie é o alvo ...</desc>
-    <rating system="Brazil">
-      <value>18</value>
-    </rating>
-  </programme>
-  <programme start="20261218223000 -0300" stop="20261219002800 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">12 Horas Para Sobreviver: O Ano da Eleição</title>
-    <desc lang="pt">Leo Barnes agora é o principal guarda-costas da senadora Charlie Roan, que planeja acabar com a Purga para sempre. Mas, em uma última noite de anarquia, uma traição os força a sair às ruas, onde Charlie é o alvo ...</desc>
-    <rating system="Brazil">
-      <value>18</value>
-    </rating>
-  </programme>
-  <programme start="20261219002800 -0300" stop="20261219005300 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">Two and a Half Men</title>
-    <desc lang="pt">Rose continua a &quot;trair&quot; seu marido com Charlie. Alan pede dinheiro emprestado à família para manter as portas de sua clínica aberta, mas logo tudo se transforma num plano cheio de reviravoltas.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261219005300 -0300" stop="20261219011200 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">Two and a Half Men</title>
-    <desc lang="pt">Rose continua a &quot;trair&quot; seu marido com Charlie. Alan pede dinheiro emprestado à família para manter as portas de sua clínica aberta, mas logo tudo se transforma num plano cheio de reviravoltas.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261219011200 -0300" stop="20261219013600 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">Two and a Half Men</title>
-    <desc lang="pt">Rose continua a &quot;trair&quot; seu marido com Charlie. Alan pede dinheiro emprestado à família para manter as portas de sua clínica aberta, mas logo tudo se transforma num plano cheio de reviravoltas.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261219013600 -0300" stop="20261219020000 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">Two and a Half Men</title>
-    <desc lang="pt">Rose e Alan descobrem os segredos um do outro. Enquanto isso, Charlie se vê desesperado para passar algum tempo sozinho com Rose.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261219020000 -0300" stop="20261219022200 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">Two and a Half Men</title>
-    <desc lang="pt">Inseguro de como disciplinar o Jake, Charlie esquece do menino e Jake passa a alimentar as gaivotas deixando a porta aberta. Como resultado, um bando de aves entra na casa.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261219022200 -0300" stop="20261219024400 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">Two and a Half Men</title>
-    <desc lang="pt">Quando a tentativa de Alan de passar um final de semana divertido com Jake falha, Charlie tenta consolar seu irmão levando-o para um bar na cidade e fazendo com que ele fique bêbado.</desc>
-    <rating system="Brazil">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261219024400 -0300" stop="20261219030400 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">The Big Bang Theory</title>
-    <desc lang="pt">Sheldon é forçado a trabalhar com Barry Kripke e enfrenta uma crise de confiança. Enquanto isso, Howard e Raj gastam $1.000 em figuras de ação de si mesmos.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261219030400 -0300" stop="20261219032600 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">The Big Bang Theory</title>
-    <desc lang="pt">Sheldon é forçado a trabalhar com Barry Kripke e enfrenta uma crise de confiança. Enquanto isso, Howard e Raj gastam $1.000 em figuras de ação de si mesmos.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261219032600 -0300" stop="20261219034700 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">The Big Bang Theory</title>
-    <desc lang="pt">Sheldon é forçado a trabalhar com Barry Kripke e enfrenta uma crise de confiança. Enquanto isso, Howard e Raj gastam $1.000 em figuras de ação de si mesmos.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261219034700 -0300" stop="20261219040700 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218205300 -0300" stop="20261218211700 -0300" channel="WARNER CHANNEL">
     <title lang="pt">The Big Bang Theory</title>
     <desc lang="pt">Uma briga entre Sheldon e Leonard impacta as condições de vida de Amy e Penny; enquanto Howard está longe, Raj fica de olho na Sra. Wolowitz.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219040700 -0300" stop="20261219042800 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218211700 -0300" stop="20261218214100 -0300" channel="WARNER CHANNEL">
     <title lang="pt">The Big Bang Theory</title>
     <desc lang="pt">Enquanto os rapazes tentam dar a suas namoradas o Dia dos Namorados perfeito, Raj e Stuart fazem uma festa de &quot;pessoas solitárias&quot; na loja de quadrinhos.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219042800 -0300" stop="20261219044800 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218214100 -0300" stop="20261218220500 -0300" channel="WARNER CHANNEL">
     <title lang="pt">The Big Bang Theory</title>
     <desc lang="pt">Depois de um encontro ruim, Koothrappali decide nunca mais sair de seu apartamento; as habilidades de atuação de Penny impressionam Sheldon.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219044800 -0300" stop="20261219060000 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">2 Broke Girls</title>
-    <desc lang="pt">Max e Caroline invadem a casa de Channing para pegar algumas coisas de Caroline de volta.</desc>
+  <programme start="20261218220500 -0300" stop="20261218223000 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">The Big Bang Theory</title>
+    <desc lang="pt">Leonard e Sheldon são dois cientistas brilhantes: gênios no laboratório, mas socialmente ineptos. É aí que entra a bela e despreocupada vizinha Penny, que promete ensinar algumas coisinhas sobre a vida aos dois.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219060000 -0300" stop="20261219064800 -0300" channel="WARNER CHANNEL">
+  <programme start="20261218223000 -0300" stop="20261219002400 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">12 Horas Para Sobreviver: O Ano da Eleição</title>
+    <desc lang="pt">Leo Barnes agora é o principal guarda-costas da senadora Charlie Roan, que planeja acabar com a Purga para sempre. Mas, em uma última noite de anarquia, uma traição os força a sair às ruas, onde Charlie é o alvo ...</desc>
+    <rating system="Brazil">
+      <value>18</value>
+    </rating>
+  </programme>
+  <programme start="20261218223000 -0300" stop="20261219002400 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">12 Horas Para Sobreviver: O Ano da Eleição</title>
+    <desc lang="pt">Leo Barnes agora é o principal guarda-costas da senadora Charlie Roan, que planeja acabar com a Purga para sempre. Mas, em uma última noite de anarquia, uma traição os força a sair às ruas, onde Charlie é o alvo ...</desc>
+    <rating system="Brazil">
+      <value>18</value>
+    </rating>
+  </programme>
+  <programme start="20261219002400 -0300" stop="20261219003800 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">Inside Warner: Duna: Parte Três</title>
+    <desc lang="pt">Bastidores e entrevistas do filme Duna: Parte Três.</desc>
+    <rating system="Brazil">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261219003800 -0300" stop="20261219010400 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Two and a Half Men</title>
-    <desc lang="pt">Charlie repensa sobre a forma como ele trata as mulheres quando ele, Alan e Jake são forçados a tentar alegrar a coitada da Evelyn depois de seu namorado dar um fim no relacionamento.</desc>
+    <desc lang="pt">Rose continua a &quot;trair&quot; seu marido com Charlie. Alan pede dinheiro emprestado à família para manter as portas de sua clínica aberta, mas logo tudo se transforma num plano cheio de reviravoltas.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219010400 -0300" stop="20261219012600 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">Two and a Half Men</title>
+    <desc lang="pt">Rose continua a &quot;trair&quot; seu marido com Charlie. Alan pede dinheiro emprestado à família para manter as portas de sua clínica aberta, mas logo tudo se transforma num plano cheio de reviravoltas.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219012600 -0300" stop="20261219015000 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">Two and a Half Men</title>
+    <desc lang="pt">Rose e Alan descobrem os segredos um do outro. Enquanto isso, Charlie se vê desesperado para passar algum tempo sozinho com Rose.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219015000 -0300" stop="20261219021300 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">Two and a Half Men</title>
+    <desc lang="pt">O estilo de vida, em Malibu, de Charlie (casa na praia, um Jaguar na garagem e muito sucesso com as mulheres) é interrompido quando seu irmão, Alan, aparece de surpresa e muito nervoso com seu filho.</desc>
     <rating system="Brazil">
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261219064800 -0300" stop="20261219070700 -0300" channel="WARNER CHANNEL">
+  <programme start="20261219021300 -0300" stop="20261219023600 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">Two and a Half Men</title>
+    <desc lang="pt">Inseguro de como disciplinar o Jake, Charlie esquece do menino e Jake passa a alimentar as gaivotas deixando a porta aberta. Como resultado, um bando de aves entra na casa.</desc>
+    <rating system="Brazil">
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261219024400 -0300" stop="20261219030400 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">The Big Bang Theory</title>
+    <category lang="pt">Séries/Comédia</category>
+    <desc lang="pt">Sheldon é forçado a trabalhar com Barry Kripke e enfrenta uma crise de confiança. Enquanto isso, Howard e Raj gastam $1.000 em figuras de ação de si mesmos.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219032000 -0300" stop="20261219034200 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">The Big Bang Theory</title>
+    <desc lang="pt">Sheldon é forçado a trabalhar com Barry Kripke e enfrenta uma crise de confiança. Enquanto isso, Howard e Raj gastam $1.000 em figuras de ação de si mesmos.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219034200 -0300" stop="20261219040200 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">The Big Bang Theory</title>
+    <desc lang="pt">Sheldon é forçado a trabalhar com Barry Kripke e enfrenta uma crise de confiança. Enquanto isso, Howard e Raj gastam $1.000 em figuras de ação de si mesmos.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219040200 -0300" stop="20261219042300 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">The Big Bang Theory</title>
+    <desc lang="pt">Uma briga entre Sheldon e Leonard impacta as condições de vida de Amy e Penny; enquanto Howard está longe, Raj fica de olho na Sra. Wolowitz.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219042300 -0300" stop="20261219044400 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">The Big Bang Theory</title>
+    <desc lang="pt">Enquanto os rapazes tentam dar a suas namoradas o Dia dos Namorados perfeito, Raj e Stuart fazem uma festa de &quot;pessoas solitárias&quot; na loja de quadrinhos.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219044400 -0300" stop="20261219050400 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">The Big Bang Theory</title>
+    <desc lang="pt">Depois de um encontro ruim, Koothrappali decide nunca mais sair de seu apartamento; as habilidades de atuação de Penny impressionam Sheldon.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219050400 -0300" stop="20261219052700 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">2 Broke Girls</title>
+    <desc lang="pt">Max leva Caroline para fazer compras, mas as coisas ficam feias quando irrompe uma batalha por causa de uma cobiçada camiseta.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219052700 -0300" stop="20261219054900 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">2 Broke Girls</title>
+    <desc lang="pt">Max leva Caroline para fazer compras, mas as coisas ficam feias quando irrompe uma batalha por causa de uma cobiçada camiseta.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219054900 -0300" stop="20261219060000 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">Buzum</title>
+    <desc lang="pt">Ivo é um jovem despojado que viaja no Buzum ouvindo funk nas alturas. Alguns passageiros se incomodam com a atitude invasiva, mas Mariana parece se identificar com o gosto musical do rapaz.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219060000 -0300" stop="20261219060400 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">TNT Buzz</title>
+    <desc lang="pt">TNT Buzz, o seu ponto de encontro sobre o melhor do mundo do entretenimento. Aqui vamos opinar, falar bem, falar mal, e dar risada do mundo pop e resumir todo o barulho que o mundo do entretenimento faz.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219060400 -0300" stop="20261219060500 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">TNT Buzz</title>
+    <desc lang="pt">TNT Buzz, o seu ponto de encontro sobre o melhor do mundo do entretenimento. Aqui vamos opinar, falar bem, falar mal, e dar risada do mundo pop e resumir todo o barulho que o mundo do entretenimento faz.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219060500 -0300" stop="20261219062500 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">Two and a Half Men</title>
+    <desc lang="pt">Quando Alan e Judith discutem durante o ensaio de uma peça de que está participando na escola, Charlie é obrigado a cuidar sozinho de uma sala cheia de crianças da quarta série.</desc>
+    <rating system="Brazil">
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261219062500 -0300" stop="20261219064800 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Two and a Half Men</title>
     <desc lang="pt">Quando Alan e Judith discutem durante o ensaio de uma peça de que está participando na escola, Charlie é obrigado a cuidar sozinho de uma sala cheia de crianças da quarta série.</desc>
     <rating system="Brazil">
@@ -287800,62 +286935,59 @@
   </programme>
   <programme start="20261219070700 -0300" stop="20261219073000 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Two and a Half Men</title>
-    <desc lang="pt">Quando Alan e Judith discutem durante o ensaio de uma peça de que está participando na escola, Charlie é obrigado a cuidar sozinho de uma sala cheia de crianças da quarta série.</desc>
+    <category lang="pt">Séries/Comédia</category>
+    <desc lang="pt">Charlie parece estar gostando de sua nova e doce namorada, Wendy, mas fica preocupado quando Jake inicia uma grande amizade com ela.</desc>
     <rating system="Brazil">
       <value>10</value>
     </rating>
   </programme>
   <programme start="20261219073000 -0300" stop="20261219075300 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Two and a Half Men</title>
-    <desc lang="pt">Quando Alan e Judith discutem durante o ensaio de uma peça de que está participando na escola, Charlie é obrigado a cuidar sozinho de uma sala cheia de crianças da quarta série.</desc>
+    <category lang="pt">Séries/Comédia</category>
+    <desc lang="pt">Quando Charlie fica sabendo que sua ex-namorada favorita, Lisa, vai se casar, ele tenta desesperadamente lhe provar que se tornou um homem melhor, um homem de família, apesar de sua incapacidade de se comprometer com ela.</desc>
     <rating system="Brazil">
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261219075300 -0300" stop="20261219081200 -0300" channel="WARNER CHANNEL">
+  <programme start="20261219075700 -0300" stop="20261219082200 -0300" channel="WARNER CHANNEL">
     <title lang="pt">The Big Bang Theory</title>
     <desc lang="pt">Leonard, Sheldon e Raj lutam pela permanência na Universidade, e a luta esquenta quando as garotas decidem entrar na disputa.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219081200 -0300" stop="20261219083300 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">The Big Bang Theory</title>
-    <desc lang="pt">Leonard, Sheldon e Raj lutam pela permanência na Universidade, e a luta esquenta quando as garotas decidem entrar na disputa.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261219083300 -0300" stop="20261219085800 -0300" channel="WARNER CHANNEL">
-    <title lang="pt">The Big Bang Theory</title>
-    <desc lang="pt">Leonard, Sheldon e Raj lutam pela permanência na Universidade, e a luta esquenta quando as garotas decidem entrar na disputa.</desc>
-    <rating system="Brazil">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261219085800 -0300" stop="20261219092200 -0300" channel="WARNER CHANNEL">
+  <programme start="20261219082200 -0300" stop="20261219084600 -0300" channel="WARNER CHANNEL">
     <title lang="pt">The Big Bang Theory</title>
     <desc lang="pt">Sheldon fica positivamente carregado de emoção quando ele contrata o professor Proton, o apresentador de seu programa de televisão favorito da infância, para aparecer em seu apartamento.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219092200 -0300" stop="20261219094400 -0300" channel="WARNER CHANNEL">
+  <programme start="20261219084600 -0300" stop="20261219091000 -0300" channel="WARNER CHANNEL">
     <title lang="pt">The Big Bang Theory</title>
     <desc lang="pt">Quando a viagem das meninas a Las Vegas não dá certo, os meninos as convidam para uma noite de Dungeons &amp; Dragons que faz o relacionamento de Sheldon e Amy tomar um rumo inesperado.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219094400 -0300" stop="20261219100700 -0300" channel="WARNER CHANNEL">
+  <programme start="20261219091000 -0300" stop="20261219093400 -0300" channel="WARNER CHANNEL">
     <title lang="pt">The Big Bang Theory</title>
     <desc lang="pt">Sheldon e Penny são surpreendidos quando Leonard recebe uma animadora oportunidade de emprego fora do país.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
+  <programme start="20261219094400 -0300" stop="20261219100700 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">The Big Bang Theory</title>
+    <category lang="pt">Séries/Comédia</category>
+    <desc lang="pt">Com Leonard longe, Sheldon e Penny passam um tempo precioso juntos, compartilhando segredos íntimos. Ao mesmo tempo, Wolowitz ajuda Raj a superar o término da relação com a ex-namorada.</desc>
+    <rating system="Brazil">
+      <value>12</value>
+    </rating>
+  </programme>
   <programme start="20261219100700 -0300" stop="20261219125800 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Duna</title>
+    <category lang="pt">Filme/Aventura</category>
     <desc lang="pt">Paul Atreides é um jovem brilhante, dono de um destino além de sua compreensão. Ele deve viajar para o planeta mais perigoso do universo para garantir o futuro de seu povo.</desc>
     <rating system="Brazil">
       <value>14</value>
@@ -287863,6 +286995,7 @@
   </programme>
   <programme start="20261219125800 -0300" stop="20261219155900 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Duna: Parte Dois</title>
+    <category lang="pt">Filme/Aventura</category>
     <desc lang="pt">Diante da difícil escolha entre o amor de sua vida e o destino do universo conhecido, Paul Atreides, agora ao lado de Chani e dos Fremen, dará tudo de si para evitar o futuro terrível que só ele pode prever.</desc>
     <rating system="Brazil">
       <value>14</value>
@@ -287870,6 +287003,7 @@
   </programme>
   <programme start="20261219155900 -0300" stop="20261219191200 -0300" channel="WARNER CHANNEL">
     <title lang="pt">O Senhor dos Anéis: A Sociedade do Anel</title>
+    <category lang="pt">Filme/Aventura</category>
     <desc lang="pt">Num mundo habitado por magos, elfos e outros seres fantásticos, Frodo tem em suas mãos um poderoso anel, disputado pelas forças do bem e do mal.</desc>
     <rating system="Brazil">
       <value>12</value>
@@ -287877,24 +287011,28 @@
   </programme>
   <programme start="20261219191200 -0300" stop="20261219223000 -0300" channel="WARNER CHANNEL">
     <title lang="pt">O Senhor dos Anéis: As Duas Torres</title>
+    <category lang="pt">Filme/Aventura</category>
     <desc lang="pt">A Sociedade do Anel foi quebrada. As forças de Sauron aumentam. Seus aliados crescem. O exército de Saruman está pronto para atacar Aragon e o povo de Rohan. Há pouca esperança.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219223000 -0300" stop="20261220020600 -0300" channel="WARNER CHANNEL">
+  <programme start="20261219223000 -0300" stop="20261220020200 -0300" channel="WARNER CHANNEL">
     <title lang="pt">O Senhor dos Anéis - O Retorno do Rei</title>
     <desc lang="pt">Chega ao fim a guerra do anel. O último capítulo da trilogia O Senhor dos Anéis traz Frodo (Elijah Wood) e Sam (Sean Astin) em sua tentativa final de destruir o poderoso anel de Sauron.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219223000 -0300" stop="20261220020600 -0300" channel="WARNER CHANNEL">
+  <programme start="20261219223000 -0300" stop="20261220020200 -0300" channel="WARNER CHANNEL">
     <title lang="pt">O Senhor dos Anéis - O Retorno do Rei</title>
     <desc lang="pt">Chega ao fim a guerra do anel. O último capítulo da trilogia O Senhor dos Anéis traz Frodo (Elijah Wood) e Sam (Sean Astin) em sua tentativa final de destruir o poderoso anel de Sauron.</desc>
     <rating system="Brazil">
       <value>12</value>
     </rating>
+  </programme>
+  <programme start="20261220020200 -0300" stop="20261220020600 -0300" channel="WARNER CHANNEL">
+    <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20261220020600 -0300" stop="20261220022600 -0300" channel="WARNER CHANNEL">
     <title lang="pt">The Big Bang Theory</title>
